@@ -27412,6 +27412,41 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/894089126235",
       "enabled": "true"
+    },
+    "c_26a9b4a854def1663d58bc6a": {
+      "name": "小汁",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/Ly542611",
+      "enabled": "true"
+    },
+    "c_c42d77816f44d728ff4c0ac7": {
+      "name": "疾风小白白",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/xttxtt888",
+      "enabled": "true"
+    },
+    "c_a7fd24803495d8ec0260fcc0": {
+      "name": "TYLOO-Jee",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/153758",
+      "enabled": "true"
+    },
+    "c_4154c5761337953fe777637a": {
+      "name": "性感大妈",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11602075",
+      "enabled": "true"
+    },
+    "c_62550c619414beb078457dd7": {
+      "name": "고전파0",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/leesh2148",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -38012,8 +38047,8 @@
       }
     },
     "yang-network": {
-      "sha256": "3e1e723e88351a624c1accf0a8fa618bfba185045626bfc7da96bbb5ba05d2ea",
-      "routes": 365,
+      "sha256": "fd5b37241ad61f6d10ce20e50f20b0ee6b8aec3a679e277ad96f4b9e344f5947",
+      "routes": 506,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -54502,6 +54537,48 @@
           "name": "쑤지§",
           "tvgId": "",
           "group": "•SOOP「娱乐」"
+        },
+        "645ef4ddbb533dd9abead110c773d0ca46357daed83e86741966cfc1001ae508": {
+          "channel": "c_26a9b4a854def1663d58bc6a",
+          "name": "小汁",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "b0dec91e37831a687c23028fed5e382245c069c28e279669b237d6f5160e6a6d": {
+          "channel": "c_c42d77816f44d728ff4c0ac7",
+          "name": "疾风小白白",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "2babedb957aa78c8ca3218ade978f43dff67c2a50d7283908ffc40dae20eaba4": {
+          "channel": "c_a7fd24803495d8ec0260fcc0",
+          "name": "TYLOO-Jee",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "8d1a542ee7ea4876f342b05ca81e4dd6a56921c3d15d1fe03361119f8c21065a": {
+          "channel": "c_4154c5761337953fe777637a",
+          "name": "性感大妈",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "e5ea14e8831db66f2e389b85c15972ad9d92400041eb619443f3cfce81515e28": {
+          "channel": "c_fb343aa5a5c0f936be578f6a",
+          "name": "睿鑫喜儿",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "f3b5a64acd74ce7f0bba00285baaf9ad10b6c0fc8cea588546f5e96c0f9cd327": {
+          "channel": "c_a647180dedece18d5f7f086c",
+          "name": "钦晨初夏",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "721bf1fa8d0a83e234229474dad4ace44b507df21784e2a13bdca248292d9ac5": {
+          "channel": "c_62550c619414beb078457dd7",
+          "name": "고전파0",
+          "tvgId": "",
+          "group": "•SOOP「游戏」"
         }
       }
     },
