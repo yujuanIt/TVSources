@@ -29449,7 +29449,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "c7350c6390c0ec6c07fad070314882d8d761ef05f3c83323aa851b74b2a07333",
+      "sha256": "b3b007f24d1ed68e224d6cb94517249ede69962ba3d07571e3002e2134798912",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32695,7 +32695,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "e2150e41238a0efb189172f88af499d37e48d339ee8ab687be4b3c074ed3a6ed",
+      "sha256": "c4081a7da55e4a6caee5a1bd1a38f094b8d057e20d6d0629bc27575f732935b9",
       "routes": 93,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38047,8 +38047,8 @@
       }
     },
     "yang-network": {
-      "sha256": "fd5b37241ad61f6d10ce20e50f20b0ee6b8aec3a679e277ad96f4b9e344f5947",
-      "routes": 506,
+      "sha256": "eef0470b85e13f15f6c3853c3694392920ae77f1eb6849d2061ec1c0ad88a761",
+      "routes": 372,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -54579,6 +54579,12 @@
           "name": "고전파0",
           "tvgId": "",
           "group": "•SOOP「游戏」"
+        },
+        "00369958045f63531898cd9de25545e61cb83bf778b3ec1bc8194b6ee5e25ca2": {
+          "channel": "c_06742b479873b57694561528",
+          "name": "yulingverna11.27怀孕庆",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
