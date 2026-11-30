@@ -27447,6 +27447,48 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/soop/leesh2148",
       "enabled": "true"
+    },
+    "c_0fdeae8cd82d61f13dd5ca8e": {
+      "name": "Nuna",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/46563301865",
+      "enabled": "true"
+    },
+    "c_77b536af10807c506a03a3ce": {
+      "name": "周长乐（三角洲行动）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/72025550535",
+      "enabled": "true"
+    },
+    "c_d6047c40008b01d1a9cfce0d": {
+      "name": "央视网品味辽宁",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/25664317329",
+      "enabled": "true"
+    },
+    "c_3823b7d4dc6ccb5a24f850d9": {
+      "name": "飞哥的P房",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/630959823",
+      "enabled": "true"
+    },
+    "c_64c490dfd7ca662d9585744d": {
+      "name": "小铭shaco",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/xm.shaco",
+      "enabled": "true"
+    },
+    "c_57193a796b5515b9a7a04319": {
+      "name": "央视网新闻",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1606137427",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29449,7 +29491,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "b3b007f24d1ed68e224d6cb94517249ede69962ba3d07571e3002e2134798912",
+      "sha256": "9fa2164f4f8b1a314fd4e1f689b138b367326c092d1abcd91c0adc126ad3f7d0",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32691,6 +32733,24 @@
           "name": "Channel News Asia「AI字幕」",
           "tvgId": "CNA",
           "group": "•新聞「Relay」"
+        },
+        "7b4a570f91aa75718bafe8c5aaf5c6b23ab46a0eefa9cb86b50d74edc5c86938": {
+          "channel": "c_35e34a2c23160410d9882033",
+          "name": "鳳凰衛視·資訊「72小时回看」",
+          "tvgId": "鳳凰衛視資訊台",
+          "group": "•香港「Relay」"
+        },
+        "b1348f4b25ca00054624d4235cc7ac81ce5b1a69c6812bd023805e4cf83004a4": {
+          "channel": "c_d2915a5eb1205b7887957cc1",
+          "name": "鳳凰衛視·中文「72小时回看」",
+          "tvgId": "鳳凰衛視中文台",
+          "group": "•香港「Relay」"
+        },
+        "43c9b735383397c5933570b702676722fe190c828fae3d4318b742c4ea661ceb": {
+          "channel": "c_654014c5fbc19172fc9a46b2",
+          "name": "鳳凰衛視·香港「72小时回看」",
+          "tvgId": "鳳凰衛視香港台",
+          "group": "•香港「Relay」"
         }
       }
     },
@@ -38047,8 +38107,8 @@
       }
     },
     "yang-network": {
-      "sha256": "eef0470b85e13f15f6c3853c3694392920ae77f1eb6849d2061ec1c0ad88a761",
-      "routes": 372,
+      "sha256": "d4288614acfa06e97c3c6f85cc0e63abcc6b46c9e521023d7aaafcc8d1d8dabd",
+      "routes": 513,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -54583,6 +54643,48 @@
         "00369958045f63531898cd9de25545e61cb83bf778b3ec1bc8194b6ee5e25ca2": {
           "channel": "c_06742b479873b57694561528",
           "name": "yulingverna11.27怀孕庆",
+          "tvgId": "",
+          "group": "•抖音「其他」"
+        },
+        "7cf585d95b7b3a211e147d939821c94d214b5434ce993869844cd8aaf70c58e0": {
+          "channel": "c_0fdeae8cd82d61f13dd5ca8e",
+          "name": "Nuna",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "e341160005c5a34b06c5c56536dac87e603c9bc727107d0d4ad03cf82a75ccf5": {
+          "channel": "c_77b536af10807c506a03a3ce",
+          "name": "周长乐（三角洲行动）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "c408e9f81159b77f0b9f615581e8336bf6ed66477a7945d881f06685afdb414d": {
+          "channel": "c_d6047c40008b01d1a9cfce0d",
+          "name": "央视网品味辽宁",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "0899c8b43c9928992f941b804b7ecbe58e902ae58fd33d6d5f286bc349bbbd78": {
+          "channel": "c_48c7424979a3bd3014cf8b16",
+          "name": "王思雨☔️⁴¹新歌《梦中的罗加》上线",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "def270f24d4d39cebf97d4beea5238893b8bd11c16adf7360b55868e7daaac27": {
+          "channel": "c_3823b7d4dc6ccb5a24f850d9",
+          "name": "飞哥的P房",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "d381e811bd539fc9cb36e7d79efa1b2cf1ba2e298828d111686d5f55464a4c5b": {
+          "channel": "c_64c490dfd7ca662d9585744d",
+          "name": "小铭shaco",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "7cc98c23b36ec6bee9bc8edd533111a4761e8c5bc7208baae2b403707775919f": {
+          "channel": "c_57193a796b5515b9a7a04319",
+          "name": "央视网新闻",
           "tvgId": "",
           "group": "•抖音「其他」"
         }
