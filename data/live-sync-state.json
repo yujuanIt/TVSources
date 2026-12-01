@@ -27489,6 +27489,90 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/1606137427",
       "enabled": "true"
+    },
+    "c_307c1a5c8a51ccb4cef4b35c": {
+      "name": "央视三农",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/letus17",
+      "enabled": "true"
+    },
+    "c_a42d6b12609cdd2e83e524c9": {
+      "name": "小叶z1",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/xy0000007",
+      "enabled": "true"
+    },
+    "c_e75d545c185e61ef04099aa6": {
+      "name": "小言妃",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/22935y",
+      "enabled": "true"
+    },
+    "c_d913e4631155c57be6f8943d": {
+      "name": "新一（王者万象棋）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/513630378549",
+      "enabled": "true"
+    },
+    "c_678d25665609f14dab7cfdaa": {
+      "name": "江苏天团（室外版）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/JNone88",
+      "enabled": "true"
+    },
+    "c_d04a0d13d94e52a71abfa9b3": {
+      "name": "河南广播电视台民生频道",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/594830048",
+      "enabled": "true"
+    },
+    "c_d1f79a3be5ccca44fc643487": {
+      "name": "百达星系看世界",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/34926042754",
+      "enabled": "true"
+    },
+    "c_bb5e84e9691605c68b0645ac": {
+      "name": "茜黎",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/385791334783",
+      "enabled": "true"
+    },
+    "c_b823110d506a17edc8007b8d": {
+      "name": "非诚勿扰",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/966922005",
+      "enabled": "true"
+    },
+    "c_5c343478bee06fa32b60a5ae": {
+      "name": "夏洛克（云顶之弈）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/987155694",
+      "enabled": "true"
+    },
+    "c_996881082eb17e85de9238fe": {
+      "name": "小欢 (国一米莱狄蝗虫流教学）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/xiaohuanguof",
+      "enabled": "true"
+    },
+    "c_cfc858ae9355d30bdd0f0eb0": {
+      "name": "晚安（两万分国服阿古朵）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/xx991645168",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29491,7 +29575,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "9fa2164f4f8b1a314fd4e1f689b138b367326c092d1abcd91c0adc126ad3f7d0",
+      "sha256": "09312d3301caafad69b69a6d58318436dc663c4bfcb98a314c21d8775161557b",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32755,7 +32839,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "c4081a7da55e4a6caee5a1bd1a38f094b8d057e20d6d0629bc27575f732935b9",
+      "sha256": "74fdf6e5e514bdb7f9f7e243cfc9bfb5071c25beb5e92c3bcf82ca9de84ea822",
       "routes": 93,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38107,8 +38191,8 @@
       }
     },
     "yang-network": {
-      "sha256": "d4288614acfa06e97c3c6f85cc0e63abcc6b46c9e521023d7aaafcc8d1d8dabd",
-      "routes": 513,
+      "sha256": "b94dcefefffcb65c7b035d94a48362bf1a9815f9d0b59324a88b3a0b4429a5e9",
+      "routes": 438,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -54687,6 +54771,102 @@
           "name": "央视网新闻",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "813198b30b91fd0669ac3b1fbf68a72ecf51bf73d6b1fa439e6c5c7aec20049e": {
+          "channel": "c_307c1a5c8a51ccb4cef4b35c",
+          "name": "央视三农",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "af203b362462fc6025888d76e350820812e585b25a5a358f5cdd6f8b846c4a97": {
+          "channel": "c_a42d6b12609cdd2e83e524c9",
+          "name": "小叶z1",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "cdfcbc1bfb05c93b491a0f21cf9c38ecab0a51169be46fbac4b5111cc372173a": {
+          "channel": "c_e75d545c185e61ef04099aa6",
+          "name": "小言妃",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "73763cb78a512298acc97d782c14fcf92f34428f6707cea74109ffb378393879": {
+          "channel": "c_0a7b0dc06917533213f10a12",
+          "name": "悲伤兔大王👑¹²²¹",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "c707f4f7c2d539d34d4642dd962db7b639ff8d179c869012af8bc4aa8005953e": {
+          "channel": "c_d913e4631155c57be6f8943d",
+          "name": "新一（王者万象棋）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "af17492941c9e2d7403b69697536b5d6422f41d1a7d00befde918ef2db2dfb37": {
+          "channel": "c_678d25665609f14dab7cfdaa",
+          "name": "江苏天团（室外版）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "a3788f52c1a096d85e0eeefc781f205101561e9568b1e9054e1f90af4f4fcfd4": {
+          "channel": "c_d04a0d13d94e52a71abfa9b3",
+          "name": "河南广播电视台民生频道",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "6e99589aaa414d122a8aca9e5629ef6d1218c81d553349d4bdccead869abb16c": {
+          "channel": "c_b145fcf79c26b9dc8be03a6d",
+          "name": "番茄困困🍅",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "4b62b3cfb2f850f4277c278f944e71dd89a8f38c723c943fa0d7ffcdd8bafa91": {
+          "channel": "c_d1f79a3be5ccca44fc643487",
+          "name": "百达星系看世界",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "36aa6080abc115040dd8ae0fbb5cce5d8d6fa13032fac0fa5f13119f72dd93f0": {
+          "channel": "c_dd91b3f650b724210855ddb1",
+          "name": "舟姨（备孕版）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "f5e9c40fe6c8235b3dcf5b7a0b5c3dc256f6911b858902eca143b0fc29e77b87": {
+          "channel": "c_bb5e84e9691605c68b0645ac",
+          "name": "茜黎",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "2014bb03394b5bebeadb98e6f35d887999ecbce807466e59b396adff03a2fbee": {
+          "channel": "c_b823110d506a17edc8007b8d",
+          "name": "非诚勿扰",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "b2869a2700fec31e5c1ccde9f13bf687dafca845c42ecb4d90027619e5222d76": {
+          "channel": "c_8074dec2c7d1f38a3721d1d3",
+          "name": "天晓迎迎【祝天晓五周年生日快乐】",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "547992b3a55ec54d123a88520671a8fa9dafc3a978082b0042c52d904205d4af": {
+          "channel": "c_5c343478bee06fa32b60a5ae",
+          "name": "夏洛克（云顶之弈）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "64b2405e2f38b614d73f3ce6baa38b23f6390e184ef098b8560460b541680bd9": {
+          "channel": "c_996881082eb17e85de9238fe",
+          "name": "小欢 (国一米莱狄蝗虫流教学）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "03b74da9450a689841e9e0c876936ee859232b3587156a1f5e125635bcc28fcb": {
+          "channel": "c_cfc858ae9355d30bdd0f0eb0",
+          "name": "晚安（两万分国服阿古朵）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
