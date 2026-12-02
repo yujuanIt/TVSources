@@ -27573,6 +27573,41 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/xx991645168",
       "enabled": "true"
+    },
+    "c_1705c6f6abaf90c19638aee0": {
+      "name": "柳欢欢",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/631748199",
+      "enabled": "true"
+    },
+    "c_23f0d286a85856ea9b759347": {
+      "name": "梦幻老王 （白天11:30播）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/73796455215",
+      "enabled": "true"
+    },
+    "c_1428c8b430d477ec3a827604": {
+      "name": "衣辰🌀",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/shiyichen629",
+      "enabled": "true"
+    },
+    "c_dfc3ed7d333bc16306276f4e": {
+      "name": "董某人（20647国一白起）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/148846647189",
+      "enabled": "true"
+    },
+    "c_fcd2f163123fffd62ff11712": {
+      "name": "起起公主（盼之账号）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/694605313990",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29575,7 +29610,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "09312d3301caafad69b69a6d58318436dc663c4bfcb98a314c21d8775161557b",
+      "sha256": "5b180f8611ff4a679438c81e32ca58a660e21878222692d3a1813400b421c788",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32839,7 +32874,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "74fdf6e5e514bdb7f9f7e243cfc9bfb5071c25beb5e92c3bcf82ca9de84ea822",
+      "sha256": "2a982434bebe17dae9b2e5a005b56c1151d55005dd67386690a6f9ba9137acc5",
       "routes": 93,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38191,8 +38226,8 @@
       }
     },
     "yang-network": {
-      "sha256": "b94dcefefffcb65c7b035d94a48362bf1a9815f9d0b59324a88b3a0b4429a5e9",
-      "routes": 438,
+      "sha256": "bc7f8327c10c76512c990a7ed99b27f9fafa53a0c011d0cbe6c29d12956b0c5c",
+      "routes": 467,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -54867,6 +54902,48 @@
           "name": "晚安（两万分国服阿古朵）",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "ffbf6afc4cecdddf5baefda4665ca92d3316ea13013e38ef390c1dd71f80a708": {
+          "channel": "c_1705c6f6abaf90c19638aee0",
+          "name": "柳欢欢",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "4c6fbf2115e9ff1dd32d851e01f07ebde3ea5dcf8512ad8b8476d395a6ea1d23": {
+          "channel": "c_23f0d286a85856ea9b759347",
+          "name": "梦幻老王 （白天11:30播）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "39006b5c0ddd3edfcb6a76a2b27c0edbb8fcbaf8d1d494123b4979c68887f12f": {
+          "channel": "c_1428c8b430d477ec3a827604",
+          "name": "衣辰🌀",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "5d1de1bfcb3b93800c9db62a2bde06bb9a472fb11018785542eb980bdcfb0b2c": {
+          "channel": "c_17fb89f7fcd978011b19a1d8",
+          "name": "羊羊不吃草",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "d6f3ba954475ff3b5e030a0c3c377b23803d8fc33624d5beb0be3e0166a53520": {
+          "channel": "c_dfc3ed7d333bc16306276f4e",
+          "name": "董某人（20647国一白起）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "afff1fc9f92d7061ba555cc39e0bd66ecafe4cfdbf165f1296b8267150854483": {
+          "channel": "c_fcd2f163123fffd62ff11712",
+          "name": "起起公主（盼之账号）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "dae64f7f2f63d779df6684f89f25ff5ab3a223dc3611237eb5f4a1e2bd418dd1": {
+          "channel": "c_58c7ec584308c7d70747a0c0",
+          "name": "创艺知意",
+          "tvgId": "",
+          "group": "•歪歪「游戏」"
         }
       }
     },
