@@ -17,7 +17,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <修复夸父扫码>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -407,7 +407,7 @@
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
+      "changeable": 1,
       "enabled": true,
       "context": "fantaiying",
       "origin": {
@@ -8886,13 +8886,32 @@
         "key": "花生"
       },
       "_syncId": "8da90ac7274730c05c710a9cd9edc414"
+    },
+    {
+      "key": "皮蛋",
+      "name": "🏝皮蛋┃多线",
+      "type": 3,
+      "api": "csp_PianDiGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "enabled": true,
+      "context": "fantaiying",
+      "origin": {
+        "source": "fantaiying",
+        "name": "饭太硬 · 点播与直播",
+        "url": "http://www.饭太硬.net/tv",
+        "key": "皮蛋"
+      },
+      "_syncId": "4822ed8fdc42167002385370c2a77d5d"
     }
   ],
   "contexts": {
     "fantaiying": {
       "name": "饭太硬 · 点播与直播",
       "url": "http://www.xn--sss604efuw.net/tv",
-      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/b8dd1a2814d9e09181f679d3ef09eb6e.jpg;md5;fa149671d3bfb3a718b98c77f47cef45",
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2",
       "hosts": [
         "fiizvfck.top=cmcc.vvvv.ee",
         "sub.ottiptv.cc=cmcc.vvvv.ee"

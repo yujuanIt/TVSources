@@ -27608,6 +27608,55 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/694605313990",
       "enabled": "true"
+    },
+    "c_724ec6f21e076879345341bb": {
+      "name": "国民大舅哥",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/182102",
+      "enabled": "true"
+    },
+    "c_76ccb7a49f5a3c9550d92c59": {
+      "name": "小刘_qq",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/52887",
+      "enabled": "true"
+    },
+    "c_9a178a85b4a012f51d5722d3": {
+      "name": "张子豪wiz",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/6537826",
+      "enabled": "true"
+    },
+    "c_3fe822966e9569af09e7bd75": {
+      "name": "阿雅Midori",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/9667590",
+      "enabled": "true"
+    },
+    "c_cf64be6cc0af69e6c9d43ddc": {
+      "name": "雪雪99",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12899500",
+      "enabled": "true"
+    },
+    "c_8a1fb3b80f16d11efb05e5d0": {
+      "name": "飒飒奈",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12899581",
+      "enabled": "true"
+    },
+    "c_5972d253cc5dab1ee0e4c959": {
+      "name": "衣锦夜行",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/48699",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29610,7 +29659,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "5b180f8611ff4a679438c81e32ca58a660e21878222692d3a1813400b421c788",
+      "sha256": "c14f4f998f9ef4e19d4a0f52aa3b17f46ff5f5297e98c0af575639b4203b8385",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32874,7 +32923,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "2a982434bebe17dae9b2e5a005b56c1151d55005dd67386690a6f9ba9137acc5",
+      "sha256": "24ff9d2e0442d34d8efc5f8b535caeaaf838ffa8092d680f9bb2d169279a2439",
       "routes": 93,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38226,8 +38275,8 @@
       }
     },
     "yang-network": {
-      "sha256": "bc7f8327c10c76512c990a7ed99b27f9fafa53a0c011d0cbe6c29d12956b0c5c",
-      "routes": 467,
+      "sha256": "8ed520e8753a2a5b4ca8e2b6fa045ab19aea1ec1b7cef9f6296b7a9a4e5f7a4f",
+      "routes": 505,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -54944,6 +54993,72 @@
           "name": "创艺知意",
           "tvgId": "",
           "group": "•歪歪「游戏」"
+        },
+        "d603e94640d01cd7cc1ded69a3a16303ca79296a94a96e6666cc393aacb1756b": {
+          "channel": "c_dd902cb4f3a4501a6c2c5424",
+          "name": "栩晴🎤（全能王）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "66ee55d9af386bee6febfdb2d354d77aef1ed42914ae31aac6d3a2e22f940766": {
+          "channel": "c_fcb85282113a5b9e4b56d272",
+          "name": "桃夜夜（12.7我不过生日了）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "466b8a885025c23d49269b25fff1e15cf6ab808ccd996c80ff5efebc22cb374e": {
+          "channel": "c_cb35ec4f559c698ca1bcbee5",
+          "name": "舒然❤（11.20日生日宴）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "d1dd770b3a14887cb3fce388f7cc85884e03d690fa452e2bbfc90ebdb0b85856": {
+          "channel": "c_724ec6f21e076879345341bb",
+          "name": "国民大舅哥",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "d799e61ea7a8a9b7b070cf272adcc1304d4e4bb511d22a2004f38e3efe7a4e2c": {
+          "channel": "c_76ccb7a49f5a3c9550d92c59",
+          "name": "小刘_qq",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "5aee264d6e8de49be57877fbf03da1e89b781cc321f5942fc7c8fc085ed097dc": {
+          "channel": "c_9a178a85b4a012f51d5722d3",
+          "name": "张子豪wiz",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "4fda76d68245faef72ebd2b5e5cbe2b77fa33cc1e8f83be150f513c211b5eef4": {
+          "channel": "c_3fe822966e9569af09e7bd75",
+          "name": "阿雅Midori",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "f50ca19e60db48d45066e009f985245c2d664a5310326f5c896f1f7c6cfb4866": {
+          "channel": "c_cf64be6cc0af69e6c9d43ddc",
+          "name": "雪雪99",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "89d0b0a744670a715357e295116218f2c23af751454d393b76f204c08bade890": {
+          "channel": "c_8a1fb3b80f16d11efb05e5d0",
+          "name": "飒飒奈",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "dafbb29d4b61023aebc3722f9c7b7d1cac6623f5faf6c25659e8bfd19580e177": {
+          "channel": "c_8ad696dd9d2d01d717a346f0",
+          "name": "可乐（国服貂蝉）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "dc06b5eb1755cfb31e525e5a7d9677dee5c94724a3a0a20a8e83821d60cd9665": {
+          "channel": "c_5972d253cc5dab1ee0e4c959",
+          "name": "衣锦夜行",
+          "tvgId": "",
+          "group": "•斗鱼「游戏」"
         }
       }
     },
