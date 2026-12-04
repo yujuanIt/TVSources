@@ -27685,6 +27685,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/796449",
       "enabled": "true"
+    },
+    "c_c508d58b7c465489b183d53a": {
+      "name": "集美王潘【ZKL】",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/149634",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29687,7 +29694,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "a58e81d3e2cbb0f445633be179a93888eaf2da8d43d52cbc3ccba7789eb8d6e8",
+      "sha256": "59825f8681057f8fa3ec622592fbb90166b7cba66f0add0a9ad6d9617b634fcd",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32951,7 +32958,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "0c6afbd1cc94c1435ff1afee944259b080da0def704038edb673e623e934c200",
+      "sha256": "7a120ae721a77abb3053c9a06153c6a37df0840578ae2f3d2932e8313f247cbc",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38303,8 +38310,8 @@
       }
     },
     "yang-network": {
-      "sha256": "d716ed715aefece156c3f39ab8a31c42aeecdc8d2f3576ee75403ef351bf89be",
-      "routes": 512,
+      "sha256": "4e0fb82b1d56c3ac4f9d78dccaa4a9edcdcfcab9fef8819e669ef0b49b7b910a",
+      "routes": 360,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -55127,6 +55134,24 @@
         "5f326fd35dbafd372e8b4e6d3e5dbc91edb782dced83c94a08d563e7bba7fea8": {
           "channel": "c_68229d0c37dfd495289edcb6",
           "name": "鹤止（吕德华关门弟子）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "5fe4f23188888d5973bdc3f6389bbb3fc77503b54565dfe343504179d9c77de4": {
+          "channel": "c_897040a53e74326b96e8436e",
+          "name": "宝玉🌙 12.12两周年（京城大师赛）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "9a65a92ced38bccbee2b04140521ee2886b71396a3f721f0e53d3f9d8c1d3403": {
+          "channel": "c_c508d58b7c465489b183d53a",
+          "name": "集美王潘【ZKL】",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "c0ccabf6d70dfe549a03d70c0a311967bc17a46d75c6c7dab718666f7b38fc5a": {
+          "channel": "c_0b82d6773835bd09bd696a9f",
+          "name": "威某人-（世一稻草人）",
           "tvgId": "",
           "group": "•抖音「游戏」"
         }
