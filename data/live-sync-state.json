@@ -27657,6 +27657,34 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/48699",
       "enabled": "true"
+    },
+    "c_4d535398592618d4733cb408": {
+      "name": "成都北湖保时捷中心",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/56069051966",
+      "enabled": "true"
+    },
+    "c_17caa96f5525f02949a5d6eb": {
+      "name": "紫薇说心理",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/563873893177",
+      "enabled": "true"
+    },
+    "c_b1a6d733af1d2cf14462006d": {
+      "name": "迪士尼在逃公主👸",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/60829777",
+      "enabled": "true"
+    },
+    "c_e676a3d58512c0ca3201c519": {
+      "name": "宁波小骚骚0oO",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/796449",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29659,7 +29687,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "c14f4f998f9ef4e19d4a0f52aa3b17f46ff5f5297e98c0af575639b4203b8385",
+      "sha256": "a58e81d3e2cbb0f445633be179a93888eaf2da8d43d52cbc3ccba7789eb8d6e8",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -32923,8 +32951,8 @@
       }
     },
     "yang-mytv": {
-      "sha256": "24ff9d2e0442d34d8efc5f8b535caeaaf838ffa8092d680f9bb2d169279a2439",
-      "routes": 93,
+      "sha256": "0c6afbd1cc94c1435ff1afee944259b080da0def704038edb673e623e934c200",
+      "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -38275,8 +38303,8 @@
       }
     },
     "yang-network": {
-      "sha256": "8ed520e8753a2a5b4ca8e2b6fa045ab19aea1ec1b7cef9f6296b7a9a4e5f7a4f",
-      "routes": 505,
+      "sha256": "d716ed715aefece156c3f39ab8a31c42aeecdc8d2f3576ee75403ef351bf89be",
+      "routes": 512,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -55059,6 +55087,48 @@
           "name": "衣锦夜行",
           "tvgId": "",
           "group": "•斗鱼「游戏」"
+        },
+        "4f0e1913595bd5877d874218c40a2eb46fc4da180efab411c71df756af374109": {
+          "channel": "c_3cc1c5e8e30213fac1db91b7",
+          "name": "cc拉二胡🪿",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "8ccfb3eefed337f0731e2b8bf069d8bcb5289a386235628ac721c9d4f1cee50a": {
+          "channel": "c_4d535398592618d4733cb408",
+          "name": "成都北湖保时捷中心",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "31ee4fe0f215180ec38fe8bdb7891fb8f8b882dab2f1bad048d718bad6548e9c": {
+          "channel": "c_17caa96f5525f02949a5d6eb",
+          "name": "紫薇说心理",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "fae97ddf34c7bc8469bd5e46810a77bc4f5edd432969c38403f3434f4d5886be": {
+          "channel": "c_b1a6d733af1d2cf14462006d",
+          "name": "迪士尼在逃公主👸",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "6585da1868b61c4c68a8e3ad4b0de975b3d27fd420774316e7f083d17cc32929": {
+          "channel": "c_a390f1f1b5aa25579a5076c2",
+          "name": "鱿鱼圈(12.6🎂)",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "a5fc2dccc17543a593f1272382b4f8e418af86b5f305ae4f3787e2021717f72e": {
+          "channel": "c_e676a3d58512c0ca3201c519",
+          "name": "宁波小骚骚0oO",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "5f326fd35dbafd372e8b4e6d3e5dbc91edb782dced83c94a08d563e7bba7fea8": {
+          "channel": "c_68229d0c37dfd495289edcb6",
+          "name": "鹤止（吕德华关门弟子）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },

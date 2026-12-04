@@ -3,7 +3,7 @@
   "sites": {
     "2e7b5924e3c0575448e7251ab7dccf54": {
       "key": "点我切源",
-      "name": "片单┃ <Fix瓜子>",
+      "name": "片单┃ <Fix AI>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -52,7 +52,7 @@
       "timeout": 30,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       },
@@ -8897,7 +8897,7 @@
     "fantaiying": {
       "name": "饭太硬 · 点播与直播",
       "url": "http://www.xn--sss604efuw.net/tv",
-      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2",
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "hosts": [
         "fiizvfck.top=cmcc.vvvv.ee",
         "sub.ottiptv.cc=cmcc.vvvv.ee"
@@ -10827,7 +10827,7 @@
     "feimao": {
       "name": "默认影视源 · 肥猫",
       "url": "https://www.iyouhun.com/tv/fm",
-      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;252d4d890b6e61a4cd29c3b67f4b8a30",
+      "spider": "http://w.junce.dpdns.org/pandaQ261201.png;md5;5c98ab9adb1c5ae8aecc03749fc007fb",
       "parses": [
         {
           "name": "Json聚合",
