@@ -27734,6 +27734,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/25357669410",
       "enabled": "true"
+    },
+    "c_80057599737f8adfb3a39061": {
+      "name": "Imfiredup",
+      "group": "Twitch",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/twitch/imfiredup",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -38352,8 +38359,8 @@
       }
     },
     "yang-network": {
-      "sha256": "c4cc9f97b48239c6d2eedc29b0affa141d85942de2f30bd55551c8b0b11bc6b7",
-      "routes": 503,
+      "sha256": "7c367fd77385c1669e28e955eb79edadf3f3c1ad80e38b65154ca06c9490fa06",
+      "routes": 316,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -55250,6 +55257,12 @@
           "name": "貂蝉怎么丸",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "319e9d4f35235b5430592fc6d0a5d6f393422428be2ba8b711fa0e5baf55b077": {
+          "channel": "c_80057599737f8adfb3a39061",
+          "name": "Imfiredup",
+          "tvgId": "",
+          "group": "•Twitch「娱乐」"
         }
       }
     },
