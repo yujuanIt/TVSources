@@ -27692,6 +27692,48 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/huya/149634",
       "enabled": "true"
+    },
+    "c_dc3327ea7c1bf4b3ff8e73c4": {
+      "name": "解说顾居居",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/93104070",
+      "enabled": "true"
+    },
+    "c_7d335f8a5c76ca467fb0f053": {
+      "name": "清心吃饱了",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/5905138",
+      "enabled": "true"
+    },
+    "c_a6322f7c35ca71402556780a": {
+      "name": "苏阿灿户外",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/3903192",
+      "enabled": "true"
+    },
+    "c_302c79b3bfd5dff502b888e7": {
+      "name": "馨馨子79",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12899565",
+      "enabled": "true"
+    },
+    "c_305eb7deb59cfa2999cffa69": {
+      "name": "新光(三角洲行动)",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/40142947461",
+      "enabled": "true"
+    },
+    "c_a4a874b5dd56c544a9bed1f4": {
+      "name": "貂蝉怎么丸",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/25357669410",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -38310,8 +38352,8 @@
       }
     },
     "yang-network": {
-      "sha256": "4e0fb82b1d56c3ac4f9d78dccaa4a9edcdcfcab9fef8819e669ef0b49b7b910a",
-      "routes": 360,
+      "sha256": "c4cc9f97b48239c6d2eedc29b0affa141d85942de2f30bd55551c8b0b11bc6b7",
+      "routes": 503,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -55152,6 +55194,60 @@
         "c0ccabf6d70dfe549a03d70c0a311967bc17a46d75c6c7dab718666f7b38fc5a": {
           "channel": "c_0b82d6773835bd09bd696a9f",
           "name": "威某人-（世一稻草人）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "ea6473bdc48b00254849614d16e858215f46c266ddfdac4cfebcf624c9b408b6": {
+          "channel": "c_6b1cf1670b551597acf1683e",
+          "name": "亚男🇨🇳⁵²⁶⁷12.02周年庆🎈",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "0694e5a2398ad4bd8df7ce3cdb3e94e13afa2e8cc37fb4ddc68a26ce2f2fc717": {
+          "channel": "c_dc3327ea7c1bf4b3ff8e73c4",
+          "name": "解说顾居居",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "eb1394e28dcf7ecc8178dae12b59c53cf1fe8cf9c092ef9323d6d80e4d7861f5": {
+          "channel": "c_7d335f8a5c76ca467fb0f053",
+          "name": "清心吃饱了",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "929e47e45894c58abc8085fa54f36b699dad44d6e9d794e775f570d0bf506016": {
+          "channel": "c_a6322f7c35ca71402556780a",
+          "name": "苏阿灿户外",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "859a190a43a634392a2b4a46fbdaf8fa233c5ae48053b25116911abe640d2388": {
+          "channel": "c_302c79b3bfd5dff502b888e7",
+          "name": "馨馨子79",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "799e59f2bb46b8b873e5c3abbcd9a71fd103ac56ff34215fea7d1a51d01d4671": {
+          "channel": "c_77fcb2b0ce2925497ae447a0",
+          "name": "燃舞蹈-大坵坵（超级无敌白）",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "42cd63283a033d8ca18d0ff56a86c90440b54ea73d78744bba885a800a6f59b7": {
+          "channel": "c_305eb7deb59cfa2999cffa69",
+          "name": "新光(三角洲行动)",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "bb5ff3f284eb673abdef5d8c0efe9591ea93ea414743e71700994c71e19904c2": {
+          "channel": "c_6ce6d2465384513749c43d0c",
+          "name": "梨涡圆圆的（盼之账号）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "37c71aa9b3468789832f5a8d912caeb85a68427429135bec704c50bfa23090cb": {
+          "channel": "c_a4a874b5dd56c544a9bed1f4",
+          "name": "貂蝉怎么丸",
           "tvgId": "",
           "group": "•抖音「游戏」"
         }
