@@ -29799,7 +29799,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "9d49dbbcf0a17277e2bf37d731ea11a804d1dfdb79570f9366cf1e2a90d45bcd",
+      "sha256": "e024d4e0662abbfb024ac8efd54d9976da97d01a1d0a1db65d487a212bca5b6f",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -33063,7 +33063,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "ab70e20a3137717c536f69e02b93d259ecbb26d18904358916f09332ae2b99d5",
+      "sha256": "e29ec46db8901a81c8630891499eebded351c9213e2a9be9f6217139a274ec6d",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38415,8 +38415,8 @@
       }
     },
     "yang-network": {
-      "sha256": "540d65719968eafc9c2e637361285c12d314df1b004530e347e39866a13ae95a",
-      "routes": 474,
+      "sha256": "06ea134014bd2f5a4786048f33f0cf5ea779cc6d58a00ead7fecf0cc49b3aef4",
+      "routes": 300,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
