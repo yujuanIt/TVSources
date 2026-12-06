@@ -27741,6 +27741,62 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/twitch/imfiredup",
       "enabled": "true"
+    },
+    "c_bc2af40f9584e1f8a92b38fd": {
+      "name": "卷卷卷上头",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/81620314583",
+      "enabled": "true"
+    },
+    "c_5c669b3781ca16de5ee38b79": {
+      "name": "新疆炒米粉",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/9999285724",
+      "enabled": "true"
+    },
+    "c_0f97a60deddb7541ac58f830": {
+      "name": "跳跳糖🍭",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/23183251538",
+      "enabled": "true"
+    },
+    "c_2fac10b3746bbd5dbf90e55d": {
+      "name": "少施施",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12860332",
+      "enabled": "true"
+    },
+    "c_7d9c94ae228aa008a5bbd411": {
+      "name": "中国标准化",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1469148233",
+      "enabled": "true"
+    },
+    "c_222d89120a34c3f3909dcb5e": {
+      "name": "张君雅1v4 ⁸⁰⁰⁸",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/sorry51074",
+      "enabled": "true"
+    },
+    "c_d5c9a16e7090fb16def309b6": {
+      "name": "林舒心",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/43623934982",
+      "enabled": "true"
+    },
+    "c_5e376b6d0d0f86987a2dd531": {
+      "name": "风骨【蒙恬导师】",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/265386",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29743,7 +29799,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "59825f8681057f8fa3ec622592fbb90166b7cba66f0add0a9ad6d9617b634fcd",
+      "sha256": "9d49dbbcf0a17277e2bf37d731ea11a804d1dfdb79570f9366cf1e2a90d45bcd",
       "routes": 171,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -33007,7 +33063,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "7a120ae721a77abb3053c9a06153c6a37df0840578ae2f3d2932e8313f247cbc",
+      "sha256": "ab70e20a3137717c536f69e02b93d259ecbb26d18904358916f09332ae2b99d5",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38359,8 +38415,8 @@
       }
     },
     "yang-network": {
-      "sha256": "7c367fd77385c1669e28e955eb79edadf3f3c1ad80e38b65154ca06c9490fa06",
-      "routes": 316,
+      "sha256": "540d65719968eafc9c2e637361285c12d314df1b004530e347e39866a13ae95a",
+      "routes": 474,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -55263,6 +55319,84 @@
           "name": "Imfiredup",
           "tvgId": "",
           "group": "•Twitch「娱乐」"
+        },
+        "6cc80c570f4c464102be30313f0b559f6b49a12b544f6c0aacac19b7b9b6945f": {
+          "channel": "c_bc2af40f9584e1f8a92b38fd",
+          "name": "卷卷卷上头",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "4ab51bf181833f29750a4accbd446e898a7e8f23da62b6520490db10701fb416": {
+          "channel": "c_743f62bb8906165ba1a45f9a",
+          "name": "小妖姬🩰【君希时代】",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "9e81439b71c6aa89fa26b1b752df3acb90c6f497edd2364d785cecea9d1a3e36": {
+          "channel": "c_60d1f1b7e5b130ad1ebd612e",
+          "name": "小白白喵（生活号）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "3ab3d27b84c3e8ee9f3edb5de69b56f32ad7af624fa0af13e4c1504a0b762843": {
+          "channel": "c_5c669b3781ca16de5ee38b79",
+          "name": "新疆炒米粉",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "5eb847f5fe26fa82a31444ef4c84002eee69574088f5fe4f820c77f63ad3f893": {
+          "channel": "c_e5a771e27882d5e6cd58c047",
+          "name": "猕猴桃🫡《4号首秀》",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "c4a45fb39e8a3f10124fd55db2608314d268e5b7b9bcee654eee2fe30e5a3864": {
+          "channel": "c_0f97a60deddb7541ac58f830",
+          "name": "跳跳糖🍭",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "bfc6065e2a3b1552a7e732683eabb639cc9098c4a79da02407bc8687a0006a40": {
+          "channel": "c_86ebdd520c2a73e9d999e9c8",
+          "name": "🍉大33•⁷¹¹🎶",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "5e05990116741c95b820c973aab56f420ccfedde338c6b0e65f6eade9bc98b25": {
+          "channel": "c_2fac10b3746bbd5dbf90e55d",
+          "name": "少施施",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "b039402b14efa2ca811dc428de662724a57e897ac0c5cd529a01efa6e67a2c46": {
+          "channel": "c_7d9c94ae228aa008a5bbd411",
+          "name": "中国标准化",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "0bcbdf516aec16bc275af0b54aa8f59b8bacf7b7ff4e7341e56ff4b679ae8b02": {
+          "channel": "c_222d89120a34c3f3909dcb5e",
+          "name": "张君雅1v4 ⁸⁰⁰⁸",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "6046385c32e387f12fe25103b6b7c2a9948eea0dd98f342e2b7c7738174530d9": {
+          "channel": "c_d5c9a16e7090fb16def309b6",
+          "name": "林舒心",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "31846c099d311f7a07bfca85f95a4c38ab9205fc0f6031da002aaaf972216231": {
+          "channel": "c_5e376b6d0d0f86987a2dd531",
+          "name": "风骨【蒙恬导师】",
+          "tvgId": "",
+          "group": "•虎牙「游戏」"
+        },
+        "9c05f4aabe41e32bab048e66c316934bb31cf6f927adfe34678929eb2dd9ce9a": {
+          "channel": "c_f2017e25f43345855abdb517",
+          "name": "我不叫龙虾🦞",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
