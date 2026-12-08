@@ -27888,6 +27888,27 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/7894299",
       "enabled": "true"
+    },
+    "c_3fd2b9dd1d3941c0ccc99a1f": {
+      "name": "阿星",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/32657376783",
+      "enabled": "true"
+    },
+    "c_55dcac99a75ed3491cdd572c": {
+      "name": "国防部发布",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/59386853713",
+      "enabled": "true"
+    },
+    "c_4c2d3c0ef17020c9ce076727": {
+      "name": "新浪新闻",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/2153316764",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -29890,7 +29911,7 @@
       }
     },
     "yang-tv": {
-      "sha256": "bfdb067de248ebe52342795e9cf114f9883828b1676258a56e0d60f49f43c458",
+      "sha256": "70a618c50ab598b0a542b203e0e67fc5a13ed9d872e1459fbc148461d34f7f14",
       "routes": 158,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -33262,7 +33283,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "e29ec46db8901a81c8630891499eebded351c9213e2a9be9f6217139a274ec6d",
+      "sha256": "f6f4f1b1da877ab95a9310b15509b821e57d32ebf5be097ae62dd3d4160ce083",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -38614,8 +38635,8 @@
       }
     },
     "yang-network": {
-      "sha256": "655969f026259bad47791730631784d34a26f02c34b5db51c83affd612f88ab8",
-      "routes": 448,
+      "sha256": "e1a1b66a9246e1d86013bdb21a00c19a1d8138c0c92a41cefb262b66341059bd",
+      "routes": 331,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -55642,6 +55663,42 @@
         "c3322ecf70093862f9b5cd3f5357527fd2aed26954ba453dfd2f9112e92caff5": {
           "channel": "c_44e4a92318e965d3167d473a",
           "name": "琳教练科一信息咨询",
+          "tvgId": "",
+          "group": "•抖音「其他」"
+        },
+        "328690207068321c6e70a7283722a48fec0fe161f6bd52159f1e3c7ffeb66bc8": {
+          "channel": "c_3fd2b9dd1d3941c0ccc99a1f",
+          "name": "阿星",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "16008c554ace2f87ee08f47d34e0a54167a64dda6881eb727c4b2243a16ead2d": {
+          "channel": "c_8074dec2c7d1f38a3721d1d3",
+          "name": "天晓迎迎🍜",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "3b08d47cfb0f3704dfb205d6b4e46e317e7251b2dba9493938d481799a42f552": {
+          "channel": "c_f0e368104ddcb0a590069339",
+          "name": "泡泡泡泡",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "fcbeb4031f832001c2a1b50b5531e1493f9a3a1f366e978fd09be3b48612348f": {
+          "channel": "c_342584d9f9e326bb7906ac2c",
+          "name": "坦克世界小包",
+          "tvgId": "",
+          "group": "•虎牙「游戏」"
+        },
+        "1ccc5f7e69c218c3ead8006b6233cccb9b5795359be9e2858c841bdbc6609f21": {
+          "channel": "c_55dcac99a75ed3491cdd572c",
+          "name": "国防部发布",
+          "tvgId": "",
+          "group": "•抖音「其他」"
+        },
+        "4fe4030bf1dd4ecb9474fa51093cc7fd0cda3656fe64ef7e886126719e099665": {
+          "channel": "c_4c2d3c0ef17020c9ce076727",
+          "name": "新浪新闻",
           "tvgId": "",
           "group": "•抖音「其他」"
         }
