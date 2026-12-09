@@ -39284,6 +39284,118 @@
       "tvgId": "fm-3467",
       "logo": "https://ytmedia.radio.cn/25010/adfile/202612/02/14/bWgBLEf2026120214116.png",
       "enabled": "true"
+    },
+    "c_ed5749017512bd661001c872": {
+      "name": "红色影院",
+      "group": "影视",
+      "tvgId": "372",
+      "logo": "",
+      "enabled": "true"
+    },
+    "c_6d2d11f27463b8a72f3b125e": {
+      "name": "水原镜",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/25325742",
+      "enabled": "true"
+    },
+    "c_8aebeed275f50805c179563e": {
+      "name": "三国杀刘爷爷（益州牧）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/139562757020",
+      "enabled": "true"
+    },
+    "c_b0db054f2663512cd56bc82c": {
+      "name": "吴柳芳",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/10429123",
+      "enabled": "true"
+    },
+    "c_d80523ea5cebbd84210a6a24": {
+      "name": "暴躁萝莉.",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/56329918687",
+      "enabled": "true"
+    },
+    "c_5edb46450e0fba0e584ab1c8": {
+      "name": "潘敏🍽️",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/735160244696",
+      "enabled": "true"
+    },
+    "c_b1b4442a9f0728d24aee1e25": {
+      "name": "美欢小蛋糕",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/37628180325",
+      "enabled": "true"
+    },
+    "c_9e17d8242c88073b838002ef": {
+      "name": "豆包象棋",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/90476209989",
+      "enabled": "true"
+    },
+    "c_3360b8f7eef250475049e939": {
+      "name": "郭小川🔥新歌（无足的鸟儿）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/98099848884",
+      "enabled": "true"
+    },
+    "c_f7ca31dcd989aa338bbcb1e1": {
+      "name": "南枫阿i",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/3436094",
+      "enabled": "true"
+    },
+    "c_cdaa83d780cdb631cb70e25c": {
+      "name": "小池小池123",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12897775",
+      "enabled": "true"
+    },
+    "c_aee3be970b0517d3b9e5c74d": {
+      "name": "思思不爱哭",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12899568",
+      "enabled": "true"
+    },
+    "c_70c853850a99a85515461793": {
+      "name": "fydaddy",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/340204",
+      "enabled": "true"
+    },
+    "c_84721988be20ab4e6794be38": {
+      "name": "♥러블리나♥",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/gpgpgpgpgpgp",
+      "enabled": "true"
+    },
+    "c_3514f1ac7b8118accc926574": {
+      "name": "审判庭的利刃",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/25894298",
+      "enabled": "true"
+    },
+    "c_4d65efe5f85172b94de21735": {
+      "name": "케리아아",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/fbalstjr1234",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -40704,7 +40816,7 @@
       }
     },
     "yuechan-ipv4": {
-      "sha256": "dfd5fc114051789c3c29c121e8f62a2da451bf4c337d9aaed3082278b8bdca47",
+      "sha256": "0d381407e060dcbb374dd3dea84920dde0e058c8c1a1f5d057a17590e82a4579",
       "routes": 96,
       "bindings": {
         "8056468e8d07374d7551974412ec5d552678ec7cf1a08ff7b7226f6679f58aea": {
@@ -41282,11 +41394,17 @@
           "name": "动画高清",
           "tvgId": "364",
           "group": "数字"
+        },
+        "4abd6fa31e4cf21ea6df33764fde6d3410b3874387dec4c5cc35727d9a07cb54": {
+          "channel": "c_ed5749017512bd661001c872",
+          "name": "红色影院",
+          "tvgId": "372",
+          "group": "数字"
         }
       }
     },
     "yang-tv": {
-      "sha256": "b2abd836f721858507ac5918c3cc99f5c46228f7c90a30684591da5998e7f83c",
+      "sha256": "4606e20affc6eb1e67da57c5d4277dcff1488047e3c3a9b8c0435682a37f65ff",
       "routes": 1783,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -54408,7 +54526,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "10933709a5531b3977ba92e1cd8fb96ab6b7e6730d90241cfae6e8dbc3c60db7",
+      "sha256": "ea0bfd9808f264899016ff2bc51edad895bd8a8d88616e44679abf440afd05fa",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -59760,8 +59878,8 @@
       }
     },
     "yang-network": {
-      "sha256": "c5f679eec2b0ca320c856c1310771fd28ab6a4722ee89a9986991737895b41de",
-      "routes": 323,
+      "sha256": "7afd169253ffd135dfdf4b5a3bccc042a6cc1438d90214cb261dd922e32632e4",
+      "routes": 621,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -76832,6 +76950,138 @@
           "name": "燃舞蹈-Chisato",
           "tvgId": "",
           "group": "•歪歪「其他」"
+        },
+        "9beaa008c4c846929fbba45da9300161c6d1899c66ac53006e0fd733cab5b315": {
+          "channel": "c_52ac79e6fb1f86888d5e5529",
+          "name": "土豆永不认输",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "30273262048c606f08a591450fe8f69469645aefc9176ee599f6feb5efbb2d5d": {
+          "channel": "c_6d2d11f27463b8a72f3b125e",
+          "name": "水原镜",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "43cfb4bcfde6bf5313a169dc06b9d31dfbdbc8b41a45a2ce44e0bff35065fd8a": {
+          "channel": "c_dc02c1855e92eaf63b89b8bf",
+          "name": "Katie小仙女（年度比赛奋斗版）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "4c650ef9535adfc9493a02538c45222078845feae324fc05a9a68b7548d5cbe9": {
+          "channel": "c_8aebeed275f50805c179563e",
+          "name": "三国杀刘爷爷（益州牧）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "220915614a44f7de11a79cfa33d065e85349400116fa350e7ba827654fb8efcc": {
+          "channel": "c_b0db054f2663512cd56bc82c",
+          "name": "吴柳芳",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "354d0eaa892de71c18a2ec836d6567a6c449316bf38fc91dedf5ae1b2d4ce9e7": {
+          "channel": "c_d80523ea5cebbd84210a6a24",
+          "name": "暴躁萝莉.",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "9198615cb4af49042c860a81520787986c9aec431b25653b2cc4ce71baf663a7": {
+          "channel": "c_5edb46450e0fba0e584ab1c8",
+          "name": "潘敏🍽️",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "cf52c47810ff11107be420777cdc47b23d107d986ca6c41ef878d48b1bc28661": {
+          "channel": "c_b1b4442a9f0728d24aee1e25",
+          "name": "美欢小蛋糕",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "3c3714b58b538e63f29c80b000744bc87c8e400c7b9f6cb50c54a23bd2cec165": {
+          "channel": "c_9e17d8242c88073b838002ef",
+          "name": "豆包象棋",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "bea3b2f9f18dfe4d9ffd53af755a7dc7bfaf982044682bc6d99ca10b06b98fb7": {
+          "channel": "c_3360b8f7eef250475049e939",
+          "name": "郭小川🔥新歌（无足的鸟儿）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "9228246cb366b4aca9ff24d74a32be72340076dfbb3dd37ccd116369a26130bb": {
+          "channel": "c_4e5fc87d29d9040e2a81c143",
+          "name": "韦小妮⁸⁹⁹ 《朵帮》原唱",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "8d5435ecc4263708c452abc1022ca16d1652e73c4db41c3cd206e23acd86e376": {
+          "channel": "c_a3e684b7c1fe25cac0387a85",
+          "name": "饭書書(今晚年度决赛）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "6a3ae2fe348d44d3aed9a5b6f07b04117861efea0dbedd1d6f10972aa2001fa7": {
+          "channel": "c_f7ca31dcd989aa338bbcb1e1",
+          "name": "南枫阿i",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "761743f67a0ca6bdd512d9f2c7716511b953440b6b5076c666310461b4099ab2": {
+          "channel": "c_cdaa83d780cdb631cb70e25c",
+          "name": "小池小池123",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "a16cd596c34df90e5d11851ba3e8939251d2b89a4e1a5a1dbdfe81caaa748b14": {
+          "channel": "c_aee3be970b0517d3b9e5c74d",
+          "name": "思思不爱哭",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "9c88be8ad806cc590885c655b7be8f0f357b48c362e87864686572a2f9597a87": {
+          "channel": "c_70c853850a99a85515461793",
+          "name": "fydaddy",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "7f62a875a30ddd81b60f1857ffc3d1ba038bbcbe7119b3334722de7f34324986": {
+          "channel": "c_a905779fa574b35744ea5a6d",
+          "name": "书香、小辛也",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "261d9cc5771870a0ba099605e44675c13dcaf449aee07c50b2196413f54763b1": {
+          "channel": "c_84721988be20ab4e6794be38",
+          "name": "♥러블리나♥",
+          "tvgId": "",
+          "group": "•SOOP「娱乐」"
+        },
+        "17b63a705bcdddf43dae16f66a2cb552ce172ff7c63be691548e54593abf631c": {
+          "channel": "c_be677e5afb53d1b733c34617",
+          "name": "丁丁",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "236920b98abad646c2ca8847a104ea65e60d784fb641fde19f40a715be7ffe02": {
+          "channel": "c_fb343aa5a5c0f936be578f6a",
+          "name": "睿鑫-喜儿",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "241d0fa369f7efaad1d021733d9913ba556478ad955115ed59e9b1fc181c2250": {
+          "channel": "c_3514f1ac7b8118accc926574",
+          "name": "审判庭的利刃",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "fe355f599d56c8bf4addbb91150b4e351f444f7c00d07f60361c6c62c3c69f37": {
+          "channel": "c_4d65efe5f85172b94de21735",
+          "name": "케리아아",
+          "tvgId": "",
+          "group": "•SOOP「游戏」"
         }
       }
     },
