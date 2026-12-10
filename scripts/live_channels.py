@@ -49,6 +49,12 @@ def title(name):
 
 def public_channels(rows, source_registry=None):
     """Keep route-specific headers/options while sharing channel metadata in all public outputs."""
+    order = (source_registry or {}).get('mergePolicy', {}).get('sourceOrder', [])
+    rank = {key: index for index, key in enumerate(order)}
+
+    def origin_priority(origins):
+        return min((rank.get(key, len(order)) for key in origins), default=len(order))
+
     active = [copy.deepcopy(row) for row in rows if row.get('enabled', True)]
     for row in active:
         # Platform rooms can use TV channel names without being broadcast channels.
@@ -56,6 +62,8 @@ def public_channels(rows, source_registry=None):
         canonical = None if is_platform_group(row.get('group')) else title(row['name'])
         if canonical:
             row['group'], row['name'] = canonical
+            origins = row.get('origins', {})
+            row['urls'].sort(key=lambda address: origin_priority(origins.get(address, ())))
     representatives = {}
     for row in active:
         key = (row['group'], row['name'])
@@ -64,11 +72,10 @@ def public_channels(rows, source_registry=None):
     for row in active:
         first = representatives[(row['group'], row['name'])]
         row['logo'] = first.get('logo', ''); row['tvgId'] = first.get('tvgId', '')
-    order = (source_registry or {}).get('mergePolicy', {}).get('sourceOrder', [])
-    rank = {key: index for index, key in enumerate(order)}
+
     def priority(row):
-        origins = {key for keys in row.get('origins', {}).values() for key in keys}
-        return min((rank.get(key, len(order)) for key in origins), default=len(order))
+        return origin_priority(key for keys in row.get('origins', {}).values() for key in keys)
+
     # Stable ordering within each logical channel: configured source priority, then original order.
     groups = {}
     for row in active: groups.setdefault((row['group'], row['name']), []).append(row)

@@ -77414,6 +77414,42 @@
       "routes": 0,
       "bindings": {},
       "retired": []
+    },
+    "anbola-public": {
+      "sha256": "98a794a1e73e9cd50c1eb5fbd27b4eb422e447b3800c70c1491c525f7c75abbe",
+      "routes": 6,
+      "bindings": {
+        "d03610d3e88ffbe8629bbb5e233444d23c8664a750cc17fc6dc40a0de6a11e36": {
+          "channel": "c_686e053e32f42bf740a1adcb",
+          "name": "CCTV-13 新闻",
+          "tvgId": "",
+          "group": "央视"
+        },
+        "45d6129ea87faa02eb0b620cf859d89b9c2dcfbe0d312e0f7f0038c2fa960ff7": {
+          "channel": "c_d207c96f1abc06ee3bb6fe5c",
+          "name": "CCTV-3 综艺",
+          "tvgId": "",
+          "group": "央视"
+        },
+        "af7204f1a0a4d24602e2df471f971fbdaf12def7254d1bd822a743cd91360cff": {
+          "channel": "c_16e7c4d332e85f8407a45d20",
+          "name": "山西卫视",
+          "tvgId": "",
+          "group": "卫视"
+        },
+        "867caadfdc54a112e31ff686e0d2702d8eb40c3b6213e7b726a5bdc02ab9a86e": {
+          "channel": "c_28ecd82946f1e7c599c8929e",
+          "name": "浙江卫视",
+          "tvgId": "",
+          "group": "卫视"
+        },
+        "3b7fdcd78f338331d27be077e43fb167d87b573927a1af31c1d57fc637edf51b": {
+          "channel": "c_af646410808d76c8c23cd0b7",
+          "name": "湖南卫视",
+          "tvgId": "",
+          "group": "卫视"
+        }
+      }
     }
   }
 }

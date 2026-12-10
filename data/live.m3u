@@ -1,6 +1,7 @@
 #EXTM3U
 #SOURCE-MANIFEST:https://gh-proxy.com/https://raw.githubusercontent.com/yujuanIt/TVSources/source-data/data/live-sources.json
 #SOURCE:{"id":"official-ysp","name":"官方直播 · 央视与卫视","url":"https://www.yangshipin.cn/tv/home"}
+#SOURCE:{"id":"anbola-public","name":"anbola · 公网备用","url":"https://raw.githubusercontent.com/anbola/tvbox/main/lives/public.m3u"}
 #SOURCE:{"id":"88-sports","name":"88直播 · 体育频道","url":"https://www.88zhibo.tv/match/21/live"}
 #SOURCE:{"id":"88-nba","name":"88直播 · NBA赛事","url":"https://www.88zhibo.tv/match/1/live"}
 #SOURCE:{"id":"88-cba","name":"88直播 · CBA赛事","url":"https://www.88zhibo.tv/match/2/live"}
@@ -96,6 +97,8 @@ https://php.jdshipin.com/TVOD/iptv.php?id=cctv3
 #EXTINF:-1 tvg-id="cctv3" tvg-name="CCTV-3 综艺" group-title="央视" x-sync-id="c_d207c96f1abc06ee3bb6fe5c" x-source-id="official-ysp" x-source-name="官方直播 · 央视与卫视",CCTV-3 综艺
 #EXTHTTP:{"User-Agent":"qqlive","Referer":"https://live.cctv.cn/"}
 https://www.yangshipin.cn/tv/home?pid=600001801&cnlid=2024068501&defn=fhd
+#EXTINF:-1 tvg-id="cctv3" tvg-name="CCTV-3 综艺" group-title="央视" x-sync-id="c_d207c96f1abc06ee3bb6fe5c" x-source-id="anbola-public" x-source-name="anbola · 公网备用",CCTV-3 综艺
+http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央视" x-sync-id="c_e561f3bec9468c88122bdc66" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",CCTV-3
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央视" x-sync-id="c_e561f3bec9468c88122bdc66" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",CCTV-3
@@ -488,6 +491,8 @@ https://cdn.qd.je/163189/cctv13-2
 #EXTINF:-1 tvg-id="cctv13" tvg-name="CCTV-13 新闻" group-title="央视" x-sync-id="c_686e053e32f42bf740a1adcb" x-source-id="official-ysp" x-source-name="官方直播 · 央视与卫视",CCTV-13 新闻
 #EXTHTTP:{"User-Agent":"qqlive","Referer":"https://live.cctv.cn/"}
 https://www.yangshipin.cn/tv/home?pid=600001811&cnlid=2029797201&defn=fhd
+#EXTINF:-1 tvg-id="cctv13" tvg-name="CCTV-13 新闻" group-title="央视" x-sync-id="c_686e053e32f42bf740a1adcb" x-source-id="anbola-public" x-source-name="anbola · 公网备用",CCTV-13 新闻
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="央视" x-sync-id="c_01b9e7b4c95f01a6fdfef9d9" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",CCTV-13
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="央视" x-sync-id="c_01b9e7b4c95f01a6fdfef9d9" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",CCTV-13
@@ -1176,7 +1181,7 @@ http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="地方卫视" x-sync-id="c_28ecd82946f1e7c599c8929e" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="地方卫视" x-sync-id="c_af646410808d76c8c23cd0b7" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",湖南卫视
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="地方卫视" x-sync-id="c_af646410808d76c8c23cd0b7" x-source-id="anbola-public,guovin-ipv4" x-source-name="anbola · 公网备用 / IPTV IPv4 · 综合",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="地方卫视" x-sync-id="c_af646410808d76c8c23cd0b7" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",湖南卫视
 http://107.150.60.122/live/hnwshd.m3u8
@@ -1540,8 +1545,10 @@ http://iptv.huuc.edu.cn/hls/zjhd.m3u8
 https://zby.130519.xyz/PLTV/11/224/3221225727/index.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="地方卫视" x-sync-id="c_28ecd82946f1e7c599c8929e" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",浙江卫视
 http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="地方卫视" x-sync-id="c_28ecd82946f1e7c599c8929e" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="地方卫视" x-sync-id="c_28ecd82946f1e7c599c8929e" x-source-id="anbola-public,guovin-ipv6" x-source-name="anbola · 公网备用 / IPTV IPv6 · 需要 IPv6 网络",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="地方卫视" x-sync-id="c_28ecd82946f1e7c599c8929e" x-source-id="anbola-public" x-source-name="anbola · 公网备用",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/湖南卫视.png" group-title="地方卫视" x-sync-id="c_6893cc347e5212ba12191943" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",湖南卫视
 http://iptv.huuc.edu.cn/hls/hunanhd.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/湖南卫视.png" group-title="地方卫视" x-sync-id="c_6893cc347e5212ba12191943" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",湖南卫视
@@ -1684,6 +1691,8 @@ http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221
 https://zby.130519.xyz/PLTV/11/224/3221226113/index.m3u8
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="地方卫视" x-sync-id="c_16e7c4d332e85f8407a45d20" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",山西卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227016/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ESb5Qr3NTpE2ZugIroKoyTw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="地方卫视" x-sync-id="c_16e7c4d332e85f8407a45d20" x-source-id="anbola-public" x-source-name="anbola · 公网备用",山西卫视
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="地方卫视" x-sync-id="c_0785f7719f302c73dab0ea40" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",陕西卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226999/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EsGLKaSqf0wDZMbAjeQtfyw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/四川卫视.png" group-title="地方卫视" x-sync-id="c_856172d8058d9b3a1e76fe12" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",四川卫视

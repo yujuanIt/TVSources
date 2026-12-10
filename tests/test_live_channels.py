@@ -63,6 +63,24 @@ class LiveChannelTests(unittest.TestCase):
         self.assertTrue(all(row['logo'] == rows[1]['logo'] for row in out[:3]))
         self.assertEqual('央视一套（我改的名）', out[3]['name'])
 
+    def test_sorted_source_priority_applies_to_urls_with_shared_playback_options(self):
+        first = 'https://relay.test/first'
+        second = 'https://relay.test/second'
+        backup = 'https://direct.test/backup'
+        official = channel('浙江卫视', 'https://official.test/live', 'official', '卫视')
+        relay = channel('浙江卫视 HD', first, 'relay', '卫视', headers={'Referer': 'https://provider.test/'})
+        relay['urls'].extend([second, backup])
+        relay['origins'][second] = ['relay']
+        relay['origins'][backup] = ['relay', 'backup']
+
+        out = live_channels.public_channels([relay, official], {'mergePolicy': {'sourceOrder': ['official', 'backup', 'relay']}})
+
+        self.assertEqual(official['urls'], out[0]['urls'])
+        self.assertEqual([backup, first, second], out[1]['urls'])
+        self.assertEqual([first, second, backup], relay['urls'])
+        self.assertEqual(relay['headers'], out[1]['headers'])
+        self.assertEqual(relay['origins'], out[1]['origins'])
+
     def test_platform_rooms_keep_their_original_group_and_title_even_when_named_after_tv_channels(self):
         rows = [channel('CCTV1高清', 'https://room.test/cctv', group='虎牙 · 体育',
                         logo='https://img.test/room.png', tvgId='room-1',

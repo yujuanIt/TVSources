@@ -25,6 +25,31 @@
       "note": "官方页面入口由新版居安影院在播放时请求央视频匿名接口，临时播放地址不写入静态清单。2026-10-16 本机验证 HLS 清单与视频分片可读，不代表所有地区或时段均可播放；不可用时回退原 IPTV 线路。"
     },
     {
+      "id": "anbola-public",
+      "name": "anbola · 公网备用",
+      "url": "https://raw.githubusercontent.com/anbola/tvbox/main/lives/public.m3u",
+      "format": "m3u",
+      "enabled": true,
+      "headers": {},
+      "selection": {
+        "mode": "keep-selected",
+        "names": [
+          "CCTV-3 综艺",
+          "CCTV-13 新闻",
+          "湖南卫视",
+          "浙江卫视",
+          "山西卫视"
+        ]
+      },
+      "lastImport": {
+        "date": "2026-12-10",
+        "sha256": "98a794a1e73e9cd50c1eb5fbd27b4eb422e447b3800c70c1491c525f7c75abbe",
+        "channels": 5,
+        "routes": 6
+      },
+      "note": "同步已抽查的央视和卫视公网线路。2026-12-10 首次导入读取清单及连续两个媒体分片，官方入口优先。"
+    },
+    {
       "id": "88-sports",
       "name": "88直播 · 体育频道",
       "url": "https://www.88zhibo.tv/match/21/live",
@@ -238,6 +263,7 @@
   "mergePolicy": {
     "sourceOrder": [
       "official-ysp",
+      "anbola-public",
       "88-sports",
       "88-nba",
       "88-cba",
