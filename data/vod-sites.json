@@ -17,7 +17,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <二修嘟嘟>",
+      "name": "片单┃ <修复所有>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -6057,13 +6057,13 @@
       "api": "csp_Market",
       "searchable": 0,
       "changeable": 0,
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/market.json",
+      "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/market.json",
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "商店"
       },
       "_syncId": "a80e579425510f2b775bb3a62bdc7634"
@@ -6080,7 +6080,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "泥巴"
       },
       "_syncId": "f43341cfc9de400353afa3f5d8df8db4"
@@ -6097,7 +6097,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "星星"
       },
       "_syncId": "e1aade8e30e305d0eddc7f92a3e7932d"
@@ -6111,14 +6111,14 @@
       "changeable": 0,
       "ext": {
         "token": "影視天下第一",
-        "filter": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/wogg.json"
+        "filter": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/wogg.json"
       },
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "玩偶"
       },
       "_syncId": "d53f697a8169fbb9e7e2c3763761a8eb"
@@ -6130,13 +6130,13 @@
       "api": "csp_Jianpian",
       "searchable": 1,
       "changeable": 1,
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
+      "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "賤賤"
       },
       "_syncId": "db9ad334354a9065b21e60968f53879c"
@@ -6148,13 +6148,13 @@
       "api": "csp_XPathMacFilter",
       "searchable": 1,
       "changeable": 1,
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
+      "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "獨播"
       },
       "_syncId": "0a8482e39098c4d1edd6cfc90f8a9801"
@@ -6205,7 +6205,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "haiwaikan"
       },
       "_syncId": "367a603df6b2a4fd41ef9bab0f4541d8"
@@ -6217,13 +6217,13 @@
       "api": "csp_Douban",
       "searchable": 0,
       "changeable": 1,
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/douban.json",
+      "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/douban.json",
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "豆瓣"
       },
       "_syncId": "1eb785f82ee0c69e0e7420f4e903e66f"
@@ -6241,7 +6241,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "新6V"
       },
       "_syncId": "95ad7e00215b315486a4c6441497d5b2"
@@ -6261,7 +6261,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "看球"
       },
       "_syncId": "8fe9bb748bdc72674168bfcb8f073acb"
@@ -6278,7 +6278,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "暴風"
       },
       "_syncId": "25d0d9a29ee5f8c8c2d050cec27a7335"
@@ -6295,7 +6295,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "索尼"
       },
       "_syncId": "e3810fb88d91c13f1a5adcf07ad4149a"
@@ -6312,7 +6312,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "快帆"
       },
       "_syncId": "e2db4fb3a7b178740dd7c0411311c99d"
@@ -6329,7 +6329,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "量子"
       },
       "_syncId": "43d23825dbe88228d59b5727a03ca339"
@@ -6346,7 +6346,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "非凡"
       },
       "_syncId": "a6dd28f771b8e0514be3046f5ab6e923"
@@ -6363,7 +6363,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "櫻花"
       },
       "_syncId": "c1625e860eb9ed5c4b3e08f096e5f46a"
@@ -6380,7 +6380,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "巴士"
       },
       "_syncId": "f065c4e797bb4be09034bb4d5a6276b5"
@@ -6397,7 +6397,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "異界"
       },
       "_syncId": "5545170ebaeb099a50e1b1fd8a14d27d"
@@ -6414,7 +6414,7 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/bili.json",
+        "json": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/bili.json",
         "type": "帕梅拉#太极拳#广场舞#演唱会",
         "cookie": ""
       },
@@ -6423,7 +6423,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "哔哩"
       },
       "_syncId": "762a4b6efad7f27d7c98880c712d191e"
@@ -6432,7 +6432,7 @@
       "key": "bili_open",
       "name": "哔哩貓",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/cat/js/bili_open.js",
+      "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/cat/js/bili_open.js",
       "searchable": 1,
       "changeable": 0,
       "ext": {
@@ -6444,7 +6444,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "bili_open"
       },
       "_syncId": "e7bae563497f7c97050f0df6dd685a64"
@@ -6461,7 +6461,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "酷狗"
       },
       "_syncId": "27b1a484ec584d076e336b6ebd84b546"
@@ -6478,7 +6478,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "本地"
       },
       "_syncId": "d2f0fa0549098d45043d2c07da026a6b"
@@ -6490,13 +6490,13 @@
       "api": "csp_AList",
       "searchable": 1,
       "changeable": 0,
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+      "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "AList"
       },
       "_syncId": "d88cee08f2e4ae49fdaf546fcbe5b42b"
@@ -6508,13 +6508,13 @@
       "api": "csp_WebDAV",
       "searchable": 0,
       "changeable": 0,
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
+      "ext": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
       "enabled": true,
       "context": "fongmi",
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "WebDAV"
       },
       "_syncId": "8dfe92adc63a90c3d905db861dcc7a48"
@@ -6531,7 +6531,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "JustLive"
       },
       "_syncId": "f971fd2a0acdfd53debe61897ad58ccc"
@@ -6548,7 +6548,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "七夜"
       },
       "_syncId": "d84ae6ab059ad2de0e7a01446fa1d1b7"
@@ -6565,7 +6565,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "易搜"
       },
       "_syncId": "71ab001ad1781be400a0d06d53062674"
@@ -6582,7 +6582,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "雲搜"
       },
       "_syncId": "221d78c8aa7b3403aa2dbd563f85d68c"
@@ -6599,7 +6599,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "盤搜"
       },
       "_syncId": "0edfd5cc1cef48c76def6a0c1a869719"
@@ -6616,7 +6616,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "紙條搜"
       },
       "_syncId": "64b2d09278ec37c80edf41b62c41dcdb"
@@ -6633,7 +6633,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "盤搜索"
       },
       "_syncId": "0f555d8f0819361b817d0b21fd863937"
@@ -6651,7 +6651,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "找資源"
       },
       "_syncId": "b8b4779af310e50a3a31cea63eb7ce26"
@@ -6669,7 +6669,7 @@
       "origin": {
         "source": "fongmi",
         "name": "FongMI线路",
-        "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
         "key": "push_agent"
       },
       "_syncId": "145c2262dd7977eccd3a7b44c564f1b3"
@@ -6688,7 +6688,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_LocalFile"
       },
       "_syncId": "b3ee7bbbc070475f20f43d83851fc075"
@@ -6697,15 +6697,15 @@
       "key": "drpy_js_豆瓣",
       "name": "豆瓣[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/drpy.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/drpy.js",
       "searchable": 1,
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "drpy_js_豆瓣"
       },
       "_syncId": "74ffc172ff4c0ef62344d2ef843129dc"
@@ -6714,15 +6714,15 @@
       "key": "drpy_js_奇珍异兽",
       "name": "奇珍异兽[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/奇珍异兽.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/奇珍异兽.js",
       "searchable": 1,
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "drpy_js_奇珍异兽"
       },
       "_syncId": "f7569572868e3be22d64f0ea8853e730"
@@ -6731,15 +6731,15 @@
       "key": "drpy_js_优酷",
       "name": "优酷[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/优酷.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/优酷.js",
       "searchable": 1,
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "drpy_js_优酷"
       },
       "_syncId": "ecc02693f1588414f0078124880b3b47"
@@ -6748,15 +6748,15 @@
       "key": "drpy_js_腾云驾雾",
       "name": "腾云驾雾[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/腾云驾雾.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/腾云驾雾.js",
       "searchable": 1,
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "drpy_js_腾云驾雾"
       },
       "_syncId": "127f6a31b4585c8208718c16645399aa"
@@ -6765,15 +6765,15 @@
       "key": "drpy_js_百忙无果",
       "name": "百忙无果[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/百忙无果.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/百忙无果.js",
       "searchable": 1,
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "drpy_js_百忙无果"
       },
       "_syncId": "c6ae39f7fe1a22ebc8994bbd365b8349"
@@ -6791,7 +6791,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "push_agent"
       },
       "_syncId": "f7b26b5e6c48371db847edc872ea1511"
@@ -6810,7 +6810,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_New6v"
       },
       "_syncId": "16b3df73a85db1e562aa6b5918d5965f"
@@ -6828,7 +6828,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_DyGod"
       },
       "_syncId": "cde4d5c6b2058deea03950679e392750"
@@ -6846,7 +6846,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_QnMp4"
       },
       "_syncId": "f31e91cdee0d8574a1a978f51dcff0cf"
@@ -6865,7 +6865,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_MeijuTT"
       },
       "_syncId": "557bca79ca8eda532e50acb15347b833"
@@ -6883,7 +6883,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_BLSGod"
       },
       "_syncId": "9d498dc84ecef0b0c4ca75348058f490"
@@ -6901,7 +6901,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Xunlei8"
       },
       "_syncId": "5f79f781021b47297926b20fbdc1452f"
@@ -6919,7 +6919,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "360_spider"
       },
       "_syncId": "6b419671e4dbc88316584d4af45a8c7e"
@@ -6938,7 +6938,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_JianPian"
       },
       "_syncId": "b17a4bba8c2cab622d34d1c6a3240b57"
@@ -6957,7 +6957,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Ikanbot"
       },
       "_syncId": "d373070f1a981a82a46a70dbbba4514f"
@@ -6970,13 +6970,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/Bili.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/Bili.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Bili"
       },
       "_syncId": "c88def105e5135bbf21e398eb65dcd4a"
@@ -6989,13 +6989,13 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/幼儿乐园.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/幼儿乐园.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Bili幼儿"
       },
       "_syncId": "a64b754274cfe83e4ac32e04e26d604a"
@@ -7008,13 +7008,13 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/少儿教育.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/少儿教育.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Bili少儿"
       },
       "_syncId": "676073c397e2603b08871917c3e3e923"
@@ -7027,13 +7027,13 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/小学课堂.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/小学课堂.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Bili小学"
       },
       "_syncId": "aa2d016833b79423e1e0e62beea0adac"
@@ -7046,13 +7046,13 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/初中课堂.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/初中课堂.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Bili初中"
       },
       "_syncId": "a937901dc586b75d66f09e77c9aaba3e"
@@ -7065,13 +7065,13 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/高中课堂.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/biliext/高中课堂.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Bili高中"
       },
       "_syncId": "8d911e692ed6284c824f0e44722cd754"
@@ -7080,17 +7080,17 @@
       "key": "JS哔哩直播",
       "name": "哔哩直播[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/哔哩直播.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/哔哩直播.js",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "JS哔哩直播"
       },
       "_syncId": "d1431b9fdd82c636061d4da45084ca60"
@@ -7103,13 +7103,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/戏曲多多.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/戏曲多多.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_戏曲多多"
       },
       "_syncId": "9f6b5bbf8d34fcadd5d613f1b1c0e803"
@@ -7122,13 +7122,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/兔小贝.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/兔小贝.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_兔小贝"
       },
       "_syncId": "6b05ab758d8dc212090b1d4cc8bfe618"
@@ -7141,13 +7141,13 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/兔小贝2.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/兔小贝2.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_兔小贝2"
       },
       "_syncId": "d7a6c51eca979f87e9bf8a05fb5da841"
@@ -7160,13 +7160,13 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/播视童趣.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/播视童趣.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_播视童趣"
       },
       "_syncId": "77af8888d2964a207056b7ce59218cfb"
@@ -7179,13 +7179,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风铃动漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风铃动漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_风铃动漫"
       },
       "_syncId": "df546ae2816c87d6fd8d05db68a6ca7c"
@@ -7198,13 +7198,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_樱花动漫"
       },
       "_syncId": "ddc6035b12cf2e8f4207e99ebb84dbe2"
@@ -7217,13 +7217,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_去看吧动漫"
       },
       "_syncId": "e492dff88be4a1aab71ffc9d3c3feae9"
@@ -7236,13 +7236,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_嗷呜动漫"
       },
       "_syncId": "40ba6e7d7067773146ae508eb2d720b6"
@@ -7255,13 +7255,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_动漫巴士"
       },
       "_syncId": "1661dea873e0c2715ad3b6dc8438fea3"
@@ -7274,13 +7274,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/路漫漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/路漫漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_路漫漫"
       },
       "_syncId": "c88000293911bdd92e80f48bf1abef1e"
@@ -7293,13 +7293,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/番茶动漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/番茶动漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_番茶动漫"
       },
       "_syncId": "3de11027de16288708ad6100f0855507"
@@ -7312,13 +7312,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/age动漫.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/age动漫.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_age动漫"
       },
       "_syncId": "4af1aed4db93ea311d219cba96701c78"
@@ -7331,13 +7331,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧五五.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧五五.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_短剧五五"
       },
       "_syncId": "49c1d91ae2b3d7a92ab1b119d5c36631"
@@ -7350,13 +7350,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/农民影视.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/农民影视.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_农民影视"
       },
       "_syncId": "6626cb53a151c7a26ee1703f8a9b804d"
@@ -7369,14 +7369,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json",
       "click": "document.getElementsByClassName(\"play_btn\")[0].click()",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_骚火电影VIP"
       },
       "_syncId": "b102512105351342a211ff363914c529"
@@ -7389,13 +7389,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看电影.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看电影.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_爱看电影"
       },
       "_syncId": "00cd2f3c66bb71a41655077dd38dc3d0"
@@ -7408,13 +7408,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/低端影视.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/低端影视.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_低端影视"
       },
       "_syncId": "a69817f94abb41ee9ef170f3faa00af8"
@@ -7427,13 +7427,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_看影网"
       },
       "_syncId": "f1e5558aa50373ac213214cbd127d338"
@@ -7446,13 +7446,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/好影快看.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/好影快看.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_好影快看"
       },
       "_syncId": "e2f660d77c6f244ec77ff60543f9cbc9"
@@ -7461,15 +7461,15 @@
       "key": "drpy_js_金牌",
       "name": "金牌影视[js]",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/金牌影视.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/金牌影视.js",
       "searchable": 1,
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "drpy_js_金牌"
       },
       "_syncId": "714c612fa469234dc73b57f147e0ae7f"
@@ -7524,7 +7524,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "柚子资源"
       },
       "_syncId": "78056d8d6530b72c673abcc4a060ead4"
@@ -7533,8 +7533,8 @@
       "key": "DRJS_虎牙",
       "name": "虎牙直播(JS)",
       "type": 3,
-      "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/虎牙直播.js",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/虎牙直播.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
@@ -7543,7 +7543,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "DRJS_虎牙"
       },
       "_syncId": "1f2404b36b43ec2d14278eddae7e37bc"
@@ -7556,13 +7556,13 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/虎牙直播.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/虎牙直播.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_虎牙直播"
       },
       "_syncId": "6d24a1b3b70f40de4f5b4fccc8729cbe"
@@ -7575,13 +7575,13 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/斗鱼直播.json",
+      "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/斗鱼直播.json",
       "enabled": true,
       "context": "xyq",
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_XYQHiker_斗鱼直播"
       },
       "_syncId": "4243f39684ea1af11746464b6a5e721c"
@@ -7599,7 +7599,7 @@
       "origin": {
         "source": "xyq",
         "name": "香雅情",
-        "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+        "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
         "key": "csp_Djuu"
       },
       "_syncId": "3f19b141bbc61d137677185c84d3b550"
@@ -8911,7 +8911,7 @@
     "fantaiying": {
       "name": "饭太硬 · 点播与直播",
       "url": "http://www.xn--sss604efuw.net/tv",
-      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/17d9edc960abb9846381a33009c8b0e7.jpg;md5;847e8bd93214a132475af1099e4cac05",
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005",
       "hosts": [
         "fiizvfck.top=cmcc.vvvv.ee",
         "sub.ottiptv.cc=cmcc.vvvv.ee"
@@ -10054,8 +10054,8 @@
     },
     "fongmi": {
       "name": "FongMI线路",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
-      "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar;md5;41c87635d7592069884a5dafa12acabe",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
+      "spider": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar;md5;41c87635d7592069884a5dafa12acabe",
       "rules": [
         {
           "name": "proxy",
@@ -10238,13 +10238,13 @@
     },
     "xyq": {
       "name": "香雅情",
-      "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "spider": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
       "parses": [
         {
           "name": "Web聚合",
           "type": 3,
-          "url": "https://gh-proxy.org/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/Web"
+          "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/Web"
         },
         {
           "name": "-咸鱼-",
