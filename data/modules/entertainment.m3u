@@ -1,6 +1,7 @@
 #EXTM3U
 #SOURCE-MANIFEST:https://yujuanit.github.io/TVSources/data/live-sources.json
 #SOURCE:{"id":"official-ysp","name":"官方直播 · 央视与卫视","url":"https://www.yangshipin.cn/tv/home"}
+#SOURCE:{"id":"anbola-public","name":"anbola · 公网备用","url":"https://raw.githubusercontent.com/anbola/tvbox/main/lives/public.m3u"}
 #SOURCE:{"id":"88-sports","name":"88直播 · 体育频道","url":"https://www.88zhibo.tv/match/21/live"}
 #SOURCE:{"id":"88-nba","name":"88直播 · NBA赛事","url":"https://www.88zhibo.tv/match/1/live"}
 #SOURCE:{"id":"88-cba","name":"88直播 · CBA赛事","url":"https://www.88zhibo.tv/match/2/live"}
