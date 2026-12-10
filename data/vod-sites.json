@@ -16,6 +16,14 @@
       "enabled": true
     },
     {
+      "key": "app_changzhang",
+      "name": "厂长 · M3U8 直连",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8/",
+      "enabled": true,
+      "searchable": 1
+    },
+    {
       "key": "点我切源",
       "name": "片单┃ <修复所有>",
       "type": 3,
