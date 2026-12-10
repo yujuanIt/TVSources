@@ -811,14 +811,20 @@ https://migu.yang-1989.xyz/ysp/pbykc5.m3u8
 https://iptv.yang-1989.xyz/cn/tyqyp6.m3u8
 #EXTINF:-1 tvg-id="343" tvg-name="CGTN英语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN英语
 rtp://239.3.1.215:4220
+#EXTINF:-1 tvg-id="343" tvg-name="CGTN英语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN.png" group-title="央视",CGTN英语
+https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="344" tvg-name="CGTN纪录" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Doc.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN纪录
 rtp://239.3.1.216:4220
+#EXTINF:-1 tvg-id="344" tvg-name="CGTN纪录" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Doc.png" group-title="央视",CGTN纪录
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-id="345" tvg-name="CGTN西语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Espanol.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN西语
 rtp://239.3.1.217:4220
 #EXTINF:-1 tvg-id="346" tvg-name="CGTN法语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Francis.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN法语
 rtp://239.3.1.218:4220
 #EXTINF:-1 tvg-id="347" tvg-name="CGTN阿语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Arabic.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN阿语
 rtp://239.3.1.219:4220
+#EXTINF:-1 tvg-id="347" tvg-name="CGTN阿语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Arabic.png" group-title="央视",CGTN阿语
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="348" tvg-name="CGTN俄语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Russian.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN俄语
 rtp://239.3.1.220:4220
 #EXTINF:-1 tvg-id="CGTN 記錄頻道" tvg-name="CGTN 记录频道" tvg-logo="https://iptv.yang-1989.xyz/logo/CGTN%E7%BA%AA%E5%BD%95.webp" group-title="央视" x-source-id="yang-mytv" x-source-name="myTV · 港澳",CGTN 记录频道
