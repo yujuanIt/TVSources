@@ -59878,8 +59878,8 @@
       }
     },
     "yang-network": {
-      "sha256": "0a9f2f2b1b1877d8a4c6f58216bc32358fb4874ee634c0984debcf9b4e913a0a",
-      "routes": 400,
+      "sha256": "e6e667b37587df0ed33083a43de7aa19ca65b6eade1ab4b42c35a1a826a39298",
+      "routes": 361,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77082,6 +77082,12 @@
           "name": "케리아아",
           "tvgId": "",
           "group": "•SOOP「游戏」"
+        },
+        "8e2215a6794fed3fb646831433459fcf31914093edd116b12f3ca59f0d87b1a2": {
+          "channel": "c_10dd7f2e9b6e03815bce4616",
+          "name": "梦幻麻包包（畅玩服经验小作坊）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
