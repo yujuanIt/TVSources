@@ -826,12 +826,6 @@ rtp://239.3.1.216:4220
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="347" tvg-name="CGTN阿语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Arabic.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN阿语
 rtp://239.3.1.219:4220
-#EXTINF:-1 tvg-id="345" tvg-name="CGTN西语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Espanol.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN西语
-rtp://239.3.1.217:4220
-#EXTINF:-1 tvg-id="346" tvg-name="CGTN法语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Francis.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN法语
-rtp://239.3.1.218:4220
-#EXTINF:-1 tvg-id="348" tvg-name="CGTN俄语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Russian.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN俄语
-rtp://239.3.1.220:4220
 #EXTINF:-1 tvg-id="CGTN 記錄頻道" tvg-name="CGTN 记录频道" tvg-logo="https://iptv.yang-1989.xyz/logo/CGTN%E7%BA%AA%E5%BD%95.webp" group-title="央视" x-source-id="yang-mytv" x-source-name="myTV · 港澳",CGTN 记录频道
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -846,6 +840,12 @@ https://iptv.yang-1989.xyz/myTV/4a8h4g.mpd
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/myTV/sqhds2.mpd
+#EXTINF:-1 tvg-id="345" tvg-name="CGTN西语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Espanol.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN西语
+rtp://239.3.1.217:4220
+#EXTINF:-1 tvg-id="346" tvg-name="CGTN法语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Francis.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN法语
+rtp://239.3.1.218:4220
+#EXTINF:-1 tvg-id="348" tvg-name="CGTN俄语" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/CCTV/CGTN-Russian.png" group-title="央视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",CGTN俄语
+rtp://239.3.1.220:4220
 #EXTINF:-1 tvg-id="cctvfyjc" tvg-name="CCTV · 风云剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云剧场.png" group-title="央视" x-source-id="official-ysp" x-source-name="官方直播 · 央视与卫视",CCTV · 风云剧场
 #EXTVLCOPT:http-user-agent=qqlive
 #EXTVLCOPT:http-referrer=https://live.cctv.cn/
@@ -1115,10 +1115,10 @@ https://zby.130519.xyz/PLTV/11/224/3221226106/index.m3u8
 #EXTVLCOPT:http-referrer=https://live.cctv.cn/
 #EXTHTTP:{"User-Agent":"qqlive","Referer":"https://live.cctv.cn/"}
 https://www.yangshipin.cn/tv/home?pid=600002520&cnlid=2024054703&defn=fhd
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://iptv.yang-1989.xyz/logo/浙江卫视.webp" group-title="地方卫视" x-source-id="anbola-public,guovin-ipv6" x-source-name="anbola · 公网备用 / IPTV IPv6 · 需要 IPv6 网络",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://iptv.yang-1989.xyz/logo/浙江卫视.webp" group-title="地方卫视" x-source-id="anbola-public" x-source-name="anbola · 公网备用",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://iptv.yang-1989.xyz/logo/浙江卫视.webp" group-title="地方卫视" x-source-id="anbola-public,guovin-ipv6" x-source-name="anbola · 公网备用 / IPTV IPv6 · 需要 IPv6 网络",浙江卫视
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://iptv.yang-1989.xyz/logo/浙江卫视.webp" group-title="地方卫视" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",浙江卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://iptv.yang-1989.xyz/logo/浙江卫视.webp" group-title="地方卫视" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",浙江卫视
@@ -4606,64 +4606,6 @@ https://cdn.qd.je/163189/dsyp
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/myTV/rvmj3g.mpd
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",凤凰资讯
-http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
-http://r.jdshipin.com/0Rp07
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
-http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
-https://cdn6.163189.xyz/163189/fhzx
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
-https://hls-gateway.vpstv.net/streams/476958.m3u8
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
-http://php.jdshipin.com/TVOD/iptv.php?id=fhzx2
-#EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",TVBS亚洲
-http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",无线新闻
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
-https://cdn6.163189.xyz/163189/wxxw
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
-http://r.jdshipin.com/CkuBd
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
-http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
-http://php.jdshipin.com:8880/smt.php?id=inews_twn
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
-http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
-#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",东森超视
-http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
-https://stream1.freetv.fun/dong-sen-chao-shi-4.m3u8
-#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
-https://smart.pendy.dpdns.org/Smart.php?id=ettvsuper
-#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
-https://stream1.freetv.fun/dong-sen-chao-shi-2.m3u8
-#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
-https://stream1.freetv.fun/dong-sen-chao-shi-7.ctv
-#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
-https://stream1.freetv.fun/dong-sen-chao-shi-8.m3u8
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",天映经典
-http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=1919463
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
-http://o11.163189.xyz/stream/live/ccm/
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
-https://php.jdshipin.com:2096/smt.php?id=Celestial2
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
-http://smt.1678520.xyz/smt3.2.3.php?id=Celestial2
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
-https://hls-gateway.vpstv.net/streams/709488.m3u8
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
-http://php.jdshipin.com:8880/smt.php?id=Celestial2
-#EXTINF:-1 tvg-id="龙祥电影" tvg-name="龙祥电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙祥电影.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",龙祥电影
-http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825
-#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森洋片.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",东森洋片
-http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34904
-#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森洋片.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森洋片
-https://hls-gateway.vpstv.net/streams/476997.m3u8
 #EXTINF:-1 tvg-id="fm-646" tvg-name="香港之声" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202306%2F12%2F18%2F1E202306121836.jpg" group-title="港澳台" x-source-id="yang-tv" x-source-name="电视 · IPTV",香港之声
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
@@ -5569,6 +5511,64 @@ https://iptv.yang-1989.xyz/myTV/kf3qcc.mpd
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/myTV/v23k5d.mpd
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",凤凰资讯
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
+http://r.jdshipin.com/0Rp07
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
+https://cdn6.163189.xyz/163189/fhzx
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
+https://hls-gateway.vpstv.net/streams/476958.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",凤凰资讯
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzx2
+#EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",TVBS亚洲
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",无线新闻
+https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
+https://cdn6.163189.xyz/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
+http://r.jdshipin.com/CkuBd
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
+http://cdn9.163189.xyz/smt1.1.php?id=inews_twn
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
+http://php.jdshipin.com:8880/smt.php?id=inews_twn
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",无线新闻
+http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
+#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
+https://stream1.freetv.fun/dong-sen-chao-shi-4.m3u8
+#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
+https://smart.pendy.dpdns.org/Smart.php?id=ettvsuper
+#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
+https://stream1.freetv.fun/dong-sen-chao-shi-2.m3u8
+#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
+https://stream1.freetv.fun/dong-sen-chao-shi-7.ctv
+#EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森超视
+https://stream1.freetv.fun/dong-sen-chao-shi-8.m3u8
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",天映经典
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=1919463
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
+http://o11.163189.xyz/stream/live/ccm/
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
+https://php.jdshipin.com:2096/smt.php?id=Celestial2
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
+http://smt.1678520.xyz/smt3.2.3.php?id=Celestial2
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
+https://hls-gateway.vpstv.net/streams/709488.m3u8
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",天映经典
+http://php.jdshipin.com:8880/smt.php?id=Celestial2
+#EXTINF:-1 tvg-id="龙祥电影" tvg-name="龙祥电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙祥电影.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",龙祥电影
+http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825
+#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森洋片.png" group-title="港澳台" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",东森洋片
+http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34904
+#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森洋片.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",东森洋片
+https://hls-gateway.vpstv.net/streams/476997.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",香港卫视
 http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="港澳台" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",香港卫视
@@ -6143,6 +6143,34 @@ https://migu.yang-1989.xyz/migu/9ackkn.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://migu.yang-1989.xyz/migu/39dxr5.m3u8
+#EXTINF:-1 tvg-id="fm-359" tvg-name="北京体育广播" tvg-logo="https://ytmedia.radio.cn/25010/adfile/202607/27/23/b2026072723341.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",北京体育广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/7ttn9w.m3u8
+#EXTINF:-1 tvg-id="fm-424" tvg-name="南京体育广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202412%2F04%2F10%2FdkJuzmPKVSUBKt3cO46FNGpSiVQjUo2hcsckMbnQyQj2n2024120410883.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",南京体育广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/94xdhk.m3u8
+#EXTINF:-1 tvg-id="fm-520" tvg-name="山东体育休闲广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202409%2F10%2F21%2FuNd3iTBKmLj72024091021147.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",山东体育休闲广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/byrhmq.m3u8
+#EXTINF:-1 tvg-id="fm-764" tvg-name="秦皇岛体育音乐广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10593013.png" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",秦皇岛体育音乐广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/zhvg9y.m3u8
+#EXTINF:-1 tvg-id="fm-820" tvg-name="大连体育广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10608969.png" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",大连体育广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/7wn5pe.m3u8
+#EXTINF:-1 tvg-id="fm-845" tvg-name="五星体育广播" tvg-logo="https://img-ossimg.ajmide.com/program/1CMhRD.png" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",五星体育广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/szk7m5.m3u8
+#EXTINF:-1 tvg-id="fm-1005" tvg-name="青岛音乐体育广播" tvg-logo="https://ytmedia.radio.cn/25010/adfile/202607/08/09/952qpSnAj3tdMRXpLZDZV4aD2026070809607.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",青岛音乐体育广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/jqyeye.m3u8
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东体育.png" group-title="体育" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",广东体育
 http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东体育.png" group-title="体育" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",广东体育
@@ -6175,34 +6203,6 @@ rtp://239.3.1.126:8001
 https://zby.130519.xyz/PLTV/11/224/3221226118/index.m3u8
 #EXTINF:-1 tvg-id="67" tvg-name="睛彩篮球" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiLanQiu.png" group-title="体育" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",睛彩篮球
 http://[2409:8087:1a01:df::4055]:80/TVOD/88888888/224/3221225901/main.m3u8
-#EXTINF:-1 tvg-id="fm-359" tvg-name="北京体育广播" tvg-logo="https://ytmedia.radio.cn/25010/adfile/202607/27/23/b2026072723341.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",北京体育广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/7ttn9w.m3u8
-#EXTINF:-1 tvg-id="fm-424" tvg-name="南京体育广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202412%2F04%2F10%2FdkJuzmPKVSUBKt3cO46FNGpSiVQjUo2hcsckMbnQyQj2n2024120410883.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",南京体育广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/94xdhk.m3u8
-#EXTINF:-1 tvg-id="fm-520" tvg-name="山东体育休闲广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202409%2F10%2F21%2FuNd3iTBKmLj72024091021147.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",山东体育休闲广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/byrhmq.m3u8
-#EXTINF:-1 tvg-id="fm-764" tvg-name="秦皇岛体育音乐广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10593013.png" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",秦皇岛体育音乐广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/zhvg9y.m3u8
-#EXTINF:-1 tvg-id="fm-820" tvg-name="大连体育广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10608969.png" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",大连体育广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/7wn5pe.m3u8
-#EXTINF:-1 tvg-id="fm-845" tvg-name="五星体育广播" tvg-logo="https://img-ossimg.ajmide.com/program/1CMhRD.png" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",五星体育广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/szk7m5.m3u8
-#EXTINF:-1 tvg-id="fm-1005" tvg-name="青岛音乐体育广播" tvg-logo="https://ytmedia.radio.cn/25010/adfile/202607/08/09/952qpSnAj3tdMRXpLZDZV4aD2026070809607.jpg" group-title="体育" x-source-id="yang-tv" x-source-name="电视 · IPTV",青岛音乐体育广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/jqyeye.m3u8
 #EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Jiangsu5.png" group-title="体育" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",江苏体育
 https://stream1.freetv.fun/af1087a1c24fff7af556ac8e6c5c623303d52966f67a998cefb52c17811b09a2.ctv
 #EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Jiangsu5.png" group-title="体育" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",江苏体育
@@ -6321,6 +6321,10 @@ https://migu.yang-1989.xyz/comp/nsvnbx.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://migu.yang-1989.xyz/comp/pc555v.m3u8
+#EXTINF:-1 tvg-id="fm-1023" tvg-name="河南影视广播·My Radio" tvg-logo="http://ytmedia.radio.cn/radioLogo/10595132.png" group-title="影视" x-source-id="yang-tv" x-source-name="电视 · IPTV",河南影视广播·My Radio
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/mp46bu.m3u8
 #EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江教科影视.png" group-title="影视" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",浙江教科影视
 http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 #EXTINF:-1 tvg-id="东阳影视生活" tvg-name="东阳影视生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东阳影视生活.png" group-title="影视" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",东阳影视生活
@@ -6411,10 +6415,6 @@ rtp://239.3.1.84:4120
 rtp://239.3.1.25:8001
 #EXTINF:-1 tvg-id="202" tvg-name="热播剧场" tvg-logo="" group-title="影视" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",热播剧场
 rtp://239.3.1.194:9020
-#EXTINF:-1 tvg-id="fm-1023" tvg-name="河南影视广播·My Radio" tvg-logo="http://ytmedia.radio.cn/radioLogo/10595132.png" group-title="影视" x-source-id="yang-tv" x-source-name="电视 · IPTV",河南影视广播·My Radio
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/mp46bu.m3u8
 #EXTINF:-1 tvg-id="广州影视" tvg-name="广州影视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广州影视.png" group-title="影视" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",广州影视
 https://stream1.freetv.fun/yan-zhou-ying-shi-6.ctv
 #EXTINF:-1 tvg-id="广州影视" tvg-name="广州影视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广州影视.png" group-title="影视" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",广州影视
@@ -6573,6 +6573,22 @@ https://migu.yang-1989.xyz/migu/qsvunr.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/migu/dyz8s8.m3u8
+#EXTINF:-1 tvg-id="fm-565" tvg-name="陕西青少广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202409%2F10%2F18%2FAr0eHll0DkZaZujGtVY3CKyQUL9202409101873.jpg" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",陕西青少广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/wsk9dh.m3u8
+#EXTINF:-1 tvg-id="fm-729" tvg-name="广州青少年广播" tvg-logo="http://ytdem.radio.cn/oldres/cnvod/audio2017/ondemand/media/1100/20210722/1626946818631.png" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",广州青少年广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/7skg3j.m3u8
+#EXTINF:-1 tvg-id="fm-1035" tvg-name="武汉青少广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10595310.png" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",武汉青少广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/3qn8ra.m3u8
+#EXTINF:-1 tvg-id="fm-1265" tvg-name="大连少儿音乐广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202412%2F05%2F10%2FtSZJoeHGrjgKACElMJjqNdM4F1pW9QZcUDS32024120510349.png" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",大连少儿音乐广播
+#EXTVLCOPT:http-user-agent=okhttp/3.8.1
+#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
+https://iptv.yang-1989.xyz/radio/vdtyw2.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang6.png" group-title="少儿" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang6.png" group-title="少儿" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",浙江少儿
@@ -6605,22 +6621,6 @@ rtp://239.3.1.127:8001
 rtp://239.3.1.199:9000
 #EXTINF:-1 tvg-id="364" tvg-name="动画高清" tvg-logo="" group-title="少儿" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",动画高清
 rtp://239.3.1.80:4120
-#EXTINF:-1 tvg-id="fm-565" tvg-name="陕西青少广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202409%2F10%2F18%2FAr0eHll0DkZaZujGtVY3CKyQUL9202409101873.jpg" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",陕西青少广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/wsk9dh.m3u8
-#EXTINF:-1 tvg-id="fm-729" tvg-name="广州青少年广播" tvg-logo="http://ytdem.radio.cn/oldres/cnvod/audio2017/ondemand/media/1100/20210722/1626946818631.png" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",广州青少年广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/7skg3j.m3u8
-#EXTINF:-1 tvg-id="fm-1035" tvg-name="武汉青少广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10595310.png" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",武汉青少广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/3qn8ra.m3u8
-#EXTINF:-1 tvg-id="fm-1265" tvg-name="大连少儿音乐广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202412%2F05%2F10%2FtSZJoeHGrjgKACElMJjqNdM4F1pW9QZcUDS32024120510349.png" group-title="少儿" x-source-id="yang-tv" x-source-name="电视 · IPTV",大连少儿音乐广播
-#EXTVLCOPT:http-user-agent=okhttp/3.8.1
-#EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
-https://iptv.yang-1989.xyz/radio/vdtyw2.m3u8
 #EXTINF:-1 tvg-id="北京卡酷少儿" tvg-name="北京卡酷少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卡酷少儿.png" group-title="少儿" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",北京卡酷少儿
 https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8
 #EXTINF:-1 tvg-id="北京卡酷少儿" tvg-name="北京卡酷少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卡酷少儿.png" group-title="少儿" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",北京卡酷少儿
@@ -6749,10 +6749,6 @@ https://migu.yang-1989.xyz/migu/em66te.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/migu/fhwr5j.m3u8
-#EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/音乐现场.png" group-title="音乐" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",音乐现场
-https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
-#EXTINF:-1 tvg-id="69" tvg-name="睛彩广场舞" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiGuangChangWu.png" group-title="音乐" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",睛彩广场舞
-rtp://239.3.1.128:8001
 #EXTINF:-1 tvg-id="fm-356" tvg-name="北京音乐广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202407%2F23%2F21%2FfygC6YqMP017tXt2nQk2024072321996.png" group-title="音乐" x-source-id="yang-tv" x-source-name="电视 · IPTV",北京音乐广播
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
@@ -7473,6 +7469,10 @@ https://iptv.yang-1989.xyz/radio/egc6u5.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/radio/bgrtx8.m3u8
+#EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/音乐现场.png" group-title="音乐" x-source-id="guovin-ipv4" x-source-name="IPTV IPv4 · 综合",音乐现场
+https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
+#EXTINF:-1 tvg-id="69" tvg-name="睛彩广场舞" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CBC_JingCaiGuangChangWu.png" group-title="音乐" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",睛彩广场舞
+rtp://239.3.1.128:8001
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="音乐" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",风云音乐
 https://hls-gateway.vpstv.net/streams/708858.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="音乐" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",风云音乐
@@ -7549,26 +7549,6 @@ https://migu.yang-1989.xyz/comp/8vzxz2.m3u8
 https://migu.yang-1989.xyz/comp/ny3x7x.m3u8
 #EXTINF:-1 tvg-id="80" tvg-name="证券服务" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/GanSu_ZhengQuanFuWu.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",证券服务
 rtp://239.3.1.24:8001
-#EXTINF:-1 tvg-id="76" tvg-name="中国教育" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CETV-1.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",中国教育
-rtp://239.3.1.57:8152
-#EXTINF:-1 tvg-id="79" tvg-name="中国交通" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/ZhongGuoJiaoTong.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",中国交通
-rtp://239.3.1.188:8001
-#EXTINF:-1 tvg-id="322" tvg-name="中国天气" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",中国天气
-rtp://239.3.1.108:8001
-#EXTINF:-1 tvg-id="36" tvg-name="求索纪录" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",求索纪录
-rtp://239.3.1.107:8001
-#EXTINF:-1 tvg-id="323" tvg-name="环球旅游" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",环球旅游
-rtp://239.3.1.109:8001
-#EXTINF:-1 tvg-id="77" tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan_JingYingJiShi.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",金鹰纪实
-rtp://239.3.1.58:8156
-#EXTINF:-1 tvg-id="401" tvg-name="爱上4K" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/AiShang4K.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",爱上4K
-rtp://239.3.1.236:2000
-#EXTINF:-1 tvg-id="40" tvg-name="4K超清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_4KChaoQing.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",4K超清
-rtp://239.3.1.249:8001
-#EXTINF:-1 tvg-id="358" tvg-name="精选高清" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",精选高清
-rtp://239.3.1.74:4120
-#EXTINF:-1 tvg-id="204" tvg-name="魅力时尚" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",魅力时尚
-rtp://239.3.1.196:9012
 #EXTINF:-1 tvg-id="fm-353" tvg-name="北京新闻广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202407%2F23%2F21%2Fz8fv10BRlL6nFF1xzGKYemBpJQq49thcp9n4Z2024072321746.jpg" group-title="综合频道" x-source-id="yang-tv" x-source-name="电视 · IPTV",北京新闻广播
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
@@ -13265,6 +13245,26 @@ https://iptv.yang-1989.xyz/radio/544czj.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://iptv.yang-1989.xyz/radio/4u74pq.m3u8
+#EXTINF:-1 tvg-id="76" tvg-name="中国教育" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/CETV-1.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",中国教育
+rtp://239.3.1.57:8152
+#EXTINF:-1 tvg-id="79" tvg-name="中国交通" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/ZhongGuoJiaoTong.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",中国交通
+rtp://239.3.1.188:8001
+#EXTINF:-1 tvg-id="322" tvg-name="中国天气" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",中国天气
+rtp://239.3.1.108:8001
+#EXTINF:-1 tvg-id="36" tvg-name="求索纪录" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",求索纪录
+rtp://239.3.1.107:8001
+#EXTINF:-1 tvg-id="323" tvg-name="环球旅游" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",环球旅游
+rtp://239.3.1.109:8001
+#EXTINF:-1 tvg-id="77" tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/HuNan_JingYingJiShi.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",金鹰纪实
+rtp://239.3.1.58:8156
+#EXTINF:-1 tvg-id="401" tvg-name="爱上4K" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/AiShang4K.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",爱上4K
+rtp://239.3.1.236:2000
+#EXTINF:-1 tvg-id="40" tvg-name="4K超清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/QiTa/BJIPTV_4KChaoQing.png" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",4K超清
+rtp://239.3.1.249:8001
+#EXTINF:-1 tvg-id="358" tvg-name="精选高清" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",精选高清
+rtp://239.3.1.74:4120
+#EXTINF:-1 tvg-id="204" tvg-name="魅力时尚" tvg-logo="" group-title="综合频道" x-source-id="yuechan-ipv4" x-source-name="IPTV IPv4 · 备用",魅力时尚
+rtp://239.3.1.196:9012
 #EXTINF:-1 tvg-id="免費訂閲" tvg-name="维护时间：2026-8-21 #佛系维护..." tvg-logo="https://epg.yang-1989.xyz/logo/温馨提示.png" group-title="公告" x-source-id="yang-tv,yang-mytv,yang-sports,yang-network" x-source-name="电视 · IPTV / myTV · 港澳 / 体育 · 赛事 / 居安直播 · 全部频道",维护时间：2026-8-21 #佛系维护...
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
