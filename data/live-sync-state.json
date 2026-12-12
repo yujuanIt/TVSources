@@ -39396,6 +39396,34 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/soop/fbalstjr1234",
       "enabled": "true"
+    },
+    "c_94f668ceaa7dd8ac71602c1e": {
+      "name": "大肥居",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/55313799508",
+      "enabled": "true"
+    },
+    "c_ca61fed5fe42a858b46e10c4": {
+      "name": "云顶丶九命猫",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/30932274",
+      "enabled": "true"
+    },
+    "c_a8da8cbde69d3e0528f85163": {
+      "name": "Duke",
+      "group": "Twitch",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/twitch/duke",
+      "enabled": "true"
+    },
+    "c_e60cff6554f7e59e9d1c7106": {
+      "name": "王渊源John",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/528223099253",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -59878,8 +59906,8 @@
       }
     },
     "yang-network": {
-      "sha256": "e6e667b37587df0ed33083a43de7aa19ca65b6eade1ab4b42c35a1a826a39298",
-      "routes": 361,
+      "sha256": "359c92d8fb398bc6edaf7fec893ec578530416a6977272f8fc878fa1953bd026",
+      "routes": 358,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77088,6 +77116,48 @@
           "name": "梦幻麻包包（畅玩服经验小作坊）",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "ae9a50f470fdcdb2deb04947d39d27cc0461b9e456bc1dae893efac004496d38": {
+          "channel": "c_50aa46d12f69cb1d0c053538",
+          "name": "369助眠音乐",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "2f9cc32ee33b6ac08060d1155c96b9c4e2a81fb95bcc5317f4eeb424fef332a3": {
+          "channel": "c_9c66da890911b2b4fd90d561",
+          "name": "X佳佳.",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "8665b067554f70a62cad0676bedde40148cc07f04599eb63ac3f8621583f9141": {
+          "channel": "c_5afcb2cba0863bd9e3b9c732",
+          "name": "咩咩京剧🐏（颞下颌关节紊乱版",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "a9f09f1211654fd4cda30844af95b78110eb282249693daf7d43745e4f36465d": {
+          "channel": "c_94f668ceaa7dd8ac71602c1e",
+          "name": "大肥居",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "b644fe63a657ce2b6d7cbd55e19bb8c0b8c47e32502b3c1693988b5894e62ee9": {
+          "channel": "c_ca61fed5fe42a858b46e10c4",
+          "name": "云顶丶九命猫",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "80320bc6662dd878fed073e1fa05de4acde575ebde38d8bc07bd138ba80f64c3": {
+          "channel": "c_a8da8cbde69d3e0528f85163",
+          "name": "Duke",
+          "tvgId": "",
+          "group": "•Twitch「游戏」"
+        },
+        "aa32245d1647a36ffec49b67a7f03b1f9a23cd52feb08c533bbf9657ae4a412b": {
+          "channel": "c_e60cff6554f7e59e9d1c7106",
+          "name": "王渊源John",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
