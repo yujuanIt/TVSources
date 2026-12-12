@@ -39424,6 +39424,111 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/528223099253",
       "enabled": "true"
+    },
+    "c_df3c925c0460b336edd11d97": {
+      "name": "^_^",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/664767447",
+      "enabled": "true"
+    },
+    "c_66d28e6eab5ae7d8fee7c181": {
+      "name": "夏天",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/37365186165",
+      "enabled": "true"
+    },
+    "c_5610eb315fac94ac3c850157": {
+      "name": "大桶子AI",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1547474102",
+      "enabled": "true"
+    },
+    "c_bd0cb9140630a8805e635b95": {
+      "name": "机智的羊咩咩（盼之电竞）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/icons/douyin",
+      "enabled": "true"
+    },
+    "c_479e26642d205deeb2b474c1": {
+      "name": "香糯软😘",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/81869641326",
+      "enabled": "true"
+    },
+    "c_0e2a5c36e3c1b987e8573c67": {
+      "name": "马老师",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/85806017947",
+      "enabled": "true"
+    },
+    "c_8e80cf0997e21b53c075b7b8": {
+      "name": "夏一可死毒舌_",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/307876",
+      "enabled": "true"
+    },
+    "c_3778fcc80df946f106df95c2": {
+      "name": "暖妹QWQ",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/8727436",
+      "enabled": "true"
+    },
+    "c_6d0e954d9d33b23b42940133": {
+      "name": "电音857",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/20432231",
+      "enabled": "true"
+    },
+    "c_64b68b1c381c25ce5e0d679d": {
+      "name": "AG林梦佳阿",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/24486395",
+      "enabled": "true"
+    },
+    "c_c278b7af7d838b7cbe92c1a6": {
+      "name": "HuskyBleh",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/27647083",
+      "enabled": "true"
+    },
+    "c_10061ca9ec018969fdf22847": {
+      "name": "不休饥渴小碎骨",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/30963749",
+      "enabled": "true"
+    },
+    "c_8698c8eff994bccb3c684f50": {
+      "name": "水弟日记（3.6🎂",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/72239831709",
+      "enabled": "true"
+    },
+    "c_93ba8cd27b3a8383248ccbdf": {
+      "name": "Johnny Dear",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/429673070742",
+      "enabled": "true"
+    },
+    "c_0dd8c1ce3392d1fc0101c751": {
+      "name": "SANQI 发饰",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/63799006825",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54554,7 +54659,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "ea0bfd9808f264899016ff2bc51edad895bd8a8d88616e44679abf440afd05fa",
+      "sha256": "8c73e9da76922857cfba5f9bb9a52ab8f6d664879edf0e7052d42fb692430a2e",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -59906,8 +60011,8 @@
       }
     },
     "yang-network": {
-      "sha256": "359c92d8fb398bc6edaf7fec893ec578530416a6977272f8fc878fa1953bd026",
-      "routes": 358,
+      "sha256": "c805ddf8ee86cca696ffb7a1ad5a749876ab40076f9a1755b0b6950d7462b013",
+      "routes": 677,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77156,6 +77261,114 @@
         "aa32245d1647a36ffec49b67a7f03b1f9a23cd52feb08c533bbf9657ae4a412b": {
           "channel": "c_e60cff6554f7e59e9d1c7106",
           "name": "王渊源John",
+          "tvgId": "",
+          "group": "•抖音「其他」"
+        },
+        "a43261a6912e2865407210505f2c1342342da6f77b4b8c8597364544aec52306": {
+          "channel": "c_c8e52d1a8d205aea4193d90c",
+          "name": "温北-天花板孙权",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "6de941ddd295ce786abfbf076a06259ee5a7d2bfae4e18bf613f422ca87781fd": {
+          "channel": "c_df3c925c0460b336edd11d97",
+          "name": "^_^",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "3cbc06da6803fdd3b8ae17e897d0e9d624b8f991d724f4f39da4a5f0b01e837b": {
+          "channel": "c_66d28e6eab5ae7d8fee7c181",
+          "name": "夏天",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "7347ff535c748075278fb5066e1ab9c119da6765b08ed37264fb9986dece751d": {
+          "channel": "c_5610eb315fac94ac3c850157",
+          "name": "大桶子AI",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "a300942a7092303fef3760606c39621f6ccf0eed46b2a986e83c3124b0ab7309": {
+          "channel": "c_bd0cb9140630a8805e635b95",
+          "name": "机智的羊咩咩（盼之电竞）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "ef7b81f2805837a9ae43c8cba509254f03c72dc01b5056ae930dfb00915b7591": {
+          "channel": "c_479e26642d205deeb2b474c1",
+          "name": "香糯软😘",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "cd41769d5b394371fed867bb599453e582f8976584a6cc6684ed7cdd1a007e53": {
+          "channel": "c_0e2a5c36e3c1b987e8573c67",
+          "name": "马老师",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "43792b617f6f947814dcb44929eae6bfc33d66761c2eb7a277f1ec89c8e41cd1": {
+          "channel": "c_8e80cf0997e21b53c075b7b8",
+          "name": "夏一可死毒舌_",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "4fee0e3c615a3b7229c43947470d5bedf92bc0e829dce488039973e6db58882c": {
+          "channel": "c_3778fcc80df946f106df95c2",
+          "name": "暖妹QWQ",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "6706805b230f467d64ae761aacffc369dce6c0daae187d5df0c881d0fbdb479d": {
+          "channel": "c_6d0e954d9d33b23b42940133",
+          "name": "电音857",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "e9774a49d725cdfe9a3a30db965a900a0177d8ea2401c5ef880087b8dec9f600": {
+          "channel": "c_64b68b1c381c25ce5e0d679d",
+          "name": "AG林梦佳阿",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "81fd037c3c357c7093e60ccaf73587fc4b6b4c41246dc536b4c5c7e53d038e13": {
+          "channel": "c_c278b7af7d838b7cbe92c1a6",
+          "name": "HuskyBleh",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "d74b8aac7ac7d2a02acf0cf9b602d53c0bd45a312f21fdeab4acc6c9f376f3ac": {
+          "channel": "c_10061ca9ec018969fdf22847",
+          "name": "不休饥渴小碎骨",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "210b35fc0f6de060c9ba5e2f2aebf668f952cef8101f613c34b508bbf81655ab": {
+          "channel": "c_0b357d35c33e063baa782714",
+          "name": "城城吖（盼之账号）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "9a6e380e1454f2ea5ff9d31a6e344652db14fbc7aee43cf3e94f0a98e2840b0a": {
+          "channel": "c_8698c8eff994bccb3c684f50",
+          "name": "水弟日记（3.6🎂",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "5a409056b4070f00f665284dafd1460efd4db1a4550c940bdacd50d77d1de353": {
+          "channel": "c_8e07bf4337e0959ce5adab5c",
+          "name": "炉石雏雏（12月14日生日版）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "c721e77c6c93fc5a4c8b156cc96e1743ab23765809113cbfa39310d8951ea20c": {
+          "channel": "c_93ba8cd27b3a8383248ccbdf",
+          "name": "Johnny Dear",
+          "tvgId": "",
+          "group": "•抖音「其他」"
+        },
+        "13564e10a9c21da9c69b0d3ee45689a96ce4d7b29558f813636fb4486c69cb49": {
+          "channel": "c_0dd8c1ce3392d1fc0101c751",
+          "name": "SANQI 发饰",
           "tvgId": "",
           "group": "•抖音「其他」"
         }
