@@ -7649,8 +7649,10 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://sd.sduc.site/",
-          "http://sd.sduc.site/"
+          "http://sd.sduc.live/",
+          "http://go.sduc.live/",
+          "http://sd.sduc.store/",
+          "http://go.sduc.store/"
         ],
         "threadinfo": {
           "chunksize": 512,
@@ -7931,7 +7933,7 @@
       "name": "🥇️┃金牌┃影视",
       "type": 3,
       "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com",
+      "ext": "https://m.vv3nwjk.com",
       "searchable": 1,
       "enabled": true,
       "context": "feimao",
@@ -8891,6 +8893,57 @@
         "key": "皮蛋"
       },
       "_syncId": "4822ed8fdc42167002385370c2a77d5d"
+    },
+    "1ef9c7fb9c2a7ea693986975677290c2": {
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
+      "type": 3,
+      "api": "csp_Tvyb",
+      "searchable": 1,
+      "enabled": true,
+      "context": "feimao",
+      "origin": {
+        "source": "feimao",
+        "name": "默认影视源 · 肥猫",
+        "url": "https://www.iyouhun.com/tv/fm",
+        "key": "csp_Tvyb"
+      },
+      "_syncId": "1ef9c7fb9c2a7ea693986975677290c2"
+    },
+    "ab3134b32bbcf3d04b2be9321d7afc35": {
+      "key": "白天鹅",
+      "name": "🦆┃天鹅┃APP",
+      "type": 3,
+      "api": "csp_AppTe",
+      "searchable": 1,
+      "enabled": true,
+      "context": "feimao",
+      "origin": {
+        "source": "feimao",
+        "name": "默认影视源 · 肥猫",
+        "url": "https://www.iyouhun.com/tv/fm",
+        "key": "白天鹅"
+      },
+      "_syncId": "ab3134b32bbcf3d04b2be9321d7afc35"
+    },
+    "78e6a55f9c6468c8ec27135db3dd9525": {
+      "key": "csp_Music",
+      "name": "🎤世纪┃音乐",
+      "type": 3,
+      "api": "csp_Music",
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": " http://www.yyugg.com|play ",
+      "searchable": 1,
+      "enabled": true,
+      "context": "feimao",
+      "origin": {
+        "source": "feimao",
+        "name": "默认影视源 · 肥猫",
+        "url": "https://www.iyouhun.com/tv/fm",
+        "key": "csp_Music"
+      },
+      "_syncId": "78e6a55f9c6468c8ec27135db3dd9525"
     }
   },
   "contexts": {
@@ -10827,7 +10880,7 @@
     "feimao": {
       "name": "默认影视源 · 肥猫",
       "url": "https://www.iyouhun.com/tv/fm",
-      "spider": "http://w.junce.dpdns.org/PandaQ261207c.png;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
+      "spider": "https://s1.tuoguanyun.cn/autoupload/f/eja2s/20261214/Wl0r/0X0/PandaQ1214.png;md5;3362747efffdddbb8da844a07be8b00c",
       "parses": [
         {
           "name": "Json聚合",

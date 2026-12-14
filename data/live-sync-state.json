@@ -39655,6 +39655,41 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/soop/t1esports",
       "enabled": "true"
+    },
+    "c_233d7d7883ddae7bde145da2": {
+      "name": "好彩妹妹",
+      "group": "YY",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/yy/1382736873",
+      "enabled": "true"
+    },
+    "c_b1a1e4bed98c2f244e444c77": {
+      "name": "小颖呀",
+      "group": "YY",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/yy/1354888728",
+      "enabled": "true"
+    },
+    "c_020bd47bc5bd49916b445585": {
+      "name": "金牌小Y",
+      "group": "YY",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/yy/1354936134",
+      "enabled": "true"
+    },
+    "c_4a5873356993af8d0b8f50d4": {
+      "name": "张凯迪（pubg）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/89960369137",
+      "enabled": "true"
+    },
+    "c_4c7084487febe725e577008b": {
+      "name": "国家应急广播",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/906415300",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54785,7 +54820,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "8c73e9da76922857cfba5f9bb9a52ab8f6d664879edf0e7052d42fb692430a2e",
+      "sha256": "cc3cb0d82d1130c4b75db90b0e1ec8f71985f845c960b20dae5566d442c06c68",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60137,8 +60172,8 @@
       }
     },
     "yang-network": {
-      "sha256": "e686a9cec11685aacf00b5d19cb38235da22d78b44529988a12d5fa14e8a7f02",
-      "routes": 501,
+      "sha256": "d131a347e276f4cd7f3e20f09902f5a172b193dbc00d0de66eec64e5d923399a",
+      "routes": 461,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77725,6 +77760,96 @@
           "name": "t1esports",
           "tvgId": "",
           "group": "•SOOP「游戏」"
+        },
+        "ef16e643fea3e6a44820462bee5e5799862dd324cc9ab6d73dca44b983424c70": {
+          "channel": "c_b57db4a5eb5de25e992c6d20",
+          "name": "老头体育说",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "eb22bd3acaf312226f11e6bbedc2c056d8bf8d43af7f1264e45d0d6f8ebfa9b4": {
+          "channel": "c_39b956dddb11d57e6d5c2af4",
+          "name": "我叫温言（1V4)（螃蟹账号）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "f3c4794d5d4ec48ff605654e14ec6593449eafd513b0b83afefa5a121c50224f": {
+          "channel": "c_2a17f111a0a5791dcaaff104",
+          "name": "荷塘村（重生版）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "df67ce80e402940b7df969217a47228de70fbb649eaf6b31707ab275a62ed4cf": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "fe49b4c7b9d6ad833e61e175def7abe6a0c9f8970f7e0c17df9a5e926d8d4f19": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "57f336751c6c450674d182a2ca6511048145b3f5c7410d9cfba71f9c66c1454a": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "4769428f91e22c5ff03cecebae20130ce36adbebbc93aafd5f9654ae7b094b55": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "40076144fb0870bd1c347e268f7960b11292f6f707456fd8757112e3f38ba56c": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "173f1fb368d830567f3038e35d301ee193c17fc64c4f35c32d3ece48cee0fec3": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "254ab14c07cf28e5d5896c233f2deda1b3d70412496a647ad594ddd97ef1abfc": {
+          "channel": "c_233d7d7883ddae7bde145da2",
+          "name": "好彩妹妹",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "f9e6b370a54b9536f83a5deb5259a55f8e4da10a447681c77c5d2d1b181b4ade": {
+          "channel": "c_b1a1e4bed98c2f244e444c77",
+          "name": "小颖呀",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "195378985090424e9d6bb0c9820d1755964d61485c7ee3ce5aba9c1b0e928d5d": {
+          "channel": "c_c923d9c8753f8c2a9c0445a3",
+          "name": "燃点毕加索",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "d96233293993cb9077eed0c411a06455f4a10fac78861d2f285be5717cad038b": {
+          "channel": "c_020bd47bc5bd49916b445585",
+          "name": "金牌小Y",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "7b315fe511bf0d9389b7902052c20c82a378deb3b66094fcf1b805b27df4ce9f": {
+          "channel": "c_4a5873356993af8d0b8f50d4",
+          "name": "张凯迪（pubg）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "bed2ba58391b2f900d5680133ce586434bb43f4b89e9bd03a34cee5a12af1b71": {
+          "channel": "c_4c7084487febe725e577008b",
+          "name": "国家应急广播",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
