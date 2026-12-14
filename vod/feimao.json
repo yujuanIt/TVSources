@@ -1,5 +1,5 @@
 {
-  "spider": "http://w.junce.dpdns.org/PandaQ261207c.png;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eja2s/20261214/Wl0r/0X0/PandaQ1214.png;md5;3362747efffdddbb8da844a07be8b00c",
   "parses": [
     {
       "name": "Json聚合",
@@ -322,8 +322,10 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://sd.sduc.site/",
-          "http://sd.sduc.site/"
+          "http://sd.sduc.live/",
+          "http://go.sduc.live/",
+          "http://sd.sduc.store/",
+          "http://go.sduc.store/"
         ],
         "threadinfo": {
           "chunksize": 512,
@@ -496,7 +498,7 @@
       "name": "🥇️┃金牌┃影视",
       "type": 3,
       "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com",
+      "ext": "https://m.vv3nwjk.com",
       "searchable": 1
     },
     {
@@ -845,6 +847,30 @@
           }
         ]
       }
+    },
+    {
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
+      "type": 3,
+      "api": "csp_Tvyb",
+      "searchable": 1
+    },
+    {
+      "key": "白天鹅",
+      "name": "🦆┃天鹅┃APP",
+      "type": 3,
+      "api": "csp_AppTe",
+      "searchable": 1
+    },
+    {
+      "key": "csp_Music",
+      "name": "🎤世纪┃音乐",
+      "type": 3,
+      "api": "csp_Music",
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": " http://www.yyugg.com|play ",
+      "searchable": 1
     }
   ]
 }
