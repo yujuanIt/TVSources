@@ -39690,6 +39690,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/906415300",
       "enabled": "true"
+    },
+    "c_4673272c50130418dacc87be": {
+      "name": "阿瞒（头部游戏主播）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/35635856762",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54820,7 +54827,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "cc3cb0d82d1130c4b75db90b0e1ec8f71985f845c960b20dae5566d442c06c68",
+      "sha256": "9058baca6715198429f9c20f7b0c5a281cb1336ea670049b3264203c6679b49b",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60172,8 +60179,8 @@
       }
     },
     "yang-network": {
-      "sha256": "d131a347e276f4cd7f3e20f09902f5a172b193dbc00d0de66eec64e5d923399a",
-      "routes": 461,
+      "sha256": "86ee7e6c5fe12defa64d2eb9065683cfc53e4fd7c98abba8c2aa721fbfcc1469",
+      "routes": 438,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77850,6 +77857,24 @@
           "name": "国家应急广播",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "e44d90dc5cc9078924e2e9bc7efc8a06568e3efb5a66f8602a3c95f56a9a3513": {
+          "channel": "c_4673272c50130418dacc87be",
+          "name": "阿瞒（头部游戏主播）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "aec84b2dc24a8c4497dac399aff2f341638696bde85d3a95555a2a247134be6a": {
+          "channel": "c_f0e368104ddcb0a590069339",
+          "name": "泡泡 幸运girl",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "c0c3b9ce6cafa02cb6cd504076b28494f583d8a7126ebcb872c325d33a3a3121": {
+          "channel": "c_04f2e9ba3197e49cec94c5fd",
+          "name": "燃舞蹈-小予",
+          "tvgId": "",
+          "group": "•歪歪「其他」"
         }
       }
     },
