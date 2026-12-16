@@ -39697,6 +39697,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/35635856762",
       "enabled": "true"
+    },
+    "c_e9a12cd841989889176df58d": {
+      "name": "满满",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/25872700",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54827,7 +54834,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "9058baca6715198429f9c20f7b0c5a281cb1336ea670049b3264203c6679b49b",
+      "sha256": "cbd04ef8db3cc1fc5321a22f47b12ed0f6c6448e118ad276e9b78bf658b28c32",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60179,8 +60186,8 @@
       }
     },
     "yang-network": {
-      "sha256": "86ee7e6c5fe12defa64d2eb9065683cfc53e4fd7c98abba8c2aa721fbfcc1469",
-      "routes": 438,
+      "sha256": "2983f06d18763e41e5e2e01f45b09e13117140df26bcaf62fd3d5bb68d0afdca",
+      "routes": 436,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77875,6 +77882,12 @@
           "name": "燃舞蹈-小予",
           "tvgId": "",
           "group": "•歪歪「其他」"
+        },
+        "45360065f620d4d8dfb08b0379d1766fd033cc417f7aae9b53fc134a0bb9ce0c": {
+          "channel": "c_e9a12cd841989889176df58d",
+          "name": "满满",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
         }
       }
     },
