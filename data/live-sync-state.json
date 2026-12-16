@@ -39704,6 +39704,27 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/25872700",
       "enabled": "true"
+    },
+    "c_478c08e4ab3cb42fe7331b7b": {
+      "name": "梵谷良心号",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/90516293316",
+      "enabled": "true"
+    },
+    "c_ce549d3fa86f190f658baba3": {
+      "name": "嘉嘉suki",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12899590",
+      "enabled": "true"
+    },
+    "c_bb97e3ad9757258db825feef": {
+      "name": "秋月剪水",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/9588891",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54834,7 +54855,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "cbd04ef8db3cc1fc5321a22f47b12ed0f6c6448e118ad276e9b78bf658b28c32",
+      "sha256": "b5ab1437fc8bfa944320a9d2f37a0e21de75fde3120403c0560c6a3ae29036b0",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60186,8 +60207,8 @@
       }
     },
     "yang-network": {
-      "sha256": "2983f06d18763e41e5e2e01f45b09e13117140df26bcaf62fd3d5bb68d0afdca",
-      "routes": 436,
+      "sha256": "b2cef2087d4a6fd464b1585218647dd4e1648aa8503c76d0e25873e41c58fc05",
+      "routes": 520,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77888,6 +77909,42 @@
           "name": "满满",
           "tvgId": "",
           "group": "•抖音「娱乐」"
+        },
+        "6c06d706fe4fbf89d4c59204d58f4d51fff396feed311ad4d4d0e095fb785fa0": {
+          "channel": "c_478c08e4ab3cb42fe7331b7b",
+          "name": "梵谷良心号",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "e76c8ce983b210354995aafddd0c1da887c395410492e3ca981169cfa2447a04": {
+          "channel": "c_ce549d3fa86f190f658baba3",
+          "name": "嘉嘉suki",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "c9e2540557f6f5e15e851bebc9752e2d4e954fae1ec1d68d5ce3ae6e9eaa517d": {
+          "channel": "c_bb97e3ad9757258db825feef",
+          "name": "秋月剪水",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "1720f8a2f3bc4af630ac729bc3eaabe2b7913879a8e2787fd99ca0403a872a5d": {
+          "channel": "c_ff11a7fcbc10d3b65475ebb1",
+          "name": "Mentality桃（螃蟹账号）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "965e10a5166df72dedf1a071891bba1f956b00fb2e4a43cc1d95b2d4cef174d3": {
+          "channel": "c_bc8d616311a5bf2796d8b5c3",
+          "name": "小花妹妹2(等我回来！",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "9618d3b799abed1e899ae708efd2091e7a8149cc685a1a25aa72e97dce3d2340": {
+          "channel": "c_3affc0893b9acdbd8d350764",
+          "name": "许仙",
+          "tvgId": "",
+          "group": "•虎牙「游戏」"
         }
       }
     },

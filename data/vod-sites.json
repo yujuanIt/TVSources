@@ -5594,7 +5594,7 @@
       "key": "量子",
       "name": "量子 | 采集",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "enabled": true,
       "context": "clun",
@@ -5610,7 +5610,7 @@
       "key": "非凡",
       "name": "非凡 | 采集",
       "type": 1,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "enabled": true,
       "context": "clun",
@@ -5626,7 +5626,7 @@
       "key": "无尽",
       "name": "无尽 | 采集",
       "type": 1,
-      "api": "https://api.wujinapi.net/api.php/provide/vod/",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "searchable": 1,
       "enabled": true,
       "context": "clun",
@@ -5658,7 +5658,7 @@
       "key": "速播",
       "name": "速播 | 采集",
       "type": 1,
-      "api": "https://subocaiji.com/api.php/provide/vod/",
+      "api": "https://subocj.com/api.php/provide/vod/",
       "searchable": 1,
       "enabled": true,
       "context": "clun",
@@ -5688,7 +5688,7 @@
     },
     {
       "key": "黑木耳",
-      "name": "黑木耳 | 采集",
+      "name": "木耳 | 采集",
       "type": 1,
       "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
       "searchable": 1,
@@ -7585,8 +7585,6 @@
       "ext": {
         "site_urls": [
           "http://sd.sduc.live/",
-          "http://go.sduc.live/",
-          "http://sd.sduc.store/",
           "http://go.sduc.store/"
         ],
         "threadinfo": {
@@ -8611,6 +8609,7 @@
       "key": "PanMarket",
       "name": "🐼┃网盘┃应用",
       "type": 3,
+      "timeout": 30,
       "api": "csp_PanMarket",
       "searchable": 0,
       "style": {
@@ -8871,6 +8870,231 @@
         "key": "csp_Music"
       },
       "_syncId": "78e6a55f9c6468c8ec27135db3dd9525"
+    },
+    {
+      "key": "py_Egg",
+      "name": "蛋蛋[py]",
+      "type": 3,
+      "api": "https://clun.top/py/ddmf.py",
+      "ext": {},
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "py_Egg"
+      },
+      "_syncId": "5375b70c50069f8e31982eeedcdaf4ec"
+    },
+    {
+      "key": "暴风",
+      "name": "暴风 | 采集",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "暴风"
+      },
+      "_syncId": "090c84aac099ff08cae78756447dee1b"
+    },
+    {
+      "key": "巨量",
+      "name": "巨量 | 采集",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "巨量"
+      },
+      "_syncId": "74f9bcf6387511e88573538721c5100f"
+    },
+    {
+      "key": "魔都",
+      "name": "魔都 | 采集",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "魔都"
+      },
+      "_syncId": "d0e167f81d265083a6839dae63efece4"
+    },
+    {
+      "key": "最大",
+      "name": "最大 | 采集",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "最大"
+      },
+      "_syncId": "ae1cf52acd814408e9f74c7992a855dc"
+    },
+    {
+      "key": "光速",
+      "name": "光速 | 采集",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "光速"
+      },
+      "_syncId": "3b52f2d1988a3d404c6ab266daf29b75"
+    },
+    {
+      "key": "如意",
+      "name": "如意 | 采集",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "如意"
+      },
+      "_syncId": "817ea65b94a84a6e0ea31b48a78f3ff5"
+    },
+    {
+      "key": "极速",
+      "name": "极速 | 采集",
+      "type": 1,
+      "api": "https://jszyapicj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "极速"
+      },
+      "_syncId": "608e43ac66c01d9702f11fd9ed278071"
+    },
+    {
+      "key": "牛牛",
+      "name": "牛牛 | 采集",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "牛牛"
+      },
+      "_syncId": "f8a8b914c4f8aaa78dac41448078d631"
+    },
+    {
+      "key": "百度",
+      "name": "百度 | 采集",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "百度"
+      },
+      "_syncId": "061de10385617487a0677b91b90fccfe"
+    },
+    {
+      "key": "红牛",
+      "name": "红牛 | 采集",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "红牛"
+      },
+      "_syncId": "565a4c3b8d59afbe9b4362bddd7f769f"
+    },
+    {
+      "key": "虎牙",
+      "name": "虎牙 | 采集",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "虎牙"
+      },
+      "_syncId": "10434d908b9b974c192e1efad26c8d20"
+    },
+    {
+      "key": "豪华",
+      "name": "豪华 | 采集",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "豪华"
+      },
+      "_syncId": "e15fe37f58c1f7ddafa228f17412292a"
+    },
+    {
+      "key": "鸭鸭",
+      "name": "鸭鸭 | 采集",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "enabled": true,
+      "context": "clun",
+      "origin": {
+        "source": "clun",
+        "name": "Clun在线",
+        "url": "https://clun.top/box.json",
+        "key": "鸭鸭"
+      },
+      "_syncId": "50a82f4488f8c0def48f1ec19d36bd45"
     }
   ],
   "contexts": {
@@ -9324,7 +9548,7 @@
     "clun": {
       "name": "Clun在线",
       "url": "https://clun.top/box.json",
-      "spider": "https://clun.top/jar/xs.jar",
+      "spider": "https://clun.top/pg.jar",
       "parses": [
         {
           "name": "闪电",
@@ -10807,7 +11031,7 @@
     "feimao": {
       "name": "默认影视源 · 肥猫",
       "url": "https://www.iyouhun.com/tv/fm",
-      "spider": "https://s1.tuoguanyun.cn/autoupload/f/eja2s/20261214/Wl0r/0X0/PandaQ1214.png;md5;3362747efffdddbb8da844a07be8b00c",
+      "spider": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎",
       "parses": [
         {
           "name": "Json聚合",
