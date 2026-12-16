@@ -301,8 +301,8 @@ CGTN阿语,rtp://239.3.1.219:4220
 CGTN西语,rtp://239.3.1.217:4220
 CGTN法语,rtp://239.3.1.218:4220
 CGTN俄语,rtp://239.3.1.220:4220
-CGTN 记录频道,https://iptv.yang-1989.xyz/myTV/u58vt3.mpd
-CGTN 英语频道,https://iptv.yang-1989.xyz/myTV/wt9srr.mpd
+CGTN 记录频道,https://iptv.yang-1989.xyz/myTV/yrdsbz.mpd
+CGTN 英语频道,https://iptv.yang-1989.xyz/myTV/ugxbbn.mpd
 CCTV · 风云剧场,https://www.yangshipin.cn/tv/home?pid=600099658&cnlid=2025637103&defn=shd
 CCTV · 风云剧场,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 CCTV · 风云剧场,http://173.208.212.130:8181/720p/fyjc.m3u8
@@ -1698,7 +1698,6 @@ Lydia,https://cdn.ttvb.eu.org/douyin/Lydia39978
 yuling.verna10.11纽约庆,https://cdn.ttvb.eu.org/douyin/_yuling.verna_
 嫄嫄♋️全能唱将🎤,https://cdn.ttvb.eu.org/douyin/yuanyuan.6789
 粥小兔yo,https://cdn.ttvb.eu.org/douyin/39107728872
-跑跑卡丁车朴仁秀（旭旭宝宝传媒）,https://cdn.ttvb.eu.org/douyin/28096085363
 小孩曾卓君,https://cdn.ttvb.eu.org/douyin/xiaohaizzj
 李老八,https://cdn.ttvb.eu.org/douyin/747913738477
 一加一,https://cdn.ttvb.eu.org/douyin/S50248570
@@ -1896,7 +1895,6 @@ ck小青蛙,https://live.yang-1989.eu.org/douyin/xiaoqingwa0305
 一玥子,https://live.yang-1989.eu.org/douyin/316418525456
 泡芙（ASMR助眠）,https://live.yang-1989.eu.org/douyin/paofufu2333
 王楚淇,https://live.yang-1989.eu.org/douyin/49156972376
-赫拉,https://live.yang-1989.eu.org/douyin/6394882
 郑薇🔥,https://live.yang-1989.eu.org/douyin/zhengwei_77777
 AY（国服芈月）,https://live.yang-1989.eu.org/douyin/My763519799
 JS湮灭,https://live.yang-1989.eu.org/douyin/YM910814
@@ -1936,7 +1934,6 @@ CyPhoeniX,https://live.yang-1989.eu.org/douyin/190552355
 阿泽u稻草人（韩服2008）,https://live.yang-1989.eu.org/douyin/Bzhan10353655
 坏蛋🍦,https://live.yang-1989.eu.org/douyin/69083602868
 玩机器CSGO,https://live.yang-1989.eu.org/douyin/67876457927
-Susu~💞,https://live.yang-1989.eu.org/douyin/68615527626
 Try导师,https://live.yang-1989.eu.org/douyin/608456626
 张coco,https://live.yang-1989.eu.org/douyin/1105660541z
 蛋卷（微醺）,https://live.yang-1989.eu.org/douyin/danjuan411
@@ -2112,7 +2109,6 @@ oYue,https://live.yang-1989.eu.org/douyin/779699301851
 琴酒ouo,https://live.yang-1989.eu.org/douyin/be20230113
 画家孙天骄,https://live.yang-1989.eu.org/douyin/tianjiao18
 🥚甜的天鹅湖🦢,https://live.yang-1989.eu.org/douyin/71760727396
-小花妹妹2,https://live.yang-1989.eu.org/douyin/5673726
 才羽桃cr（两个19-3版）,https://live.yang-1989.eu.org/douyin/al1s_cr
 魔帝Dota2,https://live.yang-1989.eu.org/douyin/GodOfDota2
 央视一套,https://live.yang-1989.eu.org/douyin/CCTV1
@@ -2246,7 +2242,6 @@ Nobb,https://live.yang-1989.eu.org/douyin/007Nobb
 兔耳朵,https://live.yang-1989.eu.org/douyin/1120_yyyyyyy
 嫣儿💃🏻,https://live.yang-1989.eu.org/douyin/wyx3334445
 屿风解说足球,https://live.yang-1989.eu.org/douyin/Lt.Firstchoice
-星际争霸小帅,https://live.yang-1989.eu.org/douyin/776959647646
 是个枷锁,https://live.yang-1989.eu.org/douyin/jiasuo1128
 西安发布,https://live.yang-1989.eu.org/douyin/xianfabu029
 Xmm!!!（dota2）,https://live.yang-1989.eu.org/douyin/Xmm.jr
@@ -2256,7 +2251,6 @@ Xmm!!!（dota2）,https://live.yang-1989.eu.org/douyin/Xmm.jr
 日落光信（打野李信）,https://live.yang-1989.eu.org/douyin/rlgx9988
 祈,https://live.yang-1989.eu.org/douyin/Qi_i7ovo
 隔壁王教练教育,https://live.yang-1989.eu.org/douyin/wangjiaolian996
-CS2梅樱大王666,https://live.yang-1989.eu.org/douyin/136739657957
 JS国飞,https://live.yang-1989.eu.org/douyin/dy5c1ibfuzvq
 一休不是光头(9277),https://live.yang-1989.eu.org/douyin/yixiu2001
 一碗粥,https://live.yang-1989.eu.org/douyin/Y374443
@@ -2328,7 +2322,6 @@ Noe🐹（英文版）,https://live.yang-1989.eu.org/douyin/21741211126
 姜儿🔆,https://live.yang-1989.eu.org/douyin/52321340836
 媛安💃,https://live.yang-1989.eu.org/douyin/meinazui6
 寒宝宝,https://live.yang-1989.eu.org/douyin/xggd_1
-小央视频,https://live.yang-1989.eu.org/douyin/cctv_video
 幸 运,https://live.yang-1989.eu.org/douyin/276347020239
 新疆炒米粉,https://live.yang-1989.eu.org/douyin/9999285724
 极光新闻,https://live.yang-1989.eu.org/douyin/jiguangxinwen
@@ -2336,11 +2329,9 @@ Noe🐹（英文版）,https://live.yang-1989.eu.org/douyin/21741211126
 王思雨☔️⁴¹11.25号生日庆新歌发布,https://live.yang-1989.eu.org/douyin/wsy005200
 琵琶文熙💎,https://live.yang-1989.eu.org/douyin/72195000677
 电影频道央影传媒,https://live.yang-1989.eu.org/douyin/cctv6media.
-若琳Pepper,https://live.yang-1989.eu.org/douyin/466220628294
 赛比娜,https://live.yang-1989.eu.org/douyin/1967880268
 跳跳糖🍭,https://live.yang-1989.eu.org/douyin/23183251538
 迅猛龙 特蕾莎,https://live.yang-1989.eu.org/douyin/Yoursisterrp
-静静在夏天🍔🎤⁰³²⁰,https://live.yang-1989.eu.org/douyin/828868968740
 韩千亿,https://live.yang-1989.eu.org/douyin/20231126han
 颠颠（第五人格）,https://live.yang-1989.eu.org/douyin/okokoookobok
 CF白鲨阿肯（职业选手）,https://live.yang-1989.eu.org/douyin/1009277416
@@ -2359,7 +2350,6 @@ IM智己汽车,https://live.yang-1989.eu.org/douyin/IM_Motors
 澎湃新闻,https://live.yang-1989.eu.org/douyin/ppxw_thepaper
 西递,https://live.yang-1989.eu.org/douyin/xidi1047
 MD1999,https://live.yang-1989.eu.org/douyin/37029384065
-威某人-（接pw打号）,https://live.yang-1989.eu.org/douyin/239886599033
 乐景辰,https://live.yang-1989.eu.org/douyin/900426603119
 八位堂旗舰店,https://live.yang-1989.eu.org/douyin/49217516777
 奶糖🎤,https://live.yang-1989.eu.org/douyin/41682577403
@@ -2389,21 +2379,14 @@ LT.JXG许皓天（78dog三角洲）,https://live.yang-1989.eu.org/douyin/8626963
 华少体育解说,https://live.yang-1989.eu.org/douyin/75604127264
 奔腾融媒 新闻天天看,https://live.yang-1989.eu.org/douyin/86318497
 海峡新干线,https://live.yang-1989.eu.org/douyin/1923117633
-安安安～,https://live.yang-1989.eu.org/douyin/1693076055
 文思💧,https://live.yang-1989.eu.org/douyin/873891952086
 甜德莉娜Mia,https://live.yang-1989.eu.org/douyin/85401881468
-CS2卡莎,https://live.yang-1989.eu.org/douyin/35566245
-Mentality桃,https://live.yang-1989.eu.org/douyin/394260640881
 北川PUBG,https://live.yang-1989.eu.org/douyin/646268856760
 小古子🍺,https://live.yang-1989.eu.org/douyin/89146345
-峡谷时光王(东东电竞),https://live.yang-1989.eu.org/douyin/187772791280
-远辞（国服云缨）,https://live.yang-1989.eu.org/douyin/81355354947
-Katie小仙女,https://live.yang-1989.eu.org/douyin/43955338
 M（A妹）,https://live.yang-1989.eu.org/douyin/30727769100
 SK云江277,https://live.yang-1989.eu.org/douyin/81154600632
 csgo茄子,https://live.yang-1989.eu.org/douyin/472143576107
 三国杀刘爷爷（益州牧）,https://live.yang-1989.eu.org/douyin/139562757020
-东东电竞ow晴天,https://live.yang-1989.eu.org/douyin/721657454666
 南歌(四年国一诺手),https://live.yang-1989.eu.org/douyin/886260229
 吴柳芳,https://live.yang-1989.eu.org/douyin/10429123
 天宝伊芙琳lolm,https://live.yang-1989.eu.org/douyin/42573537072
@@ -2456,13 +2439,11 @@ Dota孤城大神,https://live.yang-1989.eu.org/douyin/80012109634
 椰椰好lucky,https://live.yang-1989.eu.org/douyin/71398715640
 江大雷PUBG,https://live.yang-1989.eu.org/douyin/421011255837
 温暖老师  福州春暖花开家庭俱乐部,https://live.yang-1989.eu.org/douyin/47459184410
-猕猴桃🫡《文博说事》,https://live.yang-1989.eu.org/douyin/2118141289
 紫薇说心理,https://live.yang-1989.eu.org/douyin/563873893177
 背头（三角洲行动）,https://live.yang-1989.eu.org/douyin/625917919852
 艾琳Eileen,https://live.yang-1989.eu.org/douyin/70174314
 莫名其妙,https://live.yang-1989.eu.org/douyin/38458519751
 西西🌸,https://live.yang-1989.eu.org/douyin/25644869844
-EP杜超,https://live.yang-1989.eu.org/douyin/764303511889
 TEC B1ackovo,https://live.yang-1989.eu.org/douyin/34250469322
 不会捏蓝(东东电竞),https://live.yang-1989.eu.org/douyin/90492165361
 大胖猪（国一姬小满）,https://live.yang-1989.eu.org/douyin/173050292959
@@ -2485,7 +2466,6 @@ JoJo+,https://live.yang-1989.eu.org/douyin/44056968415
 郭指导🏀👑,https://live.yang-1989.eu.org/douyin/29385674296
 佳佳૮₍◜ෆ◝.₎ა,https://live.yang-1989.eu.org/douyin/405696608860
 一只只（第五人格）,https://live.yang-1989.eu.org/douyin/57995272275
-咩咩京剧🐏,https://live.yang-1989.eu.org/douyin/72021626166
 小青年,https://live.yang-1989.eu.org/douyin/577116856
 山炮侃球,https://live.yang-1989.eu.org/douyin/618994712392
 欢乐有氧运动,https://live.yang-1989.eu.org/douyin/41195956337
@@ -2500,37 +2480,23 @@ UFC终极格斗冠军赛,https://live.yang-1989.eu.org/douyin/670151962833
 国防部发布,https://live.yang-1989.eu.org/douyin/59386853713
 王渊源John,https://live.yang-1989.eu.org/douyin/528223099253
 科目一轻松学,https://live.yang-1989.eu.org/douyin/879948923
-讲驾考的侯教练,https://live.yang-1989.eu.org/douyin/1927131317
 战术睡衣,https://live.yang-1989.eu.org/bilibili/1916507034
 战术睡衣,https://live.yang-1989.eu.org/douyin/60057224788
--Zz,https://live.yang-1989.eu.org/douyin/52463389890
 00·,https://live.yang-1989.eu.org/douyin/108084203
-77🥟,https://live.yang-1989.eu.org/douyin/59383290914
-GF-晚星港,https://live.yang-1989.eu.org/douyin/46084299581
-Miaaaa,https://live.yang-1989.eu.org/douyin/47530736577
 PEL和平精英职业联赛,https://live.yang-1989.eu.org/douyin/89428938508
 ^_^,https://live.yang-1989.eu.org/douyin/664767447
 ice star,https://live.yang-1989.eu.org/douyin/49770074750
 yuan🐱,https://live.yang-1989.eu.org/douyin/20377502
-一碗大米饭,https://live.yang-1989.eu.org/douyin/34353334821
 九儿📿～,https://live.yang-1989.eu.org/douyin/56974099543
 九姐⁸¹⁵（和女儿）,https://live.yang-1989.eu.org/douyin/54019569391
-保琳球有点胖,https://live.yang-1989.eu.org/douyin/665506271362
-十年尘墨•书法,https://live.yang-1989.eu.org/douyin/166546112
-南南（梦想舞团）,https://live.yang-1989.eu.org/douyin/34668972771
 南博兔🅥,https://live.yang-1989.eu.org/douyin/1158012313
 周二珂（京师宇宙）,https://live.yang-1989.eu.org/douyin/14460290332
 土豆雷（第五人格）,https://live.yang-1989.eu.org/douyin/34497201663
-塔塔🐽,https://live.yang-1989.eu.org/douyin/465914647873
-夏天,https://live.yang-1989.eu.org/douyin/37365186165
-多多（第五人格）,https://live.yang-1989.eu.org/douyin/46397513330
 大桶子AI,https://live.yang-1989.eu.org/douyin/1547474102
 姚求雨（街霸6带新圣手）,https://live.yang-1989.eu.org/douyin/908823576
 婷婷唱不停,https://live.yang-1989.eu.org/douyin/51999252746
-安久电台🍀,https://live.yang-1989.eu.org/douyin/37532256839
 宝玉妹妹🌙（京城大师赛）,https://live.yang-1989.eu.org/douyin/790499232560
 小楠ouo（25110元歌）,https://live.yang-1989.eu.org/douyin/30258700776
-小欣,https://live.yang-1989.eu.org/douyin/61691464016
 小浣熊,https://live.yang-1989.eu.org/douyin/829156698852
 小芹a,https://live.yang-1989.eu.org/douyin/878224077819
 广东大铿Pro Max,https://live.yang-1989.eu.org/douyin/73775818411
@@ -2551,39 +2517,27 @@ yuan🐱,https://live.yang-1989.eu.org/douyin/20377502
 老亚的旅居生活,https://live.yang-1989.eu.org/douyin/93372613274
 聚光,https://live.yang-1989.eu.org/douyin/96179016392
 苏北北Sammy,https://live.yang-1989.eu.org/douyin/553175243533
-苏念（周五晚上11.00直播）,https://live.yang-1989.eu.org/douyin/396649957730
 菠萝赛东,https://live.yang-1989.eu.org/douyin/779264779954
 虫虫,https://live.yang-1989.eu.org/douyin/515537642425
 解说顾居居,https://live.yang-1989.eu.org/douyin/93104070
 说句不好吃的,https://live.yang-1989.eu.org/douyin/480876738626
 豚豚大魔王🐬 ⁸⁰⁸,https://live.yang-1989.eu.org/douyin/6739527
 郭小川🔥新歌（无足的鸟儿）,https://live.yang-1989.eu.org/douyin/98099848884
-雪儿丶（王者少女adc）,https://live.yang-1989.eu.org/douyin/338844222947
 香糯软😘,https://live.yang-1989.eu.org/douyin/81869641326
 马老师,https://live.yang-1989.eu.org/douyin/85806017947
-鱿鱼圈,https://live.yang-1989.eu.org/douyin/48836596642
-🍦精瘦瘦🍦,https://live.yang-1989.eu.org/douyin/1832316360
 78dota2,https://live.yang-1989.eu.org/douyin/575668436
-80霸凌(三角洲行动),https://live.yang-1989.eu.org/douyin/2046075067
 影子人,https://live.yang-1989.eu.org/douyin/54072455584
 Mlxg,https://live.yang-1989.eu.org/douyin/913983320367
-Tmh柠七,https://live.yang-1989.eu.org/douyin/189776140339
 XYG.酷偕,https://live.yang-1989.eu.org/douyin/126980302263
 bbc和魔术杨,https://live.yang-1989.eu.org/douyin/690677672125
 jjking(剑姬教父),https://live.yang-1989.eu.org/douyin/57894179290
 vx30,https://live.yang-1989.eu.org/douyin/543221183540
-乱斗十七,https://live.yang-1989.eu.org/douyin/37029118733
 传奇金光闪闪,https://live.yang-1989.eu.org/douyin/395018388633
 城城吖（无畏契约）,https://live.yang-1989.eu.org/douyin/744280177745
 大雄熊熊,https://live.yang-1989.eu.org/douyin/8440554689
-天霸Yolo（三角洲行动）,https://live.yang-1989.eu.org/douyin/1947678137
-小五（守约老祖）,https://live.yang-1989.eu.org/douyin/858212806
-小凯pubg,https://live.yang-1989.eu.org/douyin/31798779262
-小猪仔(墨镜仙人),https://live.yang-1989.eu.org/douyin/25924328956
 小纪（2w分孙权）,https://live.yang-1989.eu.org/douyin/48147081112
 小鸥（代码xiaoou）,https://live.yang-1989.eu.org/douyin/10605841863
 林树（三角洲行动）,https://live.yang-1989.eu.org/douyin/690434662
-榴莲龟宝宝,https://live.yang-1989.eu.org/douyin/1966665704
 水弟日记（3.6🎂,https://live.yang-1989.eu.org/douyin/72239831709
 清河,https://live.yang-1989.eu.org/douyin/76355026291
 湖南名将洪江,https://live.yang-1989.eu.org/douyin/73353620308
@@ -2593,7 +2547,6 @@ vx30,https://live.yang-1989.eu.org/douyin/543221183540
 祁越台球器材,https://live.yang-1989.eu.org/douyin/935634265859
 神戟,https://live.yang-1989.eu.org/douyin/65518160435
 羊羊羊羊🐑,https://live.yang-1989.eu.org/douyin/90502096245
-蓝汐（2W1老虎暃）,https://live.yang-1989.eu.org/douyin/63962334778
 解说风筝,https://live.yang-1989.eu.org/douyin/593383062
 阿鲁少爷,https://live.yang-1989.eu.org/douyin/20037300380
 雨神（王者万象棋）,https://live.yang-1989.eu.org/douyin/30031585300
@@ -2601,7 +2554,6 @@ Johnny Dear,https://live.yang-1989.eu.org/douyin/429673070742
 SANQI 发饰,https://live.yang-1989.eu.org/douyin/63799006825
 余禾鱼美袜优选,https://live.yang-1989.eu.org/douyin/50219530068
 可可李老师,https://live.yang-1989.eu.org/douyin/288049581
-我不叫龙虾🦞,https://live.yang-1989.eu.org/douyin/991562466558
 米奇沃克斯,https://live.yang-1989.eu.org/douyin/855833316224
 【PUBG】Cc༠࿐,https://live.yang-1989.eu.org/douyin/757430167196
 H一馨,https://live.yang-1989.eu.org/douyin/29865533138
@@ -2609,13 +2561,11 @@ v1祖国人,https://live.yang-1989.eu.org/douyin/27427775969
 七喜¹²⁷⁷,https://live.yang-1989.eu.org/douyin/23754157189
 乐享程·逛南昌,https://live.yang-1989.eu.org/douyin/851107014
 半糖（国一云中君）,https://live.yang-1989.eu.org/douyin/1042176264
-卢阿英,https://live.yang-1989.eu.org/douyin/1477488318
 卷卷卷上头,https://live.yang-1989.eu.org/douyin/81620314583
 哆咪,https://live.yang-1989.eu.org/douyin/68960001239
 婉弦🏮古筝,https://live.yang-1989.eu.org/douyin/92175327136
 小九九peri,https://live.yang-1989.eu.org/douyin/28976923501
 小妖姬🩰 【10月8号生日庆】,https://live.yang-1989.eu.org/douyin/284972045391
-小白白喵（三角洲行动）,https://live.yang-1989.eu.org/douyin/783262550165
 小菜,https://live.yang-1989.eu.org/douyin/51460888935
 明栀明（东东电竞）,https://live.yang-1989.eu.org/douyin/442192637799
 晓筱,https://live.yang-1989.eu.org/douyin/77706669514
@@ -2700,10 +2650,8 @@ JoJo坏,https://live.yang-1989.eu.org/douyin/62284883483
 丁哥说法,https://live.yang-1989.eu.org/douyin/77992795020
 四川观察,https://live.yang-1989.eu.org/douyin/18697639737
 外教英语口语课（研葎）,https://live.yang-1989.eu.org/douyin/62380161795
-央视文艺,https://live.yang-1989.eu.org/douyin/1027321223
 孙世睿,https://live.yang-1989.eu.org/douyin/253442008641
 礼礼🪽,https://live.yang-1989.eu.org/douyin/28648584382
-小海锤石,https://live.yang-1989.eu.org/douyin/xiaohaichuishi
 GXG男装旗舰店,https://live.yang-1989.eu.org/douyin/71433089613
 M哥,https://live.yang-1989.eu.org/douyin/185625797
 NaNa娜娜,https://live.yang-1989.eu.org/douyin/26304584
@@ -2716,7 +2664,6 @@ NaNa娜娜,https://live.yang-1989.eu.org/douyin/26304584
 天蚕土豆,https://live.yang-1989.eu.org/douyin/1729665057
 天蚕土豆,https://live.yang-1989.eu.org/douyin/77217772750
 央视网品味辽宁,https://live.yang-1989.eu.org/douyin/25664317329
-央视网美学,https://live.yang-1989.eu.org/douyin/48025733893
 安萍,https://live.yang-1989.eu.org/douyin/894089126235
 小凡凡🐒⁹²⁴,https://live.yang-1989.eu.org/douyin/391634245
 小晴🎹,https://live.yang-1989.eu.org/douyin/178063390426
@@ -2734,11 +2681,8 @@ NaNa娜娜,https://live.yang-1989.eu.org/douyin/26304584
 煊瑶,https://live.yang-1989.eu.org/douyin/80213789033
 爱吃番茄🍅,https://live.yang-1989.eu.org/douyin/62347299995
 福州快乐规划(辰晖文化),https://live.yang-1989.eu.org/douyin/571316214781
-第一现场,https://live.yang-1989.eu.org/douyin/881575999
-胖胖✈️☁️,https://live.yang-1989.eu.org/douyin/102953757
 5219Pretty girl（团队招新,https://live.yang-1989.eu.org/douyin/98846729700
 评弹玉枚凡凡,https://live.yang-1989.eu.org/douyin/41261125471
-豫见文化,https://live.yang-1989.eu.org/douyin/1041199203
 野草爱电视,https://live.yang-1989.eu.org/douyin/70881206663
 阿娇⁵²²🎙️,https://live.yang-1989.eu.org/douyin/95282832159
 阿星,https://live.yang-1989.eu.org/douyin/32657376783
@@ -2775,13 +2719,70 @@ i上浙高速（浙江沪杭甬）,https://live.yang-1989.eu.org/douyin/57477244
 关心老师讲考研,https://live.yang-1989.eu.org/douyin/1875162250
 北京大学,https://live.yang-1989.eu.org/douyin/28084151157
 哈尔滨冰雪大世界,https://live.yang-1989.eu.org/douyin/1646735015
-央视网新闻,https://live.yang-1989.eu.org/douyin/1606137427
 央视网超级工厂,https://live.yang-1989.eu.org/douyin/23265780613
 山取,https://live.yang-1989.eu.org/douyin/454821649298
 快看,https://live.yang-1989.eu.org/douyin/832345075447
 拆卡酱酱,https://live.yang-1989.eu.org/douyin/49253641881
 李晨nic,https://live.yang-1989.eu.org/douyin/15971668
 第一财团,https://live.yang-1989.eu.org/douyin/269875672114
+小海锤石,https://live.yang-1989.eu.org/douyin/xiaohaichuishi
+-Zz,https://live.yang-1989.eu.org/douyin/52463389890
+77🥟,https://live.yang-1989.eu.org/douyin/59383290914
+CS2梅樱大王666,https://live.yang-1989.eu.org/douyin/136739657957
+GF-晚星港,https://live.yang-1989.eu.org/douyin/46084299581
+Katie小仙女,https://live.yang-1989.eu.org/douyin/43955338
+Miaaaa,https://live.yang-1989.eu.org/douyin/47530736577
+Susu~💞,https://live.yang-1989.eu.org/douyin/68615527626
+一碗大米饭,https://live.yang-1989.eu.org/douyin/34353334821
+东东电竞ow晴天,https://live.yang-1989.eu.org/douyin/721657454666
+保琳球有点胖,https://live.yang-1989.eu.org/douyin/665506271362
+十年尘墨•书法,https://live.yang-1989.eu.org/douyin/166546112
+南南（梦想舞团）,https://live.yang-1989.eu.org/douyin/34668972771
+卢阿英,https://live.yang-1989.eu.org/douyin/1477488318
+咩咩京剧🐏,https://live.yang-1989.eu.org/douyin/72021626166
+塔塔🐽,https://live.yang-1989.eu.org/douyin/465914647873
+夏天,https://live.yang-1989.eu.org/douyin/37365186165
+多多（第五人格）,https://live.yang-1989.eu.org/douyin/46397513330
+央视网美学,https://live.yang-1989.eu.org/douyin/48025733893
+安久电台🍀,https://live.yang-1989.eu.org/douyin/37532256839
+安安安～,https://live.yang-1989.eu.org/douyin/1693076055
+小央视频,https://live.yang-1989.eu.org/douyin/cctv_video
+小欣,https://live.yang-1989.eu.org/douyin/61691464016
+小白白喵（三角洲行动）,https://live.yang-1989.eu.org/douyin/783262550165
+星际争霸小帅,https://live.yang-1989.eu.org/douyin/776959647646
+梵谷良心号,https://live.yang-1989.eu.org/douyin/90516293316
+猕猴桃🫡《文博说事》,https://live.yang-1989.eu.org/douyin/2118141289
+第一现场,https://live.yang-1989.eu.org/douyin/881575999
+胖胖✈️☁️,https://live.yang-1989.eu.org/douyin/102953757
+苏念（周五晚上11.00直播）,https://live.yang-1989.eu.org/douyin/396649957730
+若琳Pepper,https://live.yang-1989.eu.org/douyin/466220628294
+豫见文化,https://live.yang-1989.eu.org/douyin/1041199203
+赫拉,https://live.yang-1989.eu.org/douyin/6394882
+跑跑卡丁车朴仁秀（旭旭宝宝传媒）,https://live.yang-1989.eu.org/douyin/28096085363
+雪儿丶（王者少女adc）,https://live.yang-1989.eu.org/douyin/338844222947
+静静在夏天🍔🎤⁰³²⁰,https://live.yang-1989.eu.org/douyin/828868968740
+鱿鱼圈,https://live.yang-1989.eu.org/douyin/48836596642
+🍦精瘦瘦🍦,https://live.yang-1989.eu.org/douyin/1832316360
+80霸凌(三角洲行动),https://live.yang-1989.eu.org/douyin/2046075067
+CS2卡莎,https://live.yang-1989.eu.org/douyin/35566245
+EP杜超,https://live.yang-1989.eu.org/douyin/764303511889
+Mentality桃,https://live.yang-1989.eu.org/douyin/394260640881
+Tmh柠七,https://live.yang-1989.eu.org/douyin/189776140339
+乱斗十七,https://live.yang-1989.eu.org/douyin/37029118733
+天霸Yolo（三角洲行动）,https://live.yang-1989.eu.org/douyin/1947678137
+威某人-（接pw打号）,https://live.yang-1989.eu.org/douyin/239886599033
+小五（守约老祖）,https://live.yang-1989.eu.org/douyin/858212806
+小凯pubg,https://live.yang-1989.eu.org/douyin/31798779262
+小猪仔(墨镜仙人),https://live.yang-1989.eu.org/douyin/25924328956
+小花妹妹2,https://live.yang-1989.eu.org/douyin/5673726
+峡谷时光王(东东电竞),https://live.yang-1989.eu.org/douyin/187772791280
+榴莲龟宝宝,https://live.yang-1989.eu.org/douyin/1966665704
+蓝汐（2W1老虎暃）,https://live.yang-1989.eu.org/douyin/63962334778
+远辞（国服云缨）,https://live.yang-1989.eu.org/douyin/81355354947
+央视文艺,https://live.yang-1989.eu.org/douyin/1027321223
+央视网新闻,https://live.yang-1989.eu.org/douyin/1606137427
+我不叫龙虾🦞,https://live.yang-1989.eu.org/douyin/991562466558
+讲驾考的侯教练,https://live.yang-1989.eu.org/douyin/1927131317
 虎牙,#genre#
 集美桃子【ZKL】,https://cdn.ttvb.eu.org/huya/31315445
 陈懒懒a,https://cdn.ttvb.eu.org/huya/30614371
@@ -2810,7 +2811,6 @@ Baby蛋儿,https://cdn.ttvb.eu.org/huya/31132388
 AmazingJ,https://live.yang-1989.eu.org/huya/991108
 我爱黑科技,https://live.yang-1989.eu.org/huya/11602068
 青春【料子哥】,https://live.yang-1989.eu.org/huya/520715
-斯诺克007,https://live.yang-1989.eu.org/huya/31151395
 集美温柔【ZKL】白,https://live.yang-1989.eu.org/huya/51988
 Ming,https://live.yang-1989.eu.org/huya/991222
 集美盼盼【ZKL】宝宝,https://live.yang-1989.eu.org/huya/158165
@@ -2820,10 +2820,8 @@ Ame111,https://live.yang-1989.eu.org/huya/881735
 4AMCRAZY112代,https://live.yang-1989.eu.org/huya/7911112
 轩子巨2猪,https://live.yang-1989.eu.org/huya/520819
 台球教练王小鹏【斯诺克】,https://live.yang-1989.eu.org/huya/149671
-虎牙斯诺克3号桌,https://live.yang-1989.eu.org/huya/18501408
 CX-娜娜,https://live.yang-1989.eu.org/huya/156286
 JJ斗地主,https://live.yang-1989.eu.org/huya/152698
-虎牙斯诺克4号桌,https://live.yang-1989.eu.org/huya/18501324
 Miu-林薇薇,https://live.yang-1989.eu.org/huya/298039
 嗨Koi,https://live.yang-1989.eu.org/huya/148927
 一起看我爱看剧,https://live.yang-1989.eu.org/huya/30867383
@@ -2831,7 +2829,6 @@ Remember,https://live.yang-1989.eu.org/huya/528222
 TYLOO-Jee,https://live.yang-1989.eu.org/huya/153758
 中鹏飞-,https://live.yang-1989.eu.org/huya/21244988
 风影【国1三指李信】,https://live.yang-1989.eu.org/huya/351794
-三千丶新娘-53511,https://live.yang-1989.eu.org/huya/209801
 口袋袋莫不是-,https://live.yang-1989.eu.org/huya/51106
 小羊YwY,https://live.yang-1989.eu.org/huya/138698
 营帐微星尘,https://live.yang-1989.eu.org/huya/31403008
@@ -2844,24 +2841,18 @@ HR-玉米大王,https://live.yang-1989.eu.org/huya/158369
 Ning,https://live.yang-1989.eu.org/huya/980312
 虎牙电影陪看,https://live.yang-1989.eu.org/huya/23177366
 集美嘉宜【ZKL】,https://live.yang-1989.eu.org/huya/31363009
-DANK1NG,https://live.yang-1989.eu.org/huya/10188
 寒千落丶,https://live.yang-1989.eu.org/huya/211202
 阿稀稀ovo,https://live.yang-1989.eu.org/huya/52719
 AH丶酱子,https://live.yang-1989.eu.org/huya/766938
 宋伊一Ya,https://live.yang-1989.eu.org/huya/21263955
 神枪小子,https://live.yang-1989.eu.org/huya/149721
-集美丢丢【ZKL】,https://live.yang-1989.eu.org/huya/125487
 DK丶微凉,https://live.yang-1989.eu.org/huya/591756
 LK-雨果【52009】,https://live.yang-1989.eu.org/huya/52009
-loveyouq,https://live.yang-1989.eu.org/huya/148651
 甜崽心宝,https://live.yang-1989.eu.org/huya/16211522
 风骨【蒙恬导师】,https://live.yang-1989.eu.org/huya/265386
 小龙女【1995】,https://live.yang-1989.eu.org/huya/95920
 满创-欧欧,https://live.yang-1989.eu.org/huya/31128133
-狂鸟丶小玥,https://live.yang-1989.eu.org/huya/26798562
-结尾超人,https://live.yang-1989.eu.org/huya/127981
 集美东东【ZKL】,https://live.yang-1989.eu.org/huya/25233
-集美章鱼【ZKL】,https://live.yang-1989.eu.org/huya/146341
 CX-梦艺,https://live.yang-1989.eu.org/huya/128369
 HY-铃初初,https://live.yang-1989.eu.org/huya/143721
 【Miu】苏晓,https://live.yang-1989.eu.org/huya/673958
@@ -2869,7 +2860,6 @@ HY-铃初初,https://live.yang-1989.eu.org/huya/143721
 书香、千雅,https://live.yang-1989.eu.org/huya/520314
 MH、小辛也,https://live.yang-1989.eu.org/huya/134761
 元气小柠檬,https://live.yang-1989.eu.org/huya/172386
-官少爷,https://live.yang-1989.eu.org/huya/142398
 星辰斯诺克解说,https://live.yang-1989.eu.org/huya/398147
 艺涵【1995】,https://live.yang-1989.eu.org/huya/95311
 虎牙-尘殇,https://live.yang-1989.eu.org/huya/19562307
@@ -2878,20 +2868,16 @@ MH、小辛也,https://live.yang-1989.eu.org/huya/134761
 高冷男神钱小佳,https://live.yang-1989.eu.org/huya/229346
 龙城、小潞潞,https://live.yang-1989.eu.org/huya/128726
 4AM小海xx,https://live.yang-1989.eu.org/huya/791185
-Karsamzing苏弟,https://live.yang-1989.eu.org/huya/116864
-MT丶季多鱼,https://live.yang-1989.eu.org/huya/531309
 RASH悲喜,https://live.yang-1989.eu.org/huya/988
 WE957,https://live.yang-1989.eu.org/huya/890001
 War3魔尊重楼,https://live.yang-1989.eu.org/huya/18958992
 Yumiko0414,https://live.yang-1989.eu.org/huya/829922
 力量哥Lciop,https://live.yang-1989.eu.org/huya/950827
 单走一张六,https://live.yang-1989.eu.org/huya/610525
-小草包QAQ,https://live.yang-1989.eu.org/huya/139258
 托马斯CzH,https://live.yang-1989.eu.org/huya/20641
 明眸【没毛】,https://live.yang-1989.eu.org/huya/786724
 校长,https://live.yang-1989.eu.org/huya/77357
 灵石丶小锦儿,https://live.yang-1989.eu.org/huya/813749
-狂鸟丶单身狗-90327,https://live.yang-1989.eu.org/huya/482
 盛世-苏晓,https://live.yang-1989.eu.org/huya/427152
 盛世-莱昂凯SHYEARKMIU,https://live.yang-1989.eu.org/huya/314957
 瞳夕,https://live.yang-1989.eu.org/huya/814814
@@ -2915,83 +2901,46 @@ Cc,https://live.yang-1989.eu.org/huya/11601966
 集美敢敢【ZKL】超级白,https://live.yang-1989.eu.org/huya/154964
 avoidless阿伟,https://live.yang-1989.eu.org/huya/139628
 鲨鱼哟,https://live.yang-1989.eu.org/huya/400298
-小小米粒儿ya【国服白】,https://live.yang-1989.eu.org/huya/5213
 弃徒x,https://live.yang-1989.eu.org/huya/825290
 虎牙键盘逗,https://live.yang-1989.eu.org/huya/513723
 -胡椒-,https://live.yang-1989.eu.org/huya/157395
 AH丶仇冬生,https://live.yang-1989.eu.org/huya/764447
 CK-林玖儿,https://live.yang-1989.eu.org/huya/148594
-Ck-晚心,https://live.yang-1989.eu.org/huya/145362
-HR-林十七,https://live.yang-1989.eu.org/huya/125319
 HR-爱吃薯片的温念,https://live.yang-1989.eu.org/huya/158238
 Letme严君泽,https://live.yang-1989.eu.org/huya/518518
-XuanXuanPi【XXP】,https://live.yang-1989.eu.org/huya/317946
 cxy0714,https://live.yang-1989.eu.org/huya/770714
-fydaddy,https://live.yang-1989.eu.org/huya/340204
-乐听丶若若,https://live.yang-1989.eu.org/huya/145920
 乔鹿鹿baby【1995】,https://live.yang-1989.eu.org/huya/9766
 书香、小柠吖【亚妹】,https://live.yang-1989.eu.org/huya/152843
 十一【AJ】【518】,https://live.yang-1989.eu.org/huya/99101
-可爱的埋埋,https://live.yang-1989.eu.org/huya/222624
 周芷若zzr,https://live.yang-1989.eu.org/huya/586937
 壮壮-798,https://live.yang-1989.eu.org/huya/66798
 夏日幽泉鼠,https://live.yang-1989.eu.org/huya/31283988
-悠悠爱电影,https://live.yang-1989.eu.org/huya/30611864
-我叫小凤仙,https://live.yang-1989.eu.org/huya/31189469
 桃老师Tyii,https://live.yang-1989.eu.org/huya/136829
 正恒YJ-泽亚【云弟】,https://live.yang-1989.eu.org/huya/88968
-死亡宣告【能心】,https://live.yang-1989.eu.org/huya/154178
-沐希兔子,https://live.yang-1989.eu.org/huya/29835225
-浅浅爱电影,https://live.yang-1989.eu.org/huya/31274232
 满创-苏棠,https://live.yang-1989.eu.org/huya/31292435
 满满mmm,https://live.yang-1989.eu.org/huya/154816
-狂鸟丶天天-90327,https://live.yang-1989.eu.org/huya/924593
-狂鸟丶飞机文,https://live.yang-1989.eu.org/huya/155525
 瓦莉拉,https://live.yang-1989.eu.org/huya/100270
-绮夏【刘绮夏】,https://live.yang-1989.eu.org/huya/291326
 茶酱c,https://live.yang-1989.eu.org/huya/291402
 阳宝宝、,https://live.yang-1989.eu.org/huya/16188
-集梦张开朗【233】,https://live.yang-1989.eu.org/huya/233
-集美小玲【ZKL】白白白,https://live.yang-1989.eu.org/huya/92170
-集美小雪【ZKL】,https://live.yang-1989.eu.org/huya/233997
-集美欠条【ZKL】白,https://live.yang-1989.eu.org/huya/30960580
 集美鱼儿【ZKL】无敌白,https://live.yang-1989.eu.org/huya/77233
-AG宠儿,https://live.yang-1989.eu.org/huya/11424
-AG绝迹,https://live.yang-1989.eu.org/huya/115959
 ALpb马平,https://live.yang-1989.eu.org/huya/668
-LING露雪【世1老六】,https://live.yang-1989.eu.org/huya/326513
 Maybeee111,https://live.yang-1989.eu.org/huya/211888
 Plu三炮,https://live.yang-1989.eu.org/huya/617694
-RDZ-Jiale嘉乐,https://live.yang-1989.eu.org/huya/459804
 Sdn,https://live.yang-1989.eu.org/huya/310112
 Zz1tai姿态,https://live.yang-1989.eu.org/huya/333003
-kRYST4L,https://live.yang-1989.eu.org/huya/222523
 【节奏】,https://live.yang-1989.eu.org/huya/476644
-北枫CC,https://live.yang-1989.eu.org/huya/572329
 半个菜鸟,https://live.yang-1989.eu.org/huya/15916883
 唐轩宇-,https://live.yang-1989.eu.org/huya/610829
-小孩无敌,https://live.yang-1989.eu.org/huya/24572223
 张嘉文,https://live.yang-1989.eu.org/huya/181469
-微竞-呆呆,https://live.yang-1989.eu.org/huya/616702
 微竞-嘎嘎V,https://live.yang-1989.eu.org/huya/333708
 木槿软辅,https://live.yang-1989.eu.org/huya/527397
-杨齐家丶,https://live.yang-1989.eu.org/huya/60066
-炉石春哥,https://live.yang-1989.eu.org/huya/312410
 疯奶丶大硕,https://live.yang-1989.eu.org/huya/100011
-老中医,https://live.yang-1989.eu.org/huya/599934
 老实人sask,https://live.yang-1989.eu.org/huya/579236
 酸奶困了,https://live.yang-1989.eu.org/huya/148237
-魔创-雅一儿【许仙】,https://live.yang-1989.eu.org/huya/52033
-龙小喵喵喵,https://live.yang-1989.eu.org/huya/25045889
 一诺台球解说,https://live.yang-1989.eu.org/huya/10147
 乐一解说,https://live.yang-1989.eu.org/huya/29385237
-光头阿强球理解说,https://live.yang-1989.eu.org/huya/28962587
 划线王-马惠明斯诺克,https://live.yang-1989.eu.org/huya/153793
 划线百嘉,https://live.yang-1989.eu.org/huya/32588
-女子世界冠军石春侠,https://live.yang-1989.eu.org/huya/564185
-虎牙斯诺克1号桌,https://live.yang-1989.eu.org/huya/20072620
-鹿儿影视,https://live.yang-1989.eu.org/huya/30986994
-cc、柚子【财迷】-锦鲤,https://live.yang-1989.eu.org/huya/61829
 万象-小甜茶,https://live.yang-1989.eu.org/huya/691311
 书香、uu呀【娜徒】,https://live.yang-1989.eu.org/huya/154984
 书香、夏晚月,https://live.yang-1989.eu.org/huya/153742
@@ -3002,28 +2951,19 @@ cc、柚子【财迷】-锦鲤,https://live.yang-1989.eu.org/huya/61829
 正恒丶酥芙蕾【发财】,https://live.yang-1989.eu.org/huya/499213
 瑶一瑶【钱女友】,https://live.yang-1989.eu.org/huya/157148
 迷你世界之神丶丶,https://live.yang-1989.eu.org/huya/152754
-集美太守【ZKL】601,https://live.yang-1989.eu.org/huya/520047
-集美小柔【ZKL】大,https://live.yang-1989.eu.org/huya/9256
-集美小龙【ZKL】233,https://live.yang-1989.eu.org/huya/30624787
 90121西厢,https://live.yang-1989.eu.org/huya/472269
-AzZ丶半个橙子,https://live.yang-1989.eu.org/huya/769178
 CSBOY,https://live.yang-1989.eu.org/huya/123321
 CSBOY-Mo,https://live.yang-1989.eu.org/huya/321123
 FF大聪明,https://live.yang-1989.eu.org/huya/166261
 Kimmy,https://live.yang-1989.eu.org/huya/109810
 XHope,https://live.yang-1989.eu.org/huya/821839
-哲易直胡说,https://live.yang-1989.eu.org/huya/640056
 巨星-绿绿【最细木兰】,https://live.yang-1989.eu.org/huya/547825
 杨齐家丶随便掏,https://live.yang-1989.eu.org/huya/152694
-老鬼-MG,https://live.yang-1989.eu.org/huya/705112
 金豆-开鑫【国服云缨】,https://live.yang-1989.eu.org/huya/135934
 xx兔兔,https://live.yang-1989.eu.org/huya/154918
 红莲8888,https://live.yang-1989.eu.org/huya/229085
 集美林语【ZKL】白白白,https://live.yang-1989.eu.org/huya/158394
-幻灭,https://live.yang-1989.eu.org/huya/703000
-慎独,https://live.yang-1989.eu.org/huya/31421
 狂鸟丶小宇热游-90098,https://live.yang-1989.eu.org/huya/10098
-狂鸟丶楚河-90327,https://live.yang-1989.eu.org/huya/998
 去疼片,https://live.yang-1989.eu.org/huya/15373958
 书香、娜美【亚妹】,https://live.yang-1989.eu.org/huya/125974
 希雅丶,https://live.yang-1989.eu.org/huya/713280
@@ -3033,12 +2973,25 @@ xx兔兔,https://live.yang-1989.eu.org/huya/154918
 正恒丶一雾,https://live.yang-1989.eu.org/huya/154265
 集美小兔【ZKL】,https://live.yang-1989.eu.org/huya/147948
 YX丶浮光,https://live.yang-1989.eu.org/huya/721954
-微竞-浪D,https://live.yang-1989.eu.org/huya/196645
 拉风龙,https://live.yang-1989.eu.org/huya/88863
-狂魔哥解说,https://live.yang-1989.eu.org/huya/919191
 风华-至强男刀,https://live.yang-1989.eu.org/huya/724014
-小虎牙-h2chaE6vsD,https://live.yang-1989.eu.org/huya/16289380
 彡彡九户外,https://live.yang-1989.eu.org/huya/485503
+「虎牙」金铲铲之战,https://live.yang-1989.eu.org/huya/660579
+Hot-芥末【超白】,https://live.yang-1989.eu.org/huya/124673
+书香、雪雪,https://live.yang-1989.eu.org/huya/147518
+快乐de小猫,https://live.yang-1989.eu.org/huya/31308716
+散步霜华,https://live.yang-1989.eu.org/huya/31371700
+盛世-邓小懵,https://live.yang-1989.eu.org/huya/457041
+集美小李子【ZKL】超白,https://live.yang-1989.eu.org/huya/233116
+黄口咸阳树,https://live.yang-1989.eu.org/huya/30692708
+Mint万坤,https://live.yang-1989.eu.org/huya/775178
+90121小包,https://live.yang-1989.eu.org/huya/833718
+小超梦ovo,https://live.yang-1989.eu.org/huya/257085
+胖炸,https://live.yang-1989.eu.org/huya/441195
+虎牙丶三伟子,https://live.yang-1989.eu.org/huya/657314
+象棋戴少帅,https://live.yang-1989.eu.org/huya/487836
+霸哥,https://live.yang-1989.eu.org/huya/189201
+驴鸽LvGe,https://live.yang-1989.eu.org/huya/910323
 V1ncent丶文森特,https://live.yang-1989.eu.org/huya/949527
 七龙珠,https://live.ottiptv.cc/huya/11601966
 七龙珠,https://live.metshop.top/huya/11601966
@@ -3072,15 +3025,18 @@ V1ncent丶文森特,https://live.yang-1989.eu.org/huya/949527
 「虎牙」第五人格,https://live.yang-1989.eu.org/huya/461698
 「虎牙」绝地求生 𝟙,https://live.yang-1989.eu.org/huya/660004
 「虎牙」英雄联盟 𝟙,https://live.yang-1989.eu.org/huya/660000
-「虎牙」金铲铲之战,https://live.yang-1989.eu.org/huya/660579
 7喜先生,https://live.yang-1989.eu.org/huya/11342421
+Ck-晚心,https://live.yang-1989.eu.org/huya/145362
+HR-林十七,https://live.yang-1989.eu.org/huya/125319
 HelloKitty,https://live.yang-1989.eu.org/huya/11352879
-Hot-芥末【超白】,https://live.yang-1989.eu.org/huya/124673
 L--梦瑶,https://live.yang-1989.eu.org/huya/154921
 Navi丶S1mple小电视,https://live.yang-1989.eu.org/huya/24252134
 TI2026舞台一,https://live.yang-1989.eu.org/huya/660118
+XuanXuanPi【XXP】,https://live.yang-1989.eu.org/huya/317946
 barry观世界,https://live.yang-1989.eu.org/huya/20985835
-书香、雪雪,https://live.yang-1989.eu.org/huya/147518
+cc、柚子【财迷】-锦鲤,https://live.yang-1989.eu.org/huya/61829
+fydaddy,https://live.yang-1989.eu.org/huya/340204
+乐听丶若若,https://live.yang-1989.eu.org/huya/145920
 云顶之弈赛事,https://live.yang-1989.eu.org/huya/660133
 偷心大盗ヽ龙宝,https://live.yang-1989.eu.org/huya/11342386
 兄台明鉴,https://live.yang-1989.eu.org/huya/23482266
@@ -3090,6 +3046,7 @@ barry观世界,https://live.yang-1989.eu.org/huya/20985835
 十八里铺大当家,https://live.yang-1989.eu.org/huya/21059562
 南西视频,https://live.yang-1989.eu.org/huya/16913382
 古咕咕,https://live.yang-1989.eu.org/huya/29465875
+可爱的埋埋,https://live.yang-1989.eu.org/huya/222624
 君临剧开心,https://live.yang-1989.eu.org/huya/24879365
 周星星,https://live.yang-1989.eu.org/huya/11342412
 哥哥永恒,https://live.yang-1989.eu.org/huya/21241769
@@ -3097,8 +3054,10 @@ barry观世界,https://live.yang-1989.eu.org/huya/20985835
 夏夜小妖咪,https://live.yang-1989.eu.org/huya/31312768
 大朴观影,https://live.yang-1989.eu.org/huya/31007237
 安逗和黑仔,https://live.yang-1989.eu.org/huya/11342424
+官少爷,https://live.yang-1989.eu.org/huya/142398
 宸艺艺,https://live.yang-1989.eu.org/huya/31194377
 对君白蜥蜴,https://live.yang-1989.eu.org/huya/26355776
+小小米粒儿ya【国服白】,https://live.yang-1989.eu.org/huya/5213
 小木子先生丶,https://live.yang-1989.eu.org/huya/11342396
 小琦琪,https://live.yang-1989.eu.org/huya/21241819
 小虎牙-9zUJscDWkH,https://live.yang-1989.eu.org/huya/30080146
@@ -3106,18 +3065,22 @@ barry观世界,https://live.yang-1989.eu.org/huya/20985835
 开船老湿基,https://live.yang-1989.eu.org/huya/11342387
 张伟丽MMA,https://live.yang-1989.eu.org/huya/134769
 御所田南通,https://live.yang-1989.eu.org/huya/26355773
-快乐de小猫,https://live.yang-1989.eu.org/huya/31308716
 性感大妈,https://live.yang-1989.eu.org/huya/11602075
+悠悠爱电影,https://live.yang-1989.eu.org/huya/30611864
 情节戏剧,https://live.yang-1989.eu.org/huya/29465854
+我叫小凤仙,https://live.yang-1989.eu.org/huya/31189469
 我很忙,https://live.yang-1989.eu.org/huya/11352950
-散步霜华,https://live.yang-1989.eu.org/huya/31371700
+斯诺克007,https://live.yang-1989.eu.org/huya/31151395
 新奇好玩喵,https://live.yang-1989.eu.org/huya/21059610
 星河信箱,https://live.yang-1989.eu.org/huya/20969101
 暖洋羊洋,https://live.yang-1989.eu.org/huya/31295293
 杀猪饲料,https://live.yang-1989.eu.org/huya/661204
 柯冉冉,https://live.yang-1989.eu.org/huya/11352874
 武林萌主唐小姐,https://live.yang-1989.eu.org/huya/11336726
+死亡宣告【能心】,https://live.yang-1989.eu.org/huya/154178
 永艳金铭,https://live.yang-1989.eu.org/huya/26355839
+沐希兔子,https://live.yang-1989.eu.org/huya/29835225
+浅浅爱电影,https://live.yang-1989.eu.org/huya/31274232
 海绵宝宝宝,https://live.yang-1989.eu.org/huya/11352919
 涂涂观影团,https://live.yang-1989.eu.org/huya/30513350
 港剧慢品汇,https://live.yang-1989.eu.org/huya/23865142
@@ -3130,19 +3093,24 @@ barry观世界,https://live.yang-1989.eu.org/huya/20985835
 无尾鱼°,https://live.yang-1989.eu.org/huya/11601961
 爱吃蛋蛋糕,https://live.yang-1989.eu.org/huya/30995188
 特大王天一直播轮播,https://live.yang-1989.eu.org/huya/19096040
+狂鸟丶天天-90327,https://live.yang-1989.eu.org/huya/924593
+狂鸟丶小玥,https://live.yang-1989.eu.org/huya/26798562
+狂鸟丶飞机文,https://live.yang-1989.eu.org/huya/155525
 电视剧痴迷者,https://live.yang-1989.eu.org/huya/29465856
 电视迷痴迷港剧,https://live.yang-1989.eu.org/huya/29465851
 电音857,https://live.yang-1989.eu.org/huya/20432231
-盛世-邓小懵,https://live.yang-1989.eu.org/huya/457041
 神秘小希哟,https://live.yang-1989.eu.org/huya/20985843
 粤语电影放映厅,https://live.yang-1989.eu.org/huya/21059572
 红茶妹妹,https://live.yang-1989.eu.org/huya/11336592
+结尾超人,https://live.yang-1989.eu.org/huya/127981
+绮夏【刘绮夏】,https://live.yang-1989.eu.org/huya/291326
 绯闻拳皇解说,https://live.yang-1989.eu.org/huya/17167271
 美少女咸儿,https://live.yang-1989.eu.org/huya/11336572
 老司机,https://live.yang-1989.eu.org/huya/11352946
 虎牙八点档,https://live.yang-1989.eu.org/huya/880261
 虎牙影院,https://live.yang-1989.eu.org/huya/11601968
 虎牙放映厅,https://live.yang-1989.eu.org/huya/11602077
+虎牙斯诺克4号桌,https://live.yang-1989.eu.org/huya/18501324
 虎牙精舞门,https://live.yang-1989.eu.org/huya/880351
 虎牙英雄联盟赛事,https://live.yang-1989.eu.org/huya/lpl
 观剧无限惊喜,https://live.yang-1989.eu.org/huya/29465853
@@ -3151,44 +3119,77 @@ barry观世界,https://live.yang-1989.eu.org/huya/20985835
 超能力是放pi,https://live.yang-1989.eu.org/huya/11352906
 陈翔六点半,https://live.yang-1989.eu.org/huya/11274154
 雅雅想吃芝士,https://live.yang-1989.eu.org/huya/22484908
-集美小李子【ZKL】超白,https://live.yang-1989.eu.org/huya/233116
+集梦张开朗【233】,https://live.yang-1989.eu.org/huya/233
+集美丢丢【ZKL】,https://live.yang-1989.eu.org/huya/125487
+集美太守【ZKL】601,https://live.yang-1989.eu.org/huya/520047
+集美小柔【ZKL】大,https://live.yang-1989.eu.org/huya/9256
+集美小玲【ZKL】白白白,https://live.yang-1989.eu.org/huya/92170
+集美小雪【ZKL】,https://live.yang-1989.eu.org/huya/233997
+集美小龙【ZKL】233,https://live.yang-1989.eu.org/huya/30624787
+集美欠条【ZKL】白,https://live.yang-1989.eu.org/huya/30960580
+集美章鱼【ZKL】,https://live.yang-1989.eu.org/huya/146341
 露露姐,https://live.yang-1989.eu.org/huya/11601964
 音乐小石榴,https://live.yang-1989.eu.org/huya/17091681
 领带哥,https://live.yang-1989.eu.org/huya/11342430
 鯎爷,https://live.yang-1989.eu.org/huya/11352944
-黄口咸阳树,https://live.yang-1989.eu.org/huya/30692708
-Mint万坤,https://live.yang-1989.eu.org/huya/775178
+AG宠儿,https://live.yang-1989.eu.org/huya/11424
+AG绝迹,https://live.yang-1989.eu.org/huya/115959
+AzZ丶半个橙子,https://live.yang-1989.eu.org/huya/769178
+DANK1NG,https://live.yang-1989.eu.org/huya/10188
+Karsamzing苏弟,https://live.yang-1989.eu.org/huya/116864
+LING露雪【世1老六】,https://live.yang-1989.eu.org/huya/326513
+MT丶季多鱼,https://live.yang-1989.eu.org/huya/531309
+RDZ-Jiale嘉乐,https://live.yang-1989.eu.org/huya/459804
 TG-左耳老熊,https://live.yang-1989.eu.org/huya/834622
 baicaiovo,https://live.yang-1989.eu.org/huya/691406
 huya丶寒星,https://live.yang-1989.eu.org/huya/172392
+kRYST4L,https://live.yang-1989.eu.org/huya/222523
+loveyouq,https://live.yang-1989.eu.org/huya/148651
+三千丶新娘-53511,https://live.yang-1989.eu.org/huya/209801
 保镖-大镖客DBKiLL,https://live.yang-1989.eu.org/huya/816515
-90121小包,https://live.yang-1989.eu.org/huya/833718
+北枫CC,https://live.yang-1989.eu.org/huya/572329
+哲易直胡说,https://live.yang-1989.eu.org/huya/640056
 安德罗妮丶,https://live.yang-1989.eu.org/huya/528300
-小超梦ovo,https://live.yang-1989.eu.org/huya/257085
+小孩无敌,https://live.yang-1989.eu.org/huya/24572223
+小草包QAQ,https://live.yang-1989.eu.org/huya/139258
 小飒电竞丶董小飒,https://live.yang-1989.eu.org/huya/13579
+幻灭,https://live.yang-1989.eu.org/huya/703000
+微竞-呆呆,https://live.yang-1989.eu.org/huya/616702
+微竞-浪D,https://live.yang-1989.eu.org/huya/196645
 忆玖-一晨【狙神】,https://live.yang-1989.eu.org/huya/607911
+慎独,https://live.yang-1989.eu.org/huya/31421
+杨齐家丶,https://live.yang-1989.eu.org/huya/60066
+炉石春哥,https://live.yang-1989.eu.org/huya/312410
+狂魔哥解说,https://live.yang-1989.eu.org/huya/919191
+狂鸟丶单身狗-90327,https://live.yang-1989.eu.org/huya/482
+狂鸟丶楚河-90327,https://live.yang-1989.eu.org/huya/998
 盛世-十四剑姬,https://live.yang-1989.eu.org/huya/12214
 第一女野王辣辣,https://live.yang-1989.eu.org/huya/29413506
-胖炸,https://live.yang-1989.eu.org/huya/441195
-虎牙丶三伟子,https://live.yang-1989.eu.org/huya/657314
-象棋戴少帅,https://live.yang-1989.eu.org/huya/487836
+老中医,https://live.yang-1989.eu.org/huya/599934
+老鬼-MG,https://live.yang-1989.eu.org/huya/705112
+魔创-雅一儿【许仙】,https://live.yang-1989.eu.org/huya/52033
 超维视界邀请赛主舞台,https://live.yang-1989.eu.org/huya/473271
 随风蛮王ovo,https://live.yang-1989.eu.org/huya/387067
-霸哥,https://live.yang-1989.eu.org/huya/189201
 非凡-迪安,https://live.yang-1989.eu.org/huya/940213
-驴鸽LvGe,https://live.yang-1989.eu.org/huya/910323
+龙小喵喵喵,https://live.yang-1989.eu.org/huya/25045889
 JJ麻将,https://live.yang-1989.eu.org/huya/28511836
 【炊烟大壮】,https://live.yang-1989.eu.org/huya/24782284
+光头阿强球理解说,https://live.yang-1989.eu.org/huya/28962587
 原始美食与生活,https://live.yang-1989.eu.org/huya/21356214
 大蒙乡味,https://live.yang-1989.eu.org/huya/21288462
+女子世界冠军石春侠,https://live.yang-1989.eu.org/huya/564185
+小虎牙-h2chaE6vsD,https://live.yang-1989.eu.org/huya/16289380
 山药视频,https://live.yang-1989.eu.org/huya/16797006
 徐大sao,https://live.yang-1989.eu.org/huya/631427
 会唱歌的小野猫,https://live.yang-1989.eu.org/huya/11352871
 李子柒,https://live.yang-1989.eu.org/huya/21969336
 梨涡少女mini,https://live.yang-1989.eu.org/huya/18958242
 虎牙斯诺克,https://live.yang-1989.eu.org/huya/880214
+虎牙斯诺克1号桌,https://live.yang-1989.eu.org/huya/20072620
+虎牙斯诺克3号桌,https://live.yang-1989.eu.org/huya/18501408
 虎牙斯诺克副舞台,https://live.yang-1989.eu.org/huya/880625
 野原的一家,https://live.yang-1989.eu.org/huya/11352970
+鹿儿影视,https://live.yang-1989.eu.org/huya/30986994
 B站,#genre#
 哔哩哔哩直播,https://cdn.ttvb.eu.org/bilibili/1
 哔哩哔哩直播,https://live.yang-1989.eu.org/bilibili/1obidr4y12a
@@ -3205,7 +3206,6 @@ Liyuu_,https://cdn.ttvb.eu.org/bilibili/5265
 LexBurner,https://cdn.ttvb.eu.org/bilibili/11365
 ZARD_ETERNAL,https://cdn.ttvb.eu.org/bilibili/25392874
 南柯十七梦,https://cdn.ttvb.eu.org/bilibili/4734353
-圆圆小石头,https://cdn.ttvb.eu.org/bilibili/13328782
 GOD木青,https://cdn.ttvb.eu.org/bilibili/1822070461
 乔墨蓝,https://cdn.ttvb.eu.org/bilibili/1791354106
 星星痘,https://cdn.ttvb.eu.org/bilibili/1840114329
@@ -3314,7 +3314,6 @@ _糖果果Candy_,https://live.yang-1989.eu.org/bilibili/653
 小鹿耶y,https://live.yang-1989.eu.org/bilibili/24320482
 希丝奈cisne,https://live.yang-1989.eu.org/bilibili/26088559
 中二少年紫炎,https://live.yang-1989.eu.org/bilibili/25589169
-意识DT,https://live.yang-1989.eu.org/bilibili/22957791
 「B站」英雄联盟 4K,https://live.yang-1989.eu.org/bilibili/24
 waywardzz,https://live.yang-1989.eu.org/bilibili/1919216529
 瑶雨,https://live.yang-1989.eu.org/bilibili/2245724
@@ -3323,7 +3322,6 @@ waywardzz,https://live.yang-1989.eu.org/bilibili/1919216529
 爱吃猪油的包浆哥,https://live.yang-1989.eu.org/bilibili/25878061
 哔哩哔哩LOL赛事直播,https://live.yang-1989.eu.org/bilibili/616
 枫樱花海,https://live.yang-1989.eu.org/bilibili/23047382
-灌注大白菜,https://live.yang-1989.eu.org/bilibili/32232237
 仄XS,https://live.yang-1989.eu.org/bilibili/21239062
 是一只商心慈,https://live.yang-1989.eu.org/bilibili/1900566555
 UCG_Official,https://live.yang-1989.eu.org/bilibili/5238
@@ -3342,7 +3340,6 @@ yuc宇川,https://live.yang-1989.eu.org/bilibili/6233708
 巧克力杰斯,https://live.yang-1989.eu.org/bilibili/31600397
 燃の歌,https://live.yang-1989.eu.org/bilibili/5538307
 莫师傅Merciful,https://live.yang-1989.eu.org/bilibili/9345786
-早椰恋恋,https://live.yang-1989.eu.org/bilibili/26774400
 LayZard,https://live.yang-1989.eu.org/bilibili/6216087
 兰兰小苍Freesia,https://live.yang-1989.eu.org/bilibili/1896165591
 幽铃夜,https://live.yang-1989.eu.org/bilibili/25515797
@@ -3351,12 +3348,10 @@ LayZard,https://live.yang-1989.eu.org/bilibili/6216087
 诺子哥SNF,https://live.yang-1989.eu.org/bilibili/24314927
 AMEKAJI航,https://live.yang-1989.eu.org/bilibili/672409
 蔚来_NIO,https://live.yang-1989.eu.org/bilibili/6085714
-勤奋的yoke,https://live.yang-1989.eu.org/bilibili/23755987
 虾仁爱眨眼0w0,https://live.yang-1989.eu.org/bilibili/32775580
 伊后大人,https://live.yang-1989.eu.org/bilibili/30465195
 八镜mira,https://live.yang-1989.eu.org/bilibili/30338221
 咩栗,https://live.yang-1989.eu.org/bilibili/8792912
-羊阳君,https://live.yang-1989.eu.org/bilibili/23415815
 快乐lalaB,https://live.yang-1989.eu.org/bilibili/1134638
 怪咖情深,https://live.yang-1989.eu.org/bilibili/11226953
 远古时代装机猿,https://live.yang-1989.eu.org/bilibili/1361615
@@ -3364,21 +3359,17 @@ AMEKAJI航,https://live.yang-1989.eu.org/bilibili/672409
 费德勒21考研已上岸,https://live.yang-1989.eu.org/bilibili/21782709
 熊人族嗷非秀,https://live.yang-1989.eu.org/bilibili/5017134
 观其清也,https://live.yang-1989.eu.org/bilibili/7158319
-高老师爱足球,https://live.yang-1989.eu.org/bilibili/23923452
-鲤原子,https://live.yang-1989.eu.org/bilibili/30529796
 农咖尼,https://live.yang-1989.eu.org/bilibili/12066944
 原味侃球005,https://live.yang-1989.eu.org/bilibili/1941169487
 欣乃ちゃん,https://live.yang-1989.eu.org/bilibili/2828294
 沈姐笔记本,https://live.yang-1989.eu.org/bilibili/1917291798
 秋秋冰qqb,https://live.yang-1989.eu.org/bilibili/58073
 雪奈Yukinya,https://live.yang-1989.eu.org/bilibili/1786331228
-墨喵星突突母舰Official,https://live.yang-1989.eu.org/bilibili/10525
 众神OB,https://live.yang-1989.eu.org/bilibili/11796172
 惜君君君君,https://live.yang-1989.eu.org/bilibili/24158125
 淤客_40107002,https://live.yang-1989.eu.org/bilibili/1809233414
 西昌市纭启南红珠宝,https://live.yang-1989.eu.org/bilibili/1963458477
 楚钧艾克,https://live.yang-1989.eu.org/bilibili/24678311
-HiiroVTuber,https://live.yang-1989.eu.org/bilibili/21919321
 JIBGOD,https://live.yang-1989.eu.org/bilibili/32005805
 一川水彩,https://live.yang-1989.eu.org/bilibili/24543889
 不问深冬CS2,https://live.yang-1989.eu.org/bilibili/7450133
@@ -3399,8 +3390,6 @@ OLDnannan,https://live.yang-1989.eu.org/bilibili/11899478
 三角洲行动赛事,https://live.yang-1989.eu.org/bilibili/1921272912
 事实即真理,https://live.yang-1989.eu.org/bilibili/30897517
 桥桥Erio,https://live.yang-1989.eu.org/bilibili/22554425
-大炒面制造者Cen,https://live.yang-1989.eu.org/bilibili/426667
-鱼音允胤,https://live.yang-1989.eu.org/bilibili/1819190435
 你们凭什么这样对他,https://live.yang-1989.eu.org/bilibili/1917430518
 寒寒子_samuko,https://live.yang-1989.eu.org/bilibili/484245
 小柒沐超乖,https://live.yang-1989.eu.org/bilibili/876515
@@ -3408,8 +3397,6 @@ OLDnannan,https://live.yang-1989.eu.org/bilibili/11899478
 桃晚安,https://live.yang-1989.eu.org/bilibili/10542806
 铃芽不俐齿,https://live.yang-1989.eu.org/bilibili/30468649
 阿白不是不想努力,https://live.yang-1989.eu.org/bilibili/1762763309
-飞天狙想要努力变胖,https://live.yang-1989.eu.org/bilibili/23197314
-白金告阑_镧镧,https://live.yang-1989.eu.org/bilibili/3721770
 莜奈_Yuna,https://live.yang-1989.eu.org/bilibili/1742437241
 JDG_Farway远芳芳,https://live.yang-1989.eu.org/bilibili/925378
 心羽萝妮Official,https://live.yang-1989.eu.org/bilibili/2853663
@@ -3428,7 +3415,6 @@ JDG_Farway远芳芳,https://live.yang-1989.eu.org/bilibili/925378
 BestNaomi,https://live.yang-1989.eu.org/bilibili/4017751
 益达兄弟辅助教学,https://live.yang-1989.eu.org/bilibili/26737864
 观察者网,https://live.yang-1989.eu.org/bilibili/948391
-178的珞老师S,https://live.yang-1989.eu.org/bilibili/1963656673
 千初_fiitu,https://live.yang-1989.eu.org/bilibili/1123395
 yy没有_Official,https://live.yang-1989.eu.org/bilibili/11935852
 三一律Midori,https://live.yang-1989.eu.org/bilibili/22491211
@@ -3454,9 +3440,7 @@ Kyo_ow,https://live.yang-1989.eu.org/bilibili/7395955
 丶我爱洗澡,https://live.yang-1989.eu.org/bilibili/25919092
 守望先锋电竞,https://live.yang-1989.eu.org/bilibili/23612045
 「B站」永劫无间,https://live.yang-1989.eu.org/bilibili/30
-againwhy,https://live.yang-1989.eu.org/bilibili/862316
 h46,https://live.yang-1989.eu.org/bilibili/183879
-中中中Chun,https://live.yang-1989.eu.org/bilibili/31061301
 亦春华,https://live.yang-1989.eu.org/bilibili/3331561
 哈基奈小鲨鱼,https://live.yang-1989.eu.org/bilibili/1635669
 姓费就不穿秋裤,https://live.yang-1989.eu.org/bilibili/1043000
@@ -3472,9 +3456,7 @@ Kebol_死灵,https://live.yang-1989.eu.org/bilibili/1098958
 梦仔Lark,https://live.yang-1989.eu.org/bilibili/1829732151
 泰泰柯尔鸭,https://live.yang-1989.eu.org/bilibili/26599442
 蔓柠er,https://live.yang-1989.eu.org/bilibili/1786565278
-军龙神威,https://live.yang-1989.eu.org/bilibili/1881590699
 大都会的车西Pen,https://live.yang-1989.eu.org/bilibili/22028775
-小思_22号生日版,https://live.yang-1989.eu.org/bilibili/1740578928
 籽岷,https://live.yang-1989.eu.org/bilibili/544853
 NinjaJam,https://live.yang-1989.eu.org/bilibili/4472878
 Anxlqy_灰羽墙,https://live.yang-1989.eu.org/bilibili/1868642897
@@ -3483,7 +3465,6 @@ miriちゃん,https://live.yang-1989.eu.org/bilibili/412
 中国国家地理频道,https://live.yang-1989.eu.org/bilibili/22194248
 云墨染s,https://live.yang-1989.eu.org/bilibili/9193634
 凸包里的毛线,https://live.yang-1989.eu.org/bilibili/3018412
-咲花なる,https://live.yang-1989.eu.org/bilibili/23720185
 小五丫-超级幸运版,https://live.yang-1989.eu.org/bilibili/1890512682
 小松绿Viridis,https://live.yang-1989.eu.org/bilibili/1727071052
 幸运的LANCERRR,https://live.yang-1989.eu.org/bilibili/13563
@@ -3493,7 +3474,6 @@ miriちゃん,https://live.yang-1989.eu.org/bilibili/412
 洋吃不胖,https://live.yang-1989.eu.org/bilibili/1906084255
 炫神_,https://live.yang-1989.eu.org/bilibili/84074
 茜奈live,https://live.yang-1989.eu.org/bilibili/1749930238
-赵俊日,https://live.yang-1989.eu.org/bilibili/22174141
 龙哥哥今天又鸽了,https://live.yang-1989.eu.org/bilibili/4283606
 0verthink1NG,https://live.yang-1989.eu.org/bilibili/26571233
 半支烟sama,https://live.yang-1989.eu.org/bilibili/1327236
@@ -3504,7 +3484,6 @@ miriちゃん,https://live.yang-1989.eu.org/bilibili/412
 破碎的星光brkstar,https://live.yang-1989.eu.org/bilibili/9576151
 裕刺Fy,https://live.yang-1989.eu.org/bilibili/447
 可乐不乐bule,https://live.yang-1989.eu.org/bilibili/1842980188
-红色幻想乡B号机形态,https://live.yang-1989.eu.org/bilibili/9042354
 -鹤米-,https://live.yang-1989.eu.org/bilibili/1917442758
 Freddey,https://live.yang-1989.eu.org/bilibili/735629
 Hunk227,https://live.yang-1989.eu.org/bilibili/1728619632
@@ -3517,7 +3496,6 @@ Hunk227,https://live.yang-1989.eu.org/bilibili/1728619632
 天才小清,https://live.yang-1989.eu.org/bilibili/5522440
 库库_sama,https://live.yang-1989.eu.org/bilibili/5194110
 CS2-德云两鬼,https://live.yang-1989.eu.org/bilibili/22889518
-二老师原创,https://live.yang-1989.eu.org/bilibili/6103516
 慢熟野莓,https://live.yang-1989.eu.org/bilibili/1878513946
 捏馒馒滴,https://live.yang-1989.eu.org/bilibili/26807332
 烛灵儿Hikari,https://live.yang-1989.eu.org/bilibili/21728563
@@ -3526,14 +3504,12 @@ CS2-德云两鬼,https://live.yang-1989.eu.org/bilibili/22889518
 ZP-,https://live.yang-1989.eu.org/bilibili/3322312
 傲南south,https://live.yang-1989.eu.org/bilibili/30423928
 清水未萌_Minamo,https://live.yang-1989.eu.org/bilibili/23026285
-石大壮zz,https://live.yang-1989.eu.org/bilibili/22789574
 Fly何,https://live.yang-1989.eu.org/bilibili/15080846
 悠一wakareno,https://live.yang-1989.eu.org/bilibili/24957887
 -立花花,https://live.yang-1989.eu.org/bilibili/10191084
 凯芒KeMon,https://live.yang-1989.eu.org/bilibili/31518457
 奇遇叶良,https://live.yang-1989.eu.org/bilibili/8099142
 奉旨娶老婆,https://live.yang-1989.eu.org/bilibili/1896525489
-real真吾,https://live.yang-1989.eu.org/bilibili/13648376
 孤单到黎明,https://live.yang-1989.eu.org/bilibili/14365632
 独醉Ve,https://live.yang-1989.eu.org/bilibili/22810803
 翼侯大人,https://live.yang-1989.eu.org/bilibili/60989
@@ -3543,7 +3519,6 @@ EdmundDZhang,https://live.yang-1989.eu.org/bilibili/5050
 J8-CAT,https://live.yang-1989.eu.org/bilibili/1576075
 KL_qiqi_,https://live.yang-1989.eu.org/bilibili/407149
 Mythend,https://live.yang-1989.eu.org/bilibili/12378258
-UCYU,https://live.yang-1989.eu.org/bilibili/10265
 yy好犯困,https://live.yang-1989.eu.org/bilibili/1992699795
 不二丸叽,https://live.yang-1989.eu.org/bilibili/22551964
 佐仓•M•沙耶加,https://live.yang-1989.eu.org/bilibili/104
@@ -3554,9 +3529,7 @@ yy好犯困,https://live.yang-1989.eu.org/bilibili/1992699795
 哔哩哔哩电影,https://live.yang-1989.eu.org/bilibili/544957
 墨千秋动画,https://live.yang-1989.eu.org/bilibili/32016303
 大鹅炖蘑菇吗,https://live.yang-1989.eu.org/bilibili/22683055
-天才少年卜天才,https://live.yang-1989.eu.org/bilibili/14466268
 奶油-cream-,https://live.yang-1989.eu.org/bilibili/26960792
-寒凌0v0,https://live.yang-1989.eu.org/bilibili/1740238638
 小本子日记屋,https://live.yang-1989.eu.org/bilibili/31837989
 小椿大王-,https://live.yang-1989.eu.org/bilibili/1822156401
 小辞炒糍粑,https://live.yang-1989.eu.org/bilibili/1601605
@@ -3569,11 +3542,9 @@ yy好犯困,https://live.yang-1989.eu.org/bilibili/1992699795
 栖梧Niko,https://live.yang-1989.eu.org/bilibili/1735752263
 永雏塔菲,https://live.yang-1989.eu.org/bilibili/22603245
 泛式,https://live.yang-1989.eu.org/bilibili/33989
-宇晨-天花板马可,https://live.yang-1989.eu.org/bilibili/1946291015
 漫传递小南,https://live.yang-1989.eu.org/bilibili/13423933
 炉石mmf,https://live.yang-1989.eu.org/bilibili/26312812
 甜夕sweet,https://live.yang-1989.eu.org/bilibili/26103248
-白夕Seal,https://live.yang-1989.eu.org/bilibili/23336970
 笙笙水晶,https://live.yang-1989.eu.org/bilibili/24604901
 老王Games,https://live.yang-1989.eu.org/bilibili/3671923
 舍彦谷,https://live.yang-1989.eu.org/bilibili/1805923948
@@ -3581,7 +3552,6 @@ yy好犯困,https://live.yang-1989.eu.org/bilibili/1992699795
 菩提缘上暖暖呀,https://live.yang-1989.eu.org/bilibili/32408572
 虾虾mizu,https://live.yang-1989.eu.org/bilibili/30147725
 言叶kun,https://live.yang-1989.eu.org/bilibili/7743967
-金狸_,https://live.yang-1989.eu.org/bilibili/1855576918
 雨纪_Ameki,https://live.yang-1989.eu.org/bilibili/27628019
 魔法Zc目录,https://live.yang-1989.eu.org/bilibili/721
 鲁铎尔象征,https://live.yang-1989.eu.org/bilibili/23244528
@@ -3596,38 +3566,25 @@ lovelive,https://live.yang-1989.eu.org/bilibili/261955
 你是Nana的小可爱吗,https://live.yang-1989.eu.org/bilibili/3580061
 傲慢的小肉包,https://live.yang-1989.eu.org/bilibili/213
 化圆直,https://live.yang-1989.eu.org/bilibili/21200604
-半角数字君,https://live.yang-1989.eu.org/bilibili/2712683
-嗨嗨多吃点,https://live.yang-1989.eu.org/bilibili/22709591
 夏一可,https://live.yang-1989.eu.org/bilibili/544618
 少年Pi,https://live.yang-1989.eu.org/bilibili/92613
 我Geebar谁啊,https://live.yang-1989.eu.org/bilibili/889434
 挖机牧魂人,https://live.yang-1989.eu.org/bilibili/6963590
 撸sir兰陵君,https://live.yang-1989.eu.org/bilibili/13233348
-时间只玩辅,https://live.yang-1989.eu.org/bilibili/11058609
-球仔baby,https://live.yang-1989.eu.org/bilibili/1991476869
 神奇陆夫人,https://live.yang-1989.eu.org/bilibili/115
 神撸传说,https://live.yang-1989.eu.org/bilibili/8729119
-罗太又破防了,https://live.yang-1989.eu.org/bilibili/23929781
-老King呀老King,https://live.yang-1989.eu.org/bilibili/5166132
 老李和老于,https://live.yang-1989.eu.org/bilibili/1874917070
 老王dota2,https://live.yang-1989.eu.org/bilibili/8139918
-老飞宇66,https://live.yang-1989.eu.org/bilibili/7878
-老骚豆腐,https://live.yang-1989.eu.org/bilibili/462
-菜农来辣,https://live.yang-1989.eu.org/bilibili/11192805
 辉耀计划,https://live.yang-1989.eu.org/bilibili/24158116
 这里是BO叔叔,https://live.yang-1989.eu.org/bilibili/12413170
 迷茫小树叶,https://live.yang-1989.eu.org/bilibili/814
-青铜树海,https://live.yang-1989.eu.org/bilibili/1774678
 风行云,https://live.yang-1989.eu.org/bilibili/1829181560
 高寒时薪十块,https://live.yang-1989.eu.org/bilibili/440006
 鱼鹅来了,https://live.yang-1989.eu.org/bilibili/22722289
-黄庭RVC,https://live.yang-1989.eu.org/bilibili/5633518
 五月织姬ctsu,https://live.yang-1989.eu.org/bilibili/22014628
 火车环球旅行,https://live.yang-1989.eu.org/bilibili/27841685
 绝命笋干,https://live.yang-1989.eu.org/bilibili/23776378
-Asaki大人,https://live.yang-1989.eu.org/bilibili/732
 TED官方英语,https://live.yang-1989.eu.org/bilibili/31753645
-iHateTheWorld,https://live.yang-1989.eu.org/bilibili/1773507572
 v猫诺v,https://live.yang-1989.eu.org/bilibili/308543
 三天两觉是也,https://live.yang-1989.eu.org/bilibili/47721
 冻布狸,https://live.yang-1989.eu.org/bilibili/2930765
@@ -3635,7 +3592,6 @@ v猫诺v,https://live.yang-1989.eu.org/bilibili/308543
 妙缘阁如愿,https://live.yang-1989.eu.org/bilibili/1740574106
 小米米沙,https://live.yang-1989.eu.org/bilibili/5460313
 尖脸嘲讽子,https://live.yang-1989.eu.org/bilibili/7898800
-喵猫哩哩,https://live.yang-1989.eu.org/bilibili/7060103
 月夕颜_Yuki07,https://live.yang-1989.eu.org/bilibili/725688
 木子鸽Muzi,https://live.yang-1989.eu.org/bilibili/7902350
 点点Agod,https://live.yang-1989.eu.org/bilibili/21720131
@@ -3654,7 +3610,6 @@ OneMoreChanceTXM,https://live.yang-1989.eu.org/bilibili/1615371
 沉默寡言白河愁,https://live.yang-1989.eu.org/bilibili/923833
 画狐Yauo,https://live.yang-1989.eu.org/bilibili/15005551
 点点柏,https://live.yang-1989.eu.org/bilibili/1812807508
-「B站」CSGO,https://live.yang-1989.eu.org/bilibili/35
 乃琳Queen,https://live.yang-1989.eu.org/bilibili/22625027
 企鹅带带北极熊,https://live.yang-1989.eu.org/bilibili/23121424
 凤凰传奇,https://live.yang-1989.eu.org/bilibili/27404696
@@ -3679,85 +3634,131 @@ Neet仓鼠鼠,https://live.yang-1989.eu.org/bilibili/410465
 中国新闻网,https://live.yang-1989.eu.org/bilibili/30527224
 18k体育,https://live.yang-1989.eu.org/bilibili/1921304247
 1xRelax,https://live.yang-1989.eu.org/bilibili/27536309
-JIPA_,https://live.yang-1989.eu.org/bilibili/6669818
-OneMicroSpace,https://live.yang-1989.eu.org/bilibili/390508
-チルノヽ,https://live.yang-1989.eu.org/bilibili/22863790
-归园风物-快乐猫播,https://live.yang-1989.eu.org/bilibili/26296537
 画画的柯南,https://live.yang-1989.eu.org/bilibili/1861371393
 真红莉爱Official,https://live.yang-1989.eu.org/bilibili/23611306
 网瘾少女呆呆日常生活,https://live.yang-1989.eu.org/bilibili/24531865
 马登福叔,https://live.yang-1989.eu.org/bilibili/25710458
 鱼雅柒Official,https://live.yang-1989.eu.org/bilibili/23651584
-不死鸟总监,https://live.yang-1989.eu.org/bilibili/22747736
 你的影月月,https://live.yang-1989.eu.org/bilibili/21414905
 憨疯SaramandE,https://live.yang-1989.eu.org/bilibili/3272215
 灰色麻雀,https://live.yang-1989.eu.org/bilibili/2459926
 玩祭司的屑鱼w,https://live.yang-1989.eu.org/bilibili/27781393
-皮特174,https://live.yang-1989.eu.org/bilibili/1746
 吃着饭了吗,https://live.yang-1989.eu.org/bilibili/9037800
-新华网,https://live.yang-1989.eu.org/bilibili/22102223
-蜡笔小新,https://live.ottiptv.cc/bilibili/30837590
-「B站」无畏契约,https://live.yang-1989.eu.org/bilibili/22908869
-「B站」王者荣耀 𝟙,https://live.yang-1989.eu.org/bilibili/55
 「B站」王者荣耀 𝟚,https://live.yang-1989.eu.org/bilibili/21654762
-「B站」第五人格,https://live.yang-1989.eu.org/bilibili/5555
-「B站」绝地求生,https://live.yang-1989.eu.org/bilibili/98
-「B站」英雄联盟,https://live.yang-1989.eu.org/bilibili/6
 「B站」金铲铲之战,https://live.yang-1989.eu.org/bilibili/24088107
 360电玩博士,https://live.yang-1989.eu.org/bilibili/21094185
-音疗冥想369,https://live.yang-1989.eu.org/bilibili/21810935
 Devouers,https://live.yang-1989.eu.org/bilibili/23171963
 Experiment陆贰陆,https://live.yang-1989.eu.org/bilibili/22973029
-Mr迷瞪,https://live.yang-1989.eu.org/bilibili/22491717
 N只猫做主播,https://live.yang-1989.eu.org/bilibili/21156724
 Tina不打烊呀,https://live.yang-1989.eu.org/bilibili/1931168593
-rainasleep,https://live.yang-1989.eu.org/bilibili/25559603
-三面的硬币,https://live.yang-1989.eu.org/bilibili/1026846
 上汽大众,https://live.yang-1989.eu.org/bilibili/22595201
-两米高的猫哥和36只猫,https://live.yang-1989.eu.org/bilibili/21473355
-丿丶夜曦,https://live.yang-1989.eu.org/bilibili/4421957
 伊索尔Sol,https://live.yang-1989.eu.org/bilibili/25971921
-余生的客栈,https://live.yang-1989.eu.org/bilibili/14495324
-全心全意小天鹅,https://live.yang-1989.eu.org/bilibili/1852503030
 知知韫-土豆版,https://live.yang-1989.eu.org/bilibili/1777643588
-天国的小伙伴,https://live.yang-1989.eu.org/bilibili/13131453
 婉婉Neko,https://live.yang-1989.eu.org/bilibili/32201309
-我叫杨坤,https://live.yang-1989.eu.org/bilibili/25306496
-插画师青柠,https://live.yang-1989.eu.org/bilibili/1831478664
 星伊云同桌自习室,https://live.yang-1989.eu.org/bilibili/12618111
-星空君说宇宙,https://live.yang-1989.eu.org/bilibili/2065673
 有毒的粽子,https://live.yang-1989.eu.org/bilibili/540136
 机器工具人,https://live.yang-1989.eu.org/bilibili/164725
 栀芭多铲屎官,https://live.yang-1989.eu.org/bilibili/1944495153
 梦想成真芳,https://live.yang-1989.eu.org/bilibili/1878514367
-白噪音助眠,https://live.yang-1989.eu.org/bilibili/25248835
 米若可tarot,https://live.yang-1989.eu.org/bilibili/1734603280
 粘玉米好甜,https://live.yang-1989.eu.org/bilibili/26145297
-花猫冬冬,https://live.yang-1989.eu.org/bilibili/22421617
 荀异,https://live.yang-1989.eu.org/bilibili/19064
-莫非Cs,https://live.yang-1989.eu.org/bilibili/22781595
-迷影社,https://live.yang-1989.eu.org/bilibili/545007
 阿凡提农场场主,https://live.yang-1989.eu.org/bilibili/1740574405
-魅魔之恋,https://live.yang-1989.eu.org/bilibili/1805598741
 JJ斗地主官方,https://live.yang-1989.eu.org/bilibili/22021983
-宇宙大福,https://live.yang-1989.eu.org/bilibili/27791712
-时雨ioo,https://live.yang-1989.eu.org/bilibili/7401280
 狙佬-zuener,https://live.yang-1989.eu.org/bilibili/5513659
 甜药Jamren,https://live.yang-1989.eu.org/bilibili/13308358
-老实憨厚的笑笑,https://live.yang-1989.eu.org/bilibili/7777
-阿帅派克,https://live.yang-1989.eu.org/bilibili/21733448
 LofiGirl,https://live.yang-1989.eu.org/bilibili/27519423
+冷月BOSS,https://live.yang-1989.eu.org/bilibili/21586546
+蓝原延珠_,https://live.yang-1989.eu.org/bilibili/10112
+音彡,https://live.yang-1989.eu.org/bilibili/1815226932
+蜡笔小新,https://live.ottiptv.cc/bilibili/30837590
+「B站」CSGO,https://live.yang-1989.eu.org/bilibili/35
+「B站」无畏契约,https://live.yang-1989.eu.org/bilibili/22908869
+「B站」王者荣耀 𝟙,https://live.yang-1989.eu.org/bilibili/55
+「B站」第五人格,https://live.yang-1989.eu.org/bilibili/5555
+「B站」绝地求生,https://live.yang-1989.eu.org/bilibili/98
+「B站」英雄联盟,https://live.yang-1989.eu.org/bilibili/6
+178的珞老师S,https://live.yang-1989.eu.org/bilibili/1963656673
+音疗冥想369,https://live.yang-1989.eu.org/bilibili/21810935
+Asaki大人,https://live.yang-1989.eu.org/bilibili/732
+HiiroVTuber,https://live.yang-1989.eu.org/bilibili/21919321
+JIPA_,https://live.yang-1989.eu.org/bilibili/6669818
+Mr迷瞪,https://live.yang-1989.eu.org/bilibili/22491717
+OneMicroSpace,https://live.yang-1989.eu.org/bilibili/390508
+UCYU,https://live.yang-1989.eu.org/bilibili/10265
+againwhy,https://live.yang-1989.eu.org/bilibili/862316
+iHateTheWorld,https://live.yang-1989.eu.org/bilibili/1773507572
+rainasleep,https://live.yang-1989.eu.org/bilibili/25559603
+チルノヽ,https://live.yang-1989.eu.org/bilibili/22863790
+三面的硬币,https://live.yang-1989.eu.org/bilibili/1026846
+两米高的猫哥和36只猫,https://live.yang-1989.eu.org/bilibili/21473355
+中中中Chun,https://live.yang-1989.eu.org/bilibili/31061301
+丿丶夜曦,https://live.yang-1989.eu.org/bilibili/4421957
+二老师原创,https://live.yang-1989.eu.org/bilibili/6103516
+余生的客栈,https://live.yang-1989.eu.org/bilibili/14495324
+全心全意小天鹅,https://live.yang-1989.eu.org/bilibili/1852503030
+军龙神威,https://live.yang-1989.eu.org/bilibili/1881590699
+勤奋的yoke,https://live.yang-1989.eu.org/bilibili/23755987
+咲花なる,https://live.yang-1989.eu.org/bilibili/23720185
+圆圆小石头,https://live.yang-1989.eu.org/bilibili/13328782
+天国的小伙伴,https://live.yang-1989.eu.org/bilibili/13131453
+天才少年卜天才,https://live.yang-1989.eu.org/bilibili/14466268
+寒凌0v0,https://live.yang-1989.eu.org/bilibili/1740238638
+小思_22号生日版,https://live.yang-1989.eu.org/bilibili/1740578928
+归园风物-快乐猫播,https://live.yang-1989.eu.org/bilibili/26296537
+我叫杨坤,https://live.yang-1989.eu.org/bilibili/25306496
+喵猫哩哩,https://live.yang-1989.eu.org/bilibili/7060103
+插画师青柠,https://live.yang-1989.eu.org/bilibili/1831478664
+星空君说宇宙,https://live.yang-1989.eu.org/bilibili/2065673
+宇晨-天花板马可,https://live.yang-1989.eu.org/bilibili/1946291015
+灌注大白菜,https://live.yang-1989.eu.org/bilibili/32232237
+白噪音助眠,https://live.yang-1989.eu.org/bilibili/25248835
+白夕Seal,https://live.yang-1989.eu.org/bilibili/23336970
+白金告阑_镧镧,https://live.yang-1989.eu.org/bilibili/3721770
+羊阳君,https://live.yang-1989.eu.org/bilibili/23415815
+花猫冬冬,https://live.yang-1989.eu.org/bilibili/22421617
+莫非Cs,https://live.yang-1989.eu.org/bilibili/22781595
+赵俊日,https://live.yang-1989.eu.org/bilibili/22174141
+迷影社,https://live.yang-1989.eu.org/bilibili/545007
+金狸_,https://live.yang-1989.eu.org/bilibili/1855576918
+高老师爱足球,https://live.yang-1989.eu.org/bilibili/23923452
+魅魔之恋,https://live.yang-1989.eu.org/bilibili/1805598741
+鲤原子,https://live.yang-1989.eu.org/bilibili/30529796
+real真吾,https://live.yang-1989.eu.org/bilibili/13648376
+不死鸟总监,https://live.yang-1989.eu.org/bilibili/22747736
+半角数字君,https://live.yang-1989.eu.org/bilibili/2712683
+嗨嗨多吃点,https://live.yang-1989.eu.org/bilibili/22709591
+墨喵星突突母舰Official,https://live.yang-1989.eu.org/bilibili/10525
+大炒面制造者Cen,https://live.yang-1989.eu.org/bilibili/426667
+宇宙大福,https://live.yang-1989.eu.org/bilibili/27791712
+意识DT,https://live.yang-1989.eu.org/bilibili/22957791
+时间只玩辅,https://live.yang-1989.eu.org/bilibili/11058609
+时雨ioo,https://live.yang-1989.eu.org/bilibili/7401280
+球仔baby,https://live.yang-1989.eu.org/bilibili/1991476869
+皮特174,https://live.yang-1989.eu.org/bilibili/1746
+石大壮zz,https://live.yang-1989.eu.org/bilibili/22789574
+罗太又破防了,https://live.yang-1989.eu.org/bilibili/23929781
+老King呀老King,https://live.yang-1989.eu.org/bilibili/5166132
+老实憨厚的笑笑,https://live.yang-1989.eu.org/bilibili/7777
+老飞宇66,https://live.yang-1989.eu.org/bilibili/7878
+老骚豆腐,https://live.yang-1989.eu.org/bilibili/462
+菜农来辣,https://live.yang-1989.eu.org/bilibili/11192805
+阿帅派克,https://live.yang-1989.eu.org/bilibili/21733448
+青铜树海,https://live.yang-1989.eu.org/bilibili/1774678
+飞天狙想要努力变胖,https://live.yang-1989.eu.org/bilibili/23197314
+鱼音允胤,https://live.yang-1989.eu.org/bilibili/1819190435
+黄庭RVC,https://live.yang-1989.eu.org/bilibili/5633518
 Space频道,https://live.yang-1989.eu.org/bilibili/26312855
 _冰影oO,https://live.yang-1989.eu.org/bilibili/439304
 东方明珠东方朔,https://live.yang-1989.eu.org/bilibili/26351451
-冷月BOSS,https://live.yang-1989.eu.org/bilibili/21586546
 城市街景321,https://live.yang-1989.eu.org/bilibili/23120489
 央视网,https://live.yang-1989.eu.org/bilibili/8178490
 央视频,https://live.yang-1989.eu.org/bilibili/21623527
+新华网,https://live.yang-1989.eu.org/bilibili/22102223
+早椰恋恋,https://live.yang-1989.eu.org/bilibili/26774400
 梦境up主,https://live.yang-1989.eu.org/bilibili/2957705
 索松村大空里民宿,https://live.yang-1989.eu.org/bilibili/23046729
-蓝原延珠_,https://live.yang-1989.eu.org/bilibili/10112
-音彡,https://live.yang-1989.eu.org/bilibili/1815226932
+红色幻想乡B号机形态,https://live.yang-1989.eu.org/bilibili/9042354
 斗鱼,#genre#
 熊小怡呀,https://cdn.ttvb.eu.org/douyu/7513035
 「斗鱼」英雄联盟 𝟚,https://cdn.ttvb.eu.org/douyu/424559
@@ -3779,7 +3780,6 @@ Minana呀,https://cdn.ttvb.eu.org/douyu/5551871
 斗鱼CSGO赛事主频道,https://cdn.ttvb.eu.org/douyu/601514
 哈尼她姐,https://live.yang-1989.eu.org/douyu/5132174
 斗鱼暴雪游戏,https://live.yang-1989.eu.org/douyu/1024
-杨正Zola,https://live.yang-1989.eu.org/douyu/1597956
 大嘴love,https://live.yang-1989.eu.org/douyu/6561377
 impOUO,https://live.yang-1989.eu.org/douyu/522387
 17xwudd丷,https://live.yang-1989.eu.org/douyu/8584220
@@ -3788,16 +3788,11 @@ impOUO,https://live.yang-1989.eu.org/douyu/522387
 普通人陡壁,https://live.yang-1989.eu.org/douyu/213116
 奇光主播Blaze,https://live.yang-1989.eu.org/douyu/12817608
 百变姑姑肖淑洁,https://live.yang-1989.eu.org/douyu/594613
-「斗鱼」CSGO,https://live.yang-1989.eu.org/douyu/601514
 吃货小飞飞,https://live.yang-1989.eu.org/douyu/12659982
-三国颜老师,https://live.yang-1989.eu.org/douyu/12253936
 火力堂主,https://live.yang-1989.eu.org/douyu/241123
-GA丶,https://live.yang-1989.eu.org/douyu/7018202
-何二抛zZ,https://live.yang-1989.eu.org/douyu/4452132
 十三三三,https://live.yang-1989.eu.org/douyu/69752
 我砸晕了牛顿奥,https://live.yang-1989.eu.org/douyu/1218414
 Tyloo骄阳,https://live.yang-1989.eu.org/douyu/6049122
-火星包,https://live.yang-1989.eu.org/douyu/52
 陶可可coco,https://live.yang-1989.eu.org/douyu/2501233
 叶音符,https://live.yang-1989.eu.org/douyu/12313
 宁波小骚骚0oO,https://live.yang-1989.eu.org/douyu/796449
@@ -3806,60 +3801,40 @@ Tyloo骄阳,https://live.yang-1989.eu.org/douyu/6049122
 JJ斗地主副房间,https://live.yang-1989.eu.org/douyu/7894299
 MrGemini,https://live.yang-1989.eu.org/douyu/36252
 丨ABang阿帮丨,https://live.yang-1989.eu.org/douyu/11437
-小渔火ya,https://live.yang-1989.eu.org/douyu/6562251
 wtybill,https://live.yang-1989.eu.org/douyu/57321
 Minimumsea最小的海,https://live.yang-1989.eu.org/douyu/3691980
 小池小池123,https://live.yang-1989.eu.org/douyu/12897775
 思思不爱哭,https://live.yang-1989.eu.org/douyu/12899568
-贝拉小姐姐,https://live.yang-1989.eu.org/douyu/3276456
 阿雅Midori,https://live.yang-1989.eu.org/douyu/9667590
-Jackyar,https://live.yang-1989.eu.org/douyu/6490082
-刘嘉俊Sylar1,https://live.yang-1989.eu.org/douyu/762484
 哎呀朝朝,https://live.yang-1989.eu.org/douyu/9105451
 李好好吗吗,https://live.yang-1989.eu.org/douyu/6385489
 电棍,https://live.yang-1989.eu.org/douyu/12306
 朴雨彬,https://live.yang-1989.eu.org/douyu/7930707
-Tony托公子,https://live.yang-1989.eu.org/douyu/6442973
 XROCK年鹏Enpi,https://live.yang-1989.eu.org/douyu/5389181
 老皮历险记,https://live.yang-1989.eu.org/douyu/2140934
 腐团儿,https://live.yang-1989.eu.org/douyu/4624967
 雪雪99,https://live.yang-1989.eu.org/douyu/12899500
-寅子,https://live.yang-1989.eu.org/douyu/71415
 757户外,https://live.yang-1989.eu.org/douyu/757122
 LR1245,https://live.yang-1989.eu.org/douyu/12534632
-Novaa,https://live.yang-1989.eu.org/douyu/9500
 南枫阿i,https://live.yang-1989.eu.org/douyu/3436094
 周柒柒o,https://live.yang-1989.eu.org/douyu/12244293
 夏一可死毒舌_,https://live.yang-1989.eu.org/douyu/307876
 小刘_qq,https://live.yang-1989.eu.org/douyu/52887
 尐表哥,https://live.yang-1989.eu.org/douyu/217331
-尤优Baby,https://live.yang-1989.eu.org/douyu/1769784
 暖妹QWQ,https://live.yang-1989.eu.org/douyu/8727436
-暴走的银剑君丶,https://live.yang-1989.eu.org/douyu/251783
 清心吃饱了,https://live.yang-1989.eu.org/douyu/5905138
 野蛮女友菡菡,https://live.yang-1989.eu.org/douyu/801429
 驴酱的冯雨大王,https://live.yang-1989.eu.org/douyu/317422
 一口三明治3Mz,https://live.yang-1989.eu.org/douyu/1667826
-DL丶拖米,https://live.yang-1989.eu.org/douyu/793400
 PeRo明明,https://live.yang-1989.eu.org/douyu/6822146
-Xleft小叮当,https://live.yang-1989.eu.org/douyu/3168536
-Zhou陈尧,https://live.yang-1989.eu.org/douyu/88660
-scboy,https://live.yang-1989.eu.org/douyu/3484
 主播阿飞,https://live.yang-1989.eu.org/douyu/84452
 冷少icon,https://live.yang-1989.eu.org/douyu/8682569
-十月船长丶,https://live.yang-1989.eu.org/douyu/718133
 可达鸽psydove,https://live.yang-1989.eu.org/douyu/11185587
 啦啦啦不是狗狗狗,https://live.yang-1989.eu.org/douyu/633019
-墨衣moyi,https://live.yang-1989.eu.org/douyu/8834570
 果小果是个弟弟,https://live.yang-1989.eu.org/douyu/6558897
-祈风1v9,https://live.yang-1989.eu.org/douyu/8302
 神棍老师麦迪文,https://live.yang-1989.eu.org/douyu/4767111
-金咕咕金咕咕doinb,https://live.yang-1989.eu.org/douyu/252140
-阳光男孩Aq,https://live.yang-1989.eu.org/douyu/7718843
-小鱼小鱼吃虾米,https://live.yang-1989.eu.org/douyu/2158798
 OrangebabyOAO,https://live.yang-1989.eu.org/douyu/34411
 余想的room,https://live.yang-1989.eu.org/douyu/7183329
-国民大舅哥,https://live.yang-1989.eu.org/douyu/182102
 张子豪wiz,https://live.yang-1989.eu.org/douyu/6537826
 是初辞阿,https://live.yang-1989.eu.org/douyu/8893763
 猫叔灬灬,https://live.yang-1989.eu.org/douyu/47378
@@ -3867,114 +3842,142 @@ OrangebabyOAO,https://live.yang-1989.eu.org/douyu/34411
 馨馨子79,https://live.yang-1989.eu.org/douyu/12899565
 Chalice,https://live.yang-1989.eu.org/douyu/5135383
 Nostalie,https://live.yang-1989.eu.org/douyu/142488
-lqscrisp,https://live.yang-1989.eu.org/douyu/2739447
 zard1991,https://live.yang-1989.eu.org/douyu/60937
 丶不喜欢喝水水,https://live.yang-1989.eu.org/douyu/11239476
-南树树阿,https://live.yang-1989.eu.org/douyu/9546618
 小甜椒单排日记,https://live.yang-1989.eu.org/douyu/3863752
 暴雪游戏频道,https://live.yang-1989.eu.org/douyu/525207
 衣锦夜行,https://live.yang-1989.eu.org/douyu/48699
 解说老陈,https://live.yang-1989.eu.org/douyu/8527241
 谢彬DD,https://live.yang-1989.eu.org/douyu/110
-八卦象棋大师,https://live.yang-1989.eu.org/douyu/851040
-「斗鱼」DOTA2  𝟚,https://live.yang-1989.eu.org/douyu/3811559
 ICEKING,https://live.yang-1989.eu.org/douyu/3567521
 伊太刀刀,https://live.yang-1989.eu.org/douyu/747764
 狄胖胖与李乖乖,https://live.yang-1989.eu.org/douyu/12183882
 苏阿灿户外,https://live.yang-1989.eu.org/douyu/3903192
-贾贵队长真男神,https://live.yang-1989.eu.org/douyu/299854
-ShaunaVayne丨琦,https://live.yang-1989.eu.org/douyu/796833
 ok林仔,https://live.yang-1989.eu.org/douyu/500269
 异灵术老师,https://live.yang-1989.eu.org/douyu/93589
 立直喵急便,https://live.yang-1989.eu.org/douyu/8876271
 解说HasFin,https://live.yang-1989.eu.org/douyu/190448
-二呆啾,https://live.yang-1989.eu.org/douyu/5092355
 叶子户外,https://live.yang-1989.eu.org/douyu/244548
 孙悟空丨兰林汉,https://live.yang-1989.eu.org/douyu/475252
 少施施,https://live.yang-1989.eu.org/douyu/12860332
-当幽兰剑遇上链子刀,https://live.yang-1989.eu.org/douyu/6027991
 橙记Orange丶,https://live.yang-1989.eu.org/douyu/4549169
 甜心战士,https://live.yang-1989.eu.org/douyu/242045
-白了个痴,https://live.yang-1989.eu.org/douyu/319576
-脑袋大1937,https://live.yang-1989.eu.org/douyu/7655471
 飒飒奈,https://live.yang-1989.eu.org/douyu/12899581
-飘洋过海来,https://live.yang-1989.eu.org/douyu/9548850
-zzc啊哦额,https://live.yang-1989.eu.org/douyu/666743
-三酒OuO,https://live.yang-1989.eu.org/douyu/2421040
 墨岩彧丶Sumiya,https://live.yang-1989.eu.org/douyu/6567483
 帽子戏法Chess,https://live.yang-1989.eu.org/douyu/4487219
-玩机器丶Machine,https://live.yang-1989.eu.org/douyu/6979222
-白鲨AyoM,https://live.yang-1989.eu.org/douyu/12821
 神奇的维C,https://live.yang-1989.eu.org/douyu/9830066
 超级小桀,https://live.yang-1989.eu.org/douyu/74751
-单纯的顺才少爷,https://live.yang-1989.eu.org/douyu/10084875
+「斗鱼」第五人格,https://live.yang-1989.eu.org/douyu/3226194
+「斗鱼」英雄联盟 𝟙,https://live.yang-1989.eu.org/douyu/288016
+「斗鱼」金铲铲之战,https://live.yang-1989.eu.org/douyu/9715241
+Only丶邵氏,https://live.yang-1989.eu.org/douyu/4246519
+一本正经的稻哥,https://live.yang-1989.eu.org/douyu/300358
+夕尘残枫,https://live.yang-1989.eu.org/douyu/248695
+师落,https://live.yang-1989.eu.org/douyu/6911044
+当燕双鹰遇见李元芳,https://live.yang-1989.eu.org/douyu/3439096
+聚聚聚一个月,https://live.yang-1989.eu.org/douyu/4105989
+蓝翔新三国,https://live.yang-1989.eu.org/douyu/5908256
+轰轰仔,https://live.yang-1989.eu.org/douyu/6925114
+17shou丷,https://live.yang-1989.eu.org/douyu/2267291
+KZ石头丶,https://live.yang-1989.eu.org/douyu/255287
+余小C真的很强,https://live.yang-1989.eu.org/douyu/1126960
+子敬ad,https://live.yang-1989.eu.org/douyu/8256300
+抽风crazy,https://live.yang-1989.eu.org/douyu/16507
+爱丝艾芙,https://live.yang-1989.eu.org/douyu/12408207
+艾琳bigbaby,https://live.yang-1989.eu.org/douyu/10639765
+雷欧其,https://live.yang-1989.eu.org/douyu/128489
+龚建ZSMJ,https://live.yang-1989.eu.org/douyu/52876
+雷疯小叔,https://live.yang-1989.eu.org/douyu/291514
 经典电影,https://goodiptv.club/douyu/6091425
 海绵宝宝,https://live.metshop.top/douyu/3949681
 漫画解说,https://www.goodiptv.club/douyu/5907076
+「斗鱼」CSGO,https://live.yang-1989.eu.org/douyu/601514
+「斗鱼」DOTA2  𝟚,https://live.yang-1989.eu.org/douyu/3811559
 「斗鱼」DOTA2 𝟙,https://live.yang-1989.eu.org/douyu/30
 「斗鱼」和平精英,https://live.yang-1989.eu.org/douyu/999
 「斗鱼」无畏契约,https://live.yang-1989.eu.org/douyu/4585645
 「斗鱼」王者荣耀 𝟙,https://live.yang-1989.eu.org/douyu/1863767
 「斗鱼」王者荣耀 𝟚,https://live.yang-1989.eu.org/douyu/1984839
-「斗鱼」第五人格,https://live.yang-1989.eu.org/douyu/3226194
 「斗鱼」绝地求生,https://live.yang-1989.eu.org/douyu/100
-「斗鱼」英雄联盟 𝟙,https://live.yang-1989.eu.org/douyu/288016
-「斗鱼」金铲铲之战,https://live.yang-1989.eu.org/douyu/9715241
 JJ斗地主官方,https://live.yang-1989.eu.org/douyu/488743
-Only丶邵氏,https://live.yang-1989.eu.org/douyu/4246519
+Novaa,https://live.yang-1989.eu.org/douyu/9500
 Poison丶冰冰,https://live.yang-1989.eu.org/douyu/74374
 dw151295068,https://live.yang-1989.eu.org/douyu/12655359
 一把钢刀镇斗虞,https://live.yang-1989.eu.org/douyu/7356023
-一本正经的稻哥,https://live.yang-1989.eu.org/douyu/300358
-夕尘残枫,https://live.yang-1989.eu.org/douyu/248695
+三国颜老师,https://live.yang-1989.eu.org/douyu/12253936
+二呆啾,https://live.yang-1989.eu.org/douyu/5092355
+何二抛zZ,https://live.yang-1989.eu.org/douyu/4452132
+嘉嘉suki,https://live.yang-1989.eu.org/douyu/12899590
+国民大舅哥,https://live.yang-1989.eu.org/douyu/182102
 奇光主播,https://live.yang-1989.eu.org/douyu/8009547
 奇光主播q,https://live.yang-1989.eu.org/douyu/12560807
 小毅主播q,https://live.yang-1989.eu.org/douyu/6906628
+小渔火ya,https://live.yang-1989.eu.org/douyu/6562251
+尤优Baby,https://live.yang-1989.eu.org/douyu/1769784
 崔杋圭五颜一,https://live.yang-1989.eu.org/douyu/8189873
-师落,https://live.yang-1989.eu.org/douyu/6911044
-当燕双鹰遇见李元芳,https://live.yang-1989.eu.org/douyu/3439096
+当幽兰剑遇上链子刀,https://live.yang-1989.eu.org/douyu/6027991
 当铁手团遇到光复社,https://live.yang-1989.eu.org/douyu/5875025
+暴走的银剑君丶,https://live.yang-1989.eu.org/douyu/251783
 牛奶味的梦猪猪,https://live.yang-1989.eu.org/douyu/5261342
 疯狂小潴潴,https://live.yang-1989.eu.org/douyu/5522351
 疯狂尛潴潴,https://live.yang-1989.eu.org/douyu/4290711
+白了个痴,https://live.yang-1989.eu.org/douyu/319576
+秋月剪水,https://live.yang-1989.eu.org/douyu/9588891
 纪录片之家字幕组,https://live.yang-1989.eu.org/douyu/8834003
-聚聚聚一个月,https://live.yang-1989.eu.org/douyu/4105989
+脑袋大1937,https://live.yang-1989.eu.org/douyu/7655471
 若若跑的贼快,https://live.yang-1989.eu.org/douyu/9263298
 苹果Zei妖,https://live.yang-1989.eu.org/douyu/2793084
 苹果Zei甜,https://live.yang-1989.eu.org/douyu/1174353
-蓝翔新三国,https://live.yang-1989.eu.org/douyu/5908256
 请给我画一只羊,https://live.yang-1989.eu.org/douyu/6720032
-轰轰仔,https://live.yang-1989.eu.org/douyu/6925114
+贝拉小姐姐,https://live.yang-1989.eu.org/douyu/3276456
+贾贵队长真男神,https://live.yang-1989.eu.org/douyu/299854
 酷炫你你你,https://live.yang-1989.eu.org/douyu/454867
-17shou丷,https://live.yang-1989.eu.org/douyu/2267291
+飘洋过海来,https://live.yang-1989.eu.org/douyu/9548850
+DL丶拖米,https://live.yang-1989.eu.org/douyu/793400
 Evelinas,https://live.yang-1989.eu.org/douyu/10197652
-KZ石头丶,https://live.yang-1989.eu.org/douyu/255287
+GA丶,https://live.yang-1989.eu.org/douyu/7018202
+Jackyar,https://live.yang-1989.eu.org/douyu/6490082
 QuQu非常规大师,https://live.yang-1989.eu.org/douyu/178432
+ShaunaVayne丨琦,https://live.yang-1989.eu.org/douyu/796833
+Tony托公子,https://live.yang-1989.eu.org/douyu/6442973
+Xleft小叮当,https://live.yang-1989.eu.org/douyu/3168536
+Zhou陈尧,https://live.yang-1989.eu.org/douyu/88660
+lqscrisp,https://live.yang-1989.eu.org/douyu/2739447
 pigff,https://live.yang-1989.eu.org/douyu/24422
+scboy,https://live.yang-1989.eu.org/douyu/3484
 yyfyyf,https://live.yang-1989.eu.org/douyu/9999
+zzc啊哦额,https://live.yang-1989.eu.org/douyu/666743
+三酒OuO,https://live.yang-1989.eu.org/douyu/2421040
 中年人拳师七号,https://live.yang-1989.eu.org/douyu/1476712
-余小C真的很强,https://live.yang-1989.eu.org/douyu/1126960
+刘嘉俊Sylar1,https://live.yang-1989.eu.org/douyu/762484
+十月船长丶,https://live.yang-1989.eu.org/douyu/718133
+南树树阿,https://live.yang-1989.eu.org/douyu/9546618
 叫我老陈就好了,https://live.yang-1989.eu.org/douyu/74960
 四国军棋欠你幸福,https://live.yang-1989.eu.org/douyu/280087
-子敬ad,https://live.yang-1989.eu.org/douyu/8256300
-抽风crazy,https://live.yang-1989.eu.org/douyu/16507
+墨衣moyi,https://live.yang-1989.eu.org/douyu/8834570
+寅子,https://live.yang-1989.eu.org/douyu/71415
+杨正Zola,https://live.yang-1989.eu.org/douyu/1597956
 椰汁糕冬瓜强,https://live.yang-1989.eu.org/douyu/63136
 洞主丨歌神洞庭湖,https://live.yang-1989.eu.org/douyu/138243
 流星丶Meteor丶丶,https://live.yang-1989.eu.org/douyu/11969011
-爱丝艾芙,https://live.yang-1989.eu.org/douyu/12408207
+火星包,https://live.yang-1989.eu.org/douyu/52
 王纪超666,https://live.yang-1989.eu.org/douyu/3567314
+玩机器丶Machine,https://live.yang-1989.eu.org/douyu/6979222
+白鲨AyoM,https://live.yang-1989.eu.org/douyu/12821
+祈风1v9,https://live.yang-1989.eu.org/douyu/8302
 网友张顺飞,https://live.yang-1989.eu.org/douyu/2561707
-艾琳bigbaby,https://live.yang-1989.eu.org/douyu/10639765
 邦Sa,https://live.yang-1989.eu.org/douyu/5720533
-雷欧其,https://live.yang-1989.eu.org/douyu/128489
+金咕咕金咕咕doinb,https://live.yang-1989.eu.org/douyu/252140
+阳光男孩Aq,https://live.yang-1989.eu.org/douyu/7718843
 龙四爷攻略组,https://live.yang-1989.eu.org/douyu/479079
-龚建ZSMJ,https://live.yang-1989.eu.org/douyu/52876
+八卦象棋大师,https://live.yang-1989.eu.org/douyu/851040
+单纯的顺才少爷,https://live.yang-1989.eu.org/douyu/10084875
 小约翰可汗,https://live.yang-1989.eu.org/douyu/9738854
+小鱼小鱼吃虾米,https://live.yang-1989.eu.org/douyu/2158798
 往事vs随风1,https://live.yang-1989.eu.org/douyu/3113309
 火龙果说电影,https://live.yang-1989.eu.org/douyu/9559158
 神机小诸葛,https://live.yang-1989.eu.org/douyu/259676
 自说自话的总裁,https://live.yang-1989.eu.org/douyu/9317739
-雷疯小叔,https://live.yang-1989.eu.org/douyu/291514
 港澳台,#genre#
 澳门卫星「官方」,https://live5.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 SUPER奖门人,https://iptv.yang-1989.xyz/myTV/66n94a.mpd?token=82238cd0b2c2c5d072781d35156f4340fc30534bd102652f
@@ -3986,7 +3989,7 @@ SUPER FUN,https://iptv.yang-1989.xyz/myTV/5w8d4c.mpd?token=82238cd0b2c2c5d072781
 翡翠台「24小时回看」,https://iptv.yang-1989.xyz/hk/t57tz5.m3u8
 无线新闻台「3小时回看」,https://iptv.yang-1989.xyz/hk/kxc7sj.m3u8
 翡翠台,https://cdn.qd.je/163189/fct
-翡翠台,https://iptv.yang-1989.xyz/myTV/mf28mx.mpd
+翡翠台,https://iptv.yang-1989.xyz/myTV/kuy7m2.mpd
 翡翠台,http://r.jdshipin.com/qClQf
 翡翠台,http://r.jdshipin.com/qrfbg
 翡翠台,http://r.jdshipin.com/62WM7
@@ -3997,7 +4000,7 @@ SUPER FUN,https://iptv.yang-1989.xyz/myTV/5w8d4c.mpd?token=82238cd0b2c2c5d072781
 翡翠台「WebVTT字幕」,https://cdn.qd.je/163189/fctvtt
 无线新闻台,https://cdn.qd.je/163189/wxxw
 无线新闻台,https://cdn.qd.je/163189/wxxwt
-无线新闻台,https://iptv.yang-1989.xyz/myTV/rhws3m.mpd
+无线新闻台,https://iptv.yang-1989.xyz/myTV/trhbu9.mpd
 TV5MONDE STYLE 生活时尚「Relay」,https://iptv.yang-1989.xyz/4g/tndj8h.m3u8
 TV5MONDE STYLE 生活时尚「Relay」,https://iptv.yang-1989.xyz/4g/c252rr.m3u8
 博斯运动 一「Relay」,https://iptv.yang-1989.xyz/4g/dyefcu.m3u8
@@ -4089,7 +4092,7 @@ OUTtv「Relay」,https://iptv.yang-1989.xyz/4g/9kt38z.m3u8
 明珠台「字幕」,https://cdn.qd.je/163189/mzt
 明珠台「WebVTT字幕」,https://cdn.qd.je/163189/mztvtt
 TVB Plus,https://cdn.qd.je/163189/tvbp2
-TVB Plus,https://iptv.yang-1989.xyz/myTV/8xz45r.mpd
+TVB Plus,https://iptv.yang-1989.xyz/myTV/dfh6g4.mpd
 TVB Plus「字幕」,https://cdn.qd.je/163189/tvbp
 TVB Plus「WebVTT字幕」,https://cdn.qd.je/163189/tvbpvtt
 黄金华剧台「WebVTT字幕」,https://cdn.qd.je/163189/hjhjt
@@ -4106,9 +4109,9 @@ RTHK31,https://cdn.qd.je/163189/rthk31
 RTHK32,https://cdn.qd.je/163189/rthk32
 RTHK33,https://cdn.qd.je/163189/rthk33
 千禧经典台,https://cdn.qd.je/163189/tvbc
-千禧经典台,https://iptv.yang-1989.xyz/myTV/9qdyr8.mpd
+千禧经典台,https://iptv.yang-1989.xyz/myTV/3ze4m6.mpd
 娱乐新闻台,https://cdn.qd.je/163189/ylxw
-娱乐新闻台,https://iptv.yang-1989.xyz/myTV/7mds6t.mpd
+娱乐新闻台,https://iptv.yang-1989.xyz/myTV/msxcyg.mpd
 华丽翡翠台,https://cdn.qd.je/163189/hlt
 华丽翡翠台「硬字幕」,https://cdn.qd.je/163189/jade
 华丽翡翠台「新加坡」,https://cdn.qd.je/163189/hlfct
@@ -4301,90 +4304,90 @@ TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 龙祥电影,http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825
 东森洋片,http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34904
 东森洋片,https://hls-gateway.vpstv.net/streams/476997.m3u8
-翡翠台 4K,https://iptv.yang-1989.xyz/myTV/qygm67.mpd
-明珠台,https://iptv.yang-1989.xyz/myTV/smq9br.mpd
+翡翠台 4K,https://iptv.yang-1989.xyz/myTV/yyjckz.mpd
+明珠台,https://iptv.yang-1989.xyz/myTV/698bam.mpd
 明珠台,https://hls-gateway.vpstv.net/streams/476936.m3u8
-亚洲剧台,https://iptv.yang-1989.xyz/myTV/qsytd2.mpd
-华语剧台,https://iptv.yang-1989.xyz/myTV/xrfpay.mpd
-黄金翡翠台,https://iptv.yang-1989.xyz/myTV/vgz3dk.mpd
-黄金华剧台,https://iptv.yang-1989.xyz/myTV/v8fbsf.mpd
-戏曲台,https://iptv.yang-1989.xyz/myTV/8nfc4v.mpd
-SUPER识食,https://iptv.yang-1989.xyz/myTV/m7stks.mpd
-SUPER灵异,https://iptv.yang-1989.xyz/myTV/y2c648.mpd
-SUPER处境剧,https://iptv.yang-1989.xyz/myTV/9dzy27.mpd
-SUPER亚视剧,https://iptv.yang-1989.xyz/myTV/95rh4m.mpd
-SUPER资讯娱乐,https://iptv.yang-1989.xyz/myTV/p5y42q.mpd
-真情SUPER煲,https://iptv.yang-1989.xyz/myTV/8v7zc6.mpd
-爱．回家SUPER煲,https://iptv.yang-1989.xyz/myTV/tr74qh.mpd
-SUPER Game Show,https://iptv.yang-1989.xyz/myTV/nuembg.mpd
-SUPER Sports,https://iptv.yang-1989.xyz/myTV/5jr9ct.mpd
-SUPER Music,https://iptv.yang-1989.xyz/myTV/ebgc26.mpd
-SUPER FREE,https://iptv.yang-1989.xyz/myTV/kvktbp.mpd
-myTV SUPER 18台,https://iptv.yang-1989.xyz/myTV/nrsa4b.mpd
-SUPER Kids Channel,https://iptv.yang-1989.xyz/myTV/5ec6up.mpd
-ZooMoo,https://iptv.yang-1989.xyz/myTV/kh8hnx.mpd
-Nickelodeon,https://iptv.yang-1989.xyz/myTV/795nnx.mpd
-Nick Jr,https://iptv.yang-1989.xyz/myTV/6hqgwd.mpd
-粤语片台,https://iptv.yang-1989.xyz/myTV/e869rr.mpd
-美亚电影台,https://iptv.yang-1989.xyz/myTV/ww7yy7.mpd
-Thrill,https://iptv.yang-1989.xyz/myTV/djs6ng.mpd
-天映经典频道,https://iptv.yang-1989.xyz/myTV/3t7yg2.mpd
-中国电影频道,https://iptv.yang-1989.xyz/myTV/qkp47m.mpd
-ROCK Action,https://iptv.yang-1989.xyz/myTV/gjsdpf.mpd
-PopC,https://iptv.yang-1989.xyz/myTV/v6vqdg.mpd
-Action Hollywood Movies,https://iptv.yang-1989.xyz/myTV/fd3nqt.m3u8
-Rialto Classic Movies,https://iptv.yang-1989.xyz/myTV/wgu29z.m3u8
-KIX,https://iptv.yang-1989.xyz/myTV/jbrdtn.mpd
-TRACE Sport Stars,https://iptv.yang-1989.xyz/myTV/kqtnam.m3u8
-Love Nature 4K,https://iptv.yang-1989.xyz/myTV/59uznf.mpd
-Global Trekker,https://iptv.yang-1989.xyz/myTV/w6mfxg.mpd
-Pet Club TV,https://iptv.yang-1989.xyz/myTV/vm4cm7.m3u8
-Globetrotter,https://iptv.yang-1989.xyz/myTV/8yqwms.m3u8
-Docsville,https://iptv.yang-1989.xyz/myTV/e8cwg6.m3u8
-Wild Stuff,https://iptv.yang-1989.xyz/myTV/c6s8z9.m3u8
-ROCK 综艺娱乐,https://iptv.yang-1989.xyz/myTV/hzvab5.mpd
-ROCK X Stream,https://iptv.yang-1989.xyz/myTV/kvmvc7.mpd
-tvN,https://iptv.yang-1989.xyz/myTV/crakkt.mpd
-无线卫星亚洲台,https://iptv.yang-1989.xyz/myTV/qe6j3k.mpd
-中央电视台综合频道,https://iptv.yang-1989.xyz/myTV/yx4kjc.mpd
-中国中央电视台中文国际频道,https://iptv.yang-1989.xyz/myTV/bg53e5.mpd
-中国中央电视台娱乐频道,https://iptv.yang-1989.xyz/myTV/vypes7.mpd
-中国中央电视台戏曲频道,https://iptv.yang-1989.xyz/myTV/a7628c.mpd
-东方卫视国际频道,https://iptv.yang-1989.xyz/myTV/awjsgw.mpd
-云南澜湄国际卫视,https://iptv.yang-1989.xyz/myTV/jdyj5e.mpd
-安徽广播电视台国际频道,https://iptv.yang-1989.xyz/myTV/35zua8.mpd
-北京电视台国际频道,https://iptv.yang-1989.xyz/myTV/4wknj3.mpd
-福建海峡卫视国际频道,https://iptv.yang-1989.xyz/myTV/pm7c63.mpd
-湖南电视台国际频道,https://iptv.yang-1989.xyz/myTV/hkpua4.mpd
-江苏电视台国际频道,https://iptv.yang-1989.xyz/myTV/43nhpn.mpd
-广东广播电视台大湾区卫视频道,https://iptv.yang-1989.xyz/myTV/96qfuk.mpd
-浙江电视台国际频道,https://iptv.yang-1989.xyz/myTV/wchs6b.mpd
-深圳卫视国际频道,https://iptv.yang-1989.xyz/myTV/wv96dd.mpd
-that's 70s,https://iptv.yang-1989.xyz/myTV/rs85et.m3u8
-that's 80s,https://iptv.yang-1989.xyz/myTV/6jpyng.m3u8
-that's Rock,https://iptv.yang-1989.xyz/myTV/y9hht9.m3u8
-that's 90s00s,https://iptv.yang-1989.xyz/myTV/urpsnd.m3u8
-Concerto,https://iptv.yang-1989.xyz/myTV/yyp3mp.m3u8
-TRACE Urban,https://iptv.yang-1989.xyz/myTV/q6e52q.m3u8
-NewTV 古装剧场,https://iptv.yang-1989.xyz/myTV/ra5a6b.mpd
-NewTV 科教,https://iptv.yang-1989.xyz/myTV/wnsp8y.mpd
-NewTV 养生,https://iptv.yang-1989.xyz/myTV/5d489j.mpd
-NewTV 功夫,https://iptv.yang-1989.xyz/myTV/8xzapu.mpd
-无线卫星新闻台,https://iptv.yang-1989.xyz/myTV/hm2e3u.mpd
-亚洲新闻台,https://iptv.yang-1989.xyz/myTV/nrf6cs.mpd
-半岛电视台英语频道,https://iptv.yang-1989.xyz/myTV/pqm6fn.mpd
-France 24,https://iptv.yang-1989.xyz/myTV/xhk4vk.mpd
-DW,https://iptv.yang-1989.xyz/myTV/d8x7x8.mpd
-NHK World Japan,https://iptv.yang-1989.xyz/myTV/yvxsb8.mpd
-Arirang TV,https://iptv.yang-1989.xyz/myTV/8wyms7.mpd
-NewsWorld,https://iptv.yang-1989.xyz/myTV/f8uyse.m3u8
-The Indonesia Channel,https://iptv.yang-1989.xyz/myTV/tvkfpn.mpd
-myTV SUPER直播足球2台,https://iptv.yang-1989.xyz/myTV/2bm87t.mpd
-myTV SUPER直播足球3台,https://iptv.yang-1989.xyz/myTV/2jds6j.mpd
-myTV SUPER直播足球4台,https://iptv.yang-1989.xyz/myTV/t7ahv3.mpd
-myTV SUPER直播足球5台,https://iptv.yang-1989.xyz/myTV/ypezqv.mpd
-myTV SUPER直播足球6台,https://iptv.yang-1989.xyz/myTV/hxhnrr.mpd
-myTV SUPER直播足球7台,https://iptv.yang-1989.xyz/myTV/rkzzb5.mpd
+亚洲剧台,https://iptv.yang-1989.xyz/myTV/tsmsdw.mpd
+华语剧台,https://iptv.yang-1989.xyz/myTV/jedxu3.mpd
+黄金翡翠台,https://iptv.yang-1989.xyz/myTV/d8gxjk.mpd
+黄金华剧台,https://iptv.yang-1989.xyz/myTV/rwycr9.mpd
+戏曲台,https://iptv.yang-1989.xyz/myTV/m7dum4.mpd
+SUPER识食,https://iptv.yang-1989.xyz/myTV/8hxgfj.mpd
+SUPER灵异,https://iptv.yang-1989.xyz/myTV/jd9bvy.mpd
+SUPER处境剧,https://iptv.yang-1989.xyz/myTV/usqmra.mpd
+SUPER亚视剧,https://iptv.yang-1989.xyz/myTV/wb8nfq.mpd
+SUPER资讯娱乐,https://iptv.yang-1989.xyz/myTV/e7kscg.mpd
+真情SUPER煲,https://iptv.yang-1989.xyz/myTV/np7pp9.mpd
+爱．回家SUPER煲,https://iptv.yang-1989.xyz/myTV/9m79xt.mpd
+SUPER Game Show,https://iptv.yang-1989.xyz/myTV/dy6cka.mpd
+SUPER Sports,https://iptv.yang-1989.xyz/myTV/r7669q.mpd
+SUPER Music,https://iptv.yang-1989.xyz/myTV/3aqqep.mpd
+SUPER FREE,https://iptv.yang-1989.xyz/myTV/phg4dk.mpd
+myTV SUPER 18台,https://iptv.yang-1989.xyz/myTV/dfw4e5.mpd
+SUPER Kids Channel,https://iptv.yang-1989.xyz/myTV/um2w9v.mpd
+ZooMoo,https://iptv.yang-1989.xyz/myTV/skt82p.mpd
+Nickelodeon,https://iptv.yang-1989.xyz/myTV/zenzxj.mpd
+Nick Jr,https://iptv.yang-1989.xyz/myTV/n7b7tz.mpd
+粤语片台,https://iptv.yang-1989.xyz/myTV/7egf9e.mpd
+美亚电影台,https://iptv.yang-1989.xyz/myTV/8r9bsz.mpd
+Thrill,https://iptv.yang-1989.xyz/myTV/3ta3rm.mpd
+天映经典频道,https://iptv.yang-1989.xyz/myTV/2khcg7.mpd
+中国电影频道,https://iptv.yang-1989.xyz/myTV/27vbx8.mpd
+ROCK Action,https://iptv.yang-1989.xyz/myTV/h76frs.mpd
+PopC,https://iptv.yang-1989.xyz/myTV/cgugfr.mpd
+Action Hollywood Movies,https://iptv.yang-1989.xyz/myTV/mk89t8.m3u8
+Rialto Classic Movies,https://iptv.yang-1989.xyz/myTV/jkvbm9.m3u8
+KIX,https://iptv.yang-1989.xyz/myTV/bqx6f3.mpd
+TRACE Sport Stars,https://iptv.yang-1989.xyz/myTV/j5txr8.m3u8
+Love Nature 4K,https://iptv.yang-1989.xyz/myTV/yecudj.mpd
+Global Trekker,https://iptv.yang-1989.xyz/myTV/xyxjf9.mpd
+Pet Club TV,https://iptv.yang-1989.xyz/myTV/8t6wdk.m3u8
+Globetrotter,https://iptv.yang-1989.xyz/myTV/u9jxdm.m3u8
+Docsville,https://iptv.yang-1989.xyz/myTV/cegr7f.m3u8
+Wild Stuff,https://iptv.yang-1989.xyz/myTV/3dzmcr.m3u8
+ROCK 综艺娱乐,https://iptv.yang-1989.xyz/myTV/za8b2d.mpd
+ROCK X Stream,https://iptv.yang-1989.xyz/myTV/rmjjwd.mpd
+tvN,https://iptv.yang-1989.xyz/myTV/nmxkyr.mpd
+无线卫星亚洲台,https://iptv.yang-1989.xyz/myTV/39dwd9.mpd
+中央电视台综合频道,https://iptv.yang-1989.xyz/myTV/ppdmug.mpd
+中国中央电视台中文国际频道,https://iptv.yang-1989.xyz/myTV/pcq84h.mpd
+中国中央电视台娱乐频道,https://iptv.yang-1989.xyz/myTV/8j4umk.mpd
+中国中央电视台戏曲频道,https://iptv.yang-1989.xyz/myTV/ge9kfu.mpd
+东方卫视国际频道,https://iptv.yang-1989.xyz/myTV/3wghs7.mpd
+云南澜湄国际卫视,https://iptv.yang-1989.xyz/myTV/4d2s5q.mpd
+安徽广播电视台国际频道,https://iptv.yang-1989.xyz/myTV/w7gffb.mpd
+北京电视台国际频道,https://iptv.yang-1989.xyz/myTV/hu5gxm.mpd
+福建海峡卫视国际频道,https://iptv.yang-1989.xyz/myTV/gdyy5a.mpd
+湖南电视台国际频道,https://iptv.yang-1989.xyz/myTV/4n8qp4.mpd
+江苏电视台国际频道,https://iptv.yang-1989.xyz/myTV/tdb2u9.mpd
+广东广播电视台大湾区卫视频道,https://iptv.yang-1989.xyz/myTV/stpuw7.mpd
+浙江电视台国际频道,https://iptv.yang-1989.xyz/myTV/6ghzd8.mpd
+深圳卫视国际频道,https://iptv.yang-1989.xyz/myTV/acjuue.mpd
+that's 70s,https://iptv.yang-1989.xyz/myTV/ebn6ks.m3u8
+that's 80s,https://iptv.yang-1989.xyz/myTV/kxbae9.m3u8
+that's Rock,https://iptv.yang-1989.xyz/myTV/v5rj8a.m3u8
+that's 90s00s,https://iptv.yang-1989.xyz/myTV/9jukk2.m3u8
+Concerto,https://iptv.yang-1989.xyz/myTV/dysq6h.m3u8
+TRACE Urban,https://iptv.yang-1989.xyz/myTV/fhrm3d.m3u8
+NewTV 古装剧场,https://iptv.yang-1989.xyz/myTV/ydhkww.mpd
+NewTV 科教,https://iptv.yang-1989.xyz/myTV/zsgrsw.mpd
+NewTV 养生,https://iptv.yang-1989.xyz/myTV/rvhget.mpd
+NewTV 功夫,https://iptv.yang-1989.xyz/myTV/s8qkhk.mpd
+无线卫星新闻台,https://iptv.yang-1989.xyz/myTV/hgw5qy.mpd
+亚洲新闻台,https://iptv.yang-1989.xyz/myTV/86jqjs.mpd
+半岛电视台英语频道,https://iptv.yang-1989.xyz/myTV/xmvu96.mpd
+France 24,https://iptv.yang-1989.xyz/myTV/nqrd4a.mpd
+DW,https://iptv.yang-1989.xyz/myTV/8qee5y.mpd
+NHK World Japan,https://iptv.yang-1989.xyz/myTV/y2ffrz.mpd
+Arirang TV,https://iptv.yang-1989.xyz/myTV/fcv6zj.mpd
+NewsWorld,https://iptv.yang-1989.xyz/myTV/9ghxta.m3u8
+The Indonesia Channel,https://iptv.yang-1989.xyz/myTV/n5nf9e.mpd
+myTV SUPER直播足球2台,https://iptv.yang-1989.xyz/myTV/sujwja.mpd
+myTV SUPER直播足球3台,https://iptv.yang-1989.xyz/myTV/4jgfgr.mpd
+myTV SUPER直播足球4台,https://iptv.yang-1989.xyz/myTV/rr55a7.mpd
+myTV SUPER直播足球5台,https://iptv.yang-1989.xyz/myTV/8uz9a4.mpd
+myTV SUPER直播足球6台,https://iptv.yang-1989.xyz/myTV/xt8kgm.mpd
+myTV SUPER直播足球7台,https://iptv.yang-1989.xyz/myTV/stuyv8.mpd
 香港卫视,http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 香港卫视,https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.ctv
 香港卫视,https://stream1.freetv.fun/c751876ae5ceaa0d82b5cf2badc152342aa92a4b45bf504d12ee45966b2fc644.ctv
@@ -6501,7 +6504,6 @@ LoL Esports Taiwan,https://live.yang-1989.eu.org/twitch/lolesportstw
 chess24,https://live.yang-1989.eu.org/twitch/Chess24
 Adapt,https://live.yang-1989.eu.org/twitch/adapt
 GingiTV,https://live.yang-1989.eu.org/twitch/gingitv
-宾汉玩玩具,https://live.yang-1989.eu.org/twitch/sj556634
 Zeus,https://live.yang-1989.eu.org/twitch/zeus
 nicknayersina,https://live.yang-1989.eu.org/twitch/nicknayersina
 vedal987,https://live.yang-1989.eu.org/twitch/vedal987
@@ -6531,10 +6533,8 @@ StudyTme,https://live.yang-1989.eu.org/twitch/StudyTme
 威ゝ小宝,https://live.yang-1989.eu.org/twitch/wingod555
 咖撒,https://live.yang-1989.eu.org/twitch/karsalol
 佐藤ちゆり,https://live.yang-1989.eu.org/twitch/satoasmr
-MissMikkaa,https://live.yang-1989.eu.org/twitch/missmikkaa
 久慈くじあ,https://live.yang-1989.eu.org/twitch/kuji_kujia
 Shylily,https://live.yang-1989.eu.org/twitch/shylily
-SteamySnuggler,https://live.yang-1989.eu.org/twitch/SteamySnuggler
 AnanasAsmr,https://live.yang-1989.eu.org/twitch/ananasasmr
 哈耿,https://live.yang-1989.eu.org/twitch/ennaouii
 中信兄弟官方频道,https://live.yang-1989.eu.org/twitch/brothers_baseball
@@ -6554,16 +6554,13 @@ sickEmoAngel,https://live.yang-1989.eu.org/twitch/sickemoangel
 Caedrel,https://live.yang-1989.eu.org/twitch/Caedrel
 Duke,https://live.yang-1989.eu.org/twitch/duke
 shroud,https://live.yang-1989.eu.org/twitch/shroud
-乐优,https://live.yang-1989.eu.org/twitch/iloveuu0408
 justketh,https://live.yang-1989.eu.org/twitch/justketh
 mia_ivus,https://live.yang-1989.eu.org/twitch/mia_ivus
 nahyunworld,https://live.yang-1989.eu.org/twitch/nahyunworld
-rasleeela,https://live.yang-1989.eu.org/twitch/rasleeela
 依渟,https://live.yang-1989.eu.org/twitch/et_1231
 梓澪与村长,https://live.yang-1989.eu.org/twitch/s201111
 하음파_,https://live.yang-1989.eu.org/twitch/haumpah
 Dendi,https://live.yang-1989.eu.org/twitch/dendi
-QuickyBaby,https://live.yang-1989.eu.org/twitch/quickybaby
 RachtaZ,https://live.yang-1989.eu.org/twitch/RachtaZ
 chopperinho,https://live.yang-1989.eu.org/twitch/chopperinho
 jarnoopmeer,https://live.yang-1989.eu.org/twitch/jarnoopmeer
@@ -6571,12 +6568,9 @@ jarnoopmeer,https://live.yang-1989.eu.org/twitch/jarnoopmeer
 imafiaorg,https://live.yang-1989.eu.org/twitch/imafiaorg
 ASMR_Arale,https://live.yang-1989.eu.org/twitch/asmr_arale
 Zumi,https://live.yang-1989.eu.org/twitch/zumi
-NonStopFashion,https://live.yang-1989.eu.org/twitch/nonstopfashion
 CMALLargs,https://live.yang-1989.eu.org/twitch/CMALLargs
-CoyoteExpress,https://live.yang-1989.eu.org/twitch/coyoteexpress
 keepmunseeweird,https://live.yang-1989.eu.org/twitch/keepmunseeweird
 AMOURANTH,https://live.yang-1989.eu.org/twitch/AMOURANTH
-ChinaSlime,https://live.yang-1989.eu.org/twitch/ChinaSlime
 Jinnytty,https://live.yang-1989.eu.org/twitch/Jinnytty
 Jinnytty,https://live.yang-1989.eu.org/twitch/jinnytty
 emi_mge7,https://live.yang-1989.eu.org/twitch/emi_mge7
@@ -6585,42 +6579,51 @@ ESLCS,https://live.yang-1989.eu.org/twitch/ESLCS
 HeartlandTruckingUSA,https://live.yang-1989.eu.org/twitch/heartlandtruckingusa
 TexasNewsStudioTV,https://live.yang-1989.eu.org/twitch/texasnewsstudiotv
 TheAsylumMovies,https://live.yang-1989.eu.org/twitch/theasylummovies
-airportambiance,https://live.yang-1989.eu.org/twitch/airportambiance
-AI_Modeler,https://live.yang-1989.eu.org/twitch/ai_modeler
 Arielle,https://live.yang-1989.eu.org/twitch/Arielle
 Arky,https://live.yang-1989.eu.org/twitch/arky
 BobRoss,https://live.yang-1989.eu.org/twitch/Bobross
+Nastashon,https://live.yang-1989.eu.org/twitch/nastashon
+dancetempt,https://live.yang-1989.eu.org/twitch/dancetempt
+mira,https://live.yang-1989.eu.org/twitch/mira
+xQc,https://live.yang-1989.eu.org/twitch/xqc
+zackrawrr,https://live.yang-1989.eu.org/twitch/zackrawrr
+农夫小蹦仔,https://live.yang-1989.eu.org/twitch/informalmiku_
+KaiCenat,https://live.yang-1989.eu.org/twitch/kaicenat
+TheRealElvira,https://live.yang-1989.eu.org/twitch/therealelvira
+肉乙,https://live.yang-1989.eu.org/twitch/zoe_0601
+AI_Modeler,https://live.yang-1989.eu.org/twitch/ai_modeler
+ChinaSlime,https://live.yang-1989.eu.org/twitch/ChinaSlime
 ColawayTV,https://live.yang-1989.eu.org/twitch/colawaytv
 KBJDanceTV,https://live.yang-1989.eu.org/twitch/kbjdancetv
 Mellooow_,https://live.yang-1989.eu.org/twitch/Mellooow_
-Nastashon,https://live.yang-1989.eu.org/twitch/nastashon
+NonStopFashion,https://live.yang-1989.eu.org/twitch/nonstopfashion
 PGL,https://live.yang-1989.eu.org/twitch/pgl
 QBunnyTV,https://live.yang-1989.eu.org/twitch/QBunnyTV
+SteamySnuggler,https://live.yang-1989.eu.org/twitch/SteamySnuggler
 challengesdiversion,https://live.yang-1989.eu.org/twitch/challengesdiversion
-dancetempt,https://live.yang-1989.eu.org/twitch/dancetempt
 koreandancers,https://live.yang-1989.eu.org/twitch/koreandancers
 lilianasana,https://live.yang-1989.eu.org/twitch/lilianasana
-mira,https://live.yang-1989.eu.org/twitch/mira
 mirayogax,https://live.yang-1989.eu.org/twitch/mirayogax
+rasleeela,https://live.yang-1989.eu.org/twitch/rasleeela
 sickemoangel24,https://live.yang-1989.eu.org/twitch/sickemoangel24
 soywini_,https://live.yang-1989.eu.org/twitch/soywini_
-xQc,https://live.yang-1989.eu.org/twitch/xqc
-zackrawrr,https://live.yang-1989.eu.org/twitch/zackrawrr
+宾汉玩玩具,https://live.yang-1989.eu.org/twitch/sj556634
 雪羽娅露露,https://live.yang-1989.eu.org/twitch/isyourlulu
 우정우정우정우정,https://live.yang-1989.eu.org/twitch/woojungx4
 Riot Games,https://live.yang-1989.eu.org/twitch/RiotGames
+MissMikkaa,https://live.yang-1989.eu.org/twitch/missmikkaa
+QuickyBaby,https://live.yang-1989.eu.org/twitch/quickybaby
 ToadAmarillo,https://live.yang-1989.eu.org/twitch/ToadAmarillo
 虾爱橘子,https://live.yang-1989.eu.org/twitch/shuteye_orange
-农夫小蹦仔,https://live.yang-1989.eu.org/twitch/informalmiku_
 ADanaLife_,https://live.yang-1989.eu.org/twitch/adanalife_
-KaiCenat,https://live.yang-1989.eu.org/twitch/kaicenat
+CoyoteExpress,https://live.yang-1989.eu.org/twitch/coyoteexpress
 RawReporting,https://live.yang-1989.eu.org/twitch/rawreporting
 ShoutTV,https://live.yang-1989.eu.org/twitch/shouttv
-TheRealElvira,https://live.yang-1989.eu.org/twitch/therealelvira
 TheUpperLeft,https://live.yang-1989.eu.org/twitch/theupperleft
 TopMedia_TopNews,https://live.yang-1989.eu.org/twitch/topmedia_topnews
+airportambiance,https://live.yang-1989.eu.org/twitch/airportambiance
 issaboveyou,https://live.yang-1989.eu.org/twitch/issaboveyou
-肉乙,https://live.yang-1989.eu.org/twitch/zoe_0601
+乐优,https://live.yang-1989.eu.org/twitch/iloveuu0408
 SOOP,#genre#
 단한별,https://cdn.ttvb.eu.org/soop/sdgk78
 러아♡,https://cdn.ttvb.eu.org/soop/smmms2002
@@ -6649,8 +6652,6 @@ goblin2001,https://cdn.ttvb.eu.org/soop/goblin2001
 예지♡,https://live.yang-1989.eu.org/soop/dpfl646
 만소♡,https://live.yang-1989.eu.org/soop/dahye27
 쪼다혜,https://live.yang-1989.eu.org/soop/charming98
-백진미._.,https://live.yang-1989.eu.org/soop/juhyoung04
-소다♥,https://live.yang-1989.eu.org/soop/zbxlzzz
 혜향♥,https://live.yang-1989.eu.org/soop/blooming226
 LCK_KR,https://live.yang-1989.eu.org/soop/aflol
 loltw,https://live.yang-1989.eu.org/soop/loltw
@@ -6661,7 +6662,6 @@ loltw,https://live.yang-1989.eu.org/soop/loltw
 아리샤♥,https://live.yang-1989.eu.org/soop/feel0100
 김유월_,https://live.yang-1989.eu.org/soop/Yuwol92
 새라♡,https://live.yang-1989.eu.org/soop/dbsek28
-핑텐♥,https://live.yang-1989.eu.org/soop/pinktension
 유혜디♥,https://live.yang-1989.eu.org/soop/cinnamoroll
 ▶박삐삐,https://live.yang-1989.eu.org/soop/smpk96
 단비:D,https://live.yang-1989.eu.org/soop/mappp4
@@ -6679,16 +6679,13 @@ loltw,https://live.yang-1989.eu.org/soop/loltw
 세림잉_,https://live.yang-1989.eu.org/soop/serimm
 한유리:)♥,https://live.yang-1989.eu.org/soop/lovelyena
 쑤지,https://live.yang-1989.eu.org/soop/tnwl9630
-하이희야♡,https://live.yang-1989.eu.org/soop/jkmjkm1236
 한소월♡,https://live.yang-1989.eu.org/soop/yud0ng2
 혜루찡,https://live.yang-1989.eu.org/soop/epsthddus
 설링♥,https://live.yang-1989.eu.org/soop/2wjdanls
 Uˇ하온♪,https://live.yang-1989.eu.org/soop/1101momoda
 채시아♥,https://live.yang-1989.eu.org/soop/namuh0926
 고전파0,https://live.yang-1989.eu.org/soop/leesh2148
-『도아』,https://live.yang-1989.eu.org/soop/lyl9095
 순정이♡,https://live.yang-1989.eu.org/soop/wjswhdtjd230
-윤수♥,https://live.yang-1989.eu.org/soop/whdbstn7
 ♡유키♡,https://live.yang-1989.eu.org/soop/yukki62
 ♥벨라♥,https://live.yang-1989.eu.org/soop/nanaringhi
 겜순이녜,https://live.yang-1989.eu.org/soop/inhye0416
@@ -6709,11 +6706,9 @@ BJ햄찡,https://live.yang-1989.eu.org/soop/gusdk2362
 채원이♥,https://live.yang-1989.eu.org/soop/plppt123
 함지아♥,https://live.yang-1989.eu.org/soop/rox0x0x
 [FantaJ]지유,https://live.yang-1989.eu.org/soop/chzh1chzh
-bj찐♥,https://live.yang-1989.eu.org/soop/jieun8890
 ♥메리미유♥,https://live.yang-1989.eu.org/soop/daphnerin
 댄동단장태우,https://live.yang-1989.eu.org/soop/gkstkd14
 로시아♥,https://live.yang-1989.eu.org/soop/youhj323
-박가린님[♥],https://live.yang-1989.eu.org/soop/janjju
 빵지니♥,https://live.yang-1989.eu.org/soop/son4069
 유아린♥,https://live.yang-1989.eu.org/soop/pudding0614
 자유의몸이다,https://live.yang-1989.eu.org/soop/gorh004
@@ -6743,20 +6738,13 @@ BJ야시아,https://live.yang-1989.eu.org/soop/ulsandodud
 ♡혜밍,https://live.yang-1989.eu.org/soop/dign1461
 ♥은채♥,https://live.yang-1989.eu.org/soop/1427ec
 가을님♥,https://live.yang-1989.eu.org/soop/fall0715
-귀여니,https://live.yang-1989.eu.org/soop/cofls3562
 그릴래영,https://live.yang-1989.eu.org/soop/eunyoung1238
 남순,https://live.yang-1989.eu.org/soop/wnnw
 류안♥,https://live.yang-1989.eu.org/soop/navi04
-맹이.zip,https://live.yang-1989.eu.org/soop/hellparty1
-서실♡,https://live.yang-1989.eu.org/soop/seosils2
 송채연,https://live.yang-1989.eu.org/soop/jfiary0718
-스타걸서연지,https://live.yang-1989.eu.org/soop/seraa
-아잉지수:),https://live.yang-1989.eu.org/soop/babyrimi
 앙츄♥,https://live.yang-1989.eu.org/soop/ang1117
 엘리제♥,https://live.yang-1989.eu.org/soop/aisun777
 이노아,https://live.yang-1989.eu.org/soop/bjinoa
-이린,https://live.yang-1989.eu.org/soop/ksoim9411
-쿠빈,https://live.yang-1989.eu.org/soop/kubin970515
 하리미★ミ,https://live.yang-1989.eu.org/soop/hl6260
 효둥,https://live.yang-1989.eu.org/soop/hyojoo74
 JD_이제동,https://live.yang-1989.eu.org/soop/jaedong23
@@ -6779,17 +6767,32 @@ t1esports,https://live.yang-1989.eu.org/soop/t1esports
 나?도홍련,https://live.yang-1989.eu.org/soop/eun7888
 차이은♡,https://live.yang-1989.eu.org/soop/sobar97
 ♥다야,https://live.yang-1989.eu.org/soop/nmh112
-♥쏘야♥,https://live.yang-1989.eu.org/soop/03apple
 서혜솔♥,https://live.yang-1989.eu.org/soop/hyesol
 박우주,https://live.yang-1989.eu.org/soop/soclato
 사나이♥,https://live.yang-1989.eu.org/soop/sanaekcy
 아인이♥,https://live.yang-1989.eu.org/soop/tmtdd22
-츠보미♥,https://live.yang-1989.eu.org/soop/flowerbud1
 편집왕하나옵,https://live.yang-1989.eu.org/soop/hancoma
 하연잉♥,https://live.yang-1989.eu.org/soop/twinhayoung
-해리〃민경,https://live.yang-1989.eu.org/soop/dkdleliii
 호쿵이와따♥,https://live.yang-1989.eu.org/soop/ghtjd8919
 후잉,,,https://live.yang-1989.eu.org/soop/jaeha010
+bj찐♥,https://live.yang-1989.eu.org/soop/jieun8890
+♥쏘야♥,https://live.yang-1989.eu.org/soop/03apple
+『도아』,https://live.yang-1989.eu.org/soop/lyl9095
+귀여니,https://live.yang-1989.eu.org/soop/cofls3562
+맹이.zip,https://live.yang-1989.eu.org/soop/hellparty1
+박가린님[♥],https://live.yang-1989.eu.org/soop/janjju
+백진미._.,https://live.yang-1989.eu.org/soop/juhyoung04
+서실♡,https://live.yang-1989.eu.org/soop/seosils2
+소다♥,https://live.yang-1989.eu.org/soop/zbxlzzz
+스타걸서연지,https://live.yang-1989.eu.org/soop/seraa
+아잉지수:),https://live.yang-1989.eu.org/soop/babyrimi
+윤수♥,https://live.yang-1989.eu.org/soop/whdbstn7
+이린,https://live.yang-1989.eu.org/soop/ksoim9411
+츠보미♥,https://live.yang-1989.eu.org/soop/flowerbud1
+쿠빈,https://live.yang-1989.eu.org/soop/kubin970515
+핑텐♥,https://live.yang-1989.eu.org/soop/pinktension
+하이희야♡,https://live.yang-1989.eu.org/soop/jkmjkm1236
+해리〃민경,https://live.yang-1989.eu.org/soop/dkdleliii
 LCK-Carry,https://live.yang-1989.eu.org/soop/carrylck
 SOOP「其他」暂无主播在线,https://live.yang-1989.eu.org/Live.m3u
 YY,#genre#
@@ -6812,13 +6815,12 @@ YY,#genre#
 小小 好运版,https://live.yang-1989.eu.org/yy/61986
 天晓大白兔-心如所院,https://live.yang-1989.eu.org/yy/1669
 好声音♪ 潮流前线-MOMO,https://live.yang-1989.eu.org/yy/58074
-314星妹妹m,https://live.yang-1989.eu.org/yy/10287387
-珊瑚,https://live.yang-1989.eu.org/yy/9235
-舞喵,https://live.yang-1989.eu.org/yy/1659
-【卓越】,https://live.yang-1989.eu.org/yy/34025318
 老毕  战为YY，战为燃点,https://live.yang-1989.eu.org/yy/3594
 创艺乔宝儿,https://live.yang-1989.eu.org/yy/1453915435
 睿廷-泡泡,https://live.yang-1989.eu.org/yy/1343872485
+凉小呆,https://live.yang-1989.eu.org/yy/1462155211
+天晓迎迎,https://live.yang-1989.eu.org/yy/1670
+星灿白微,https://live.yang-1989.eu.org/yy/9490
 IPTV经典电影,http://43.138.0.72:35455/yy/1382754187
 漫画解说,https://yylunbo.ottiptv.cc/yy/1382735568
 天龙八部,https://live.ottiptv.cc/yy/1351814644
@@ -6826,6 +6828,7 @@ IPTV经典电影,http://43.138.0.72:35455/yy/1382754187
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
 水浒传,https://live.ottiptv.cc/yy/1353873252
 新白娘子传奇,https://live.ottiptv.cc/yy/1354490667
+314星妹妹m,https://live.yang-1989.eu.org/yy/10287387
 7284糖糖,https://live.yang-1989.eu.org/yy/34229877
 YY用户,https://live.yang-1989.eu.org/yy/1354889044
 YY用户,https://live.yang-1989.eu.org/yy/1354888726
@@ -6854,10 +6857,8 @@ YY用户,https://live.yang-1989.eu.org/yy/1382745191
 YY用户,https://live.yang-1989.eu.org/yy/1382745104
 九五,https://live.yang-1989.eu.org/yy/1382714119
 倚天屠龙记,https://live.yang-1989.eu.org/yy/33300793
-凉小呆,https://live.yang-1989.eu.org/yy/1462155211
 双儿,https://live.yang-1989.eu.org/yy/1356043609
 叶婷婷-求守护,https://live.yang-1989.eu.org/yy/1382660835
-天晓迎迎,https://live.yang-1989.eu.org/yy/1670
 好彩妹妹,https://live.yang-1989.eu.org/yy/1382736873
 妍妍,https://live.yang-1989.eu.org/yy/1458015189
 妲己,https://live.yang-1989.eu.org/yy/1353426319
@@ -6867,9 +6868,11 @@ YY用户,https://live.yang-1989.eu.org/yy/1382745104
 小铃铛,https://live.yang-1989.eu.org/yy/1351755386
 小颖呀,https://live.yang-1989.eu.org/yy/1354888728
 少寒Shine,https://live.yang-1989.eu.org/yy/1357
+【卓越】,https://live.yang-1989.eu.org/yy/34025318
 思雨,https://live.yang-1989.eu.org/yy/1355265814
-星灿白微,https://live.yang-1989.eu.org/yy/9490
 燃舞993,https://live.yang-1989.eu.org/yy/993
+珊瑚,https://live.yang-1989.eu.org/yy/9235
+舞喵,https://live.yang-1989.eu.org/yy/1659
 玲玲柒影院,https://live.yang-1989.eu.org/yy/1353892468
 琦琦,https://live.yang-1989.eu.org/yy/1354143978
 萌萌,https://live.yang-1989.eu.org/yy/1351505899
