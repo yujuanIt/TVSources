@@ -25,7 +25,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <修复所有>",
+      "name": "片单┃ <Fix夸父 AI 瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -470,13 +470,7 @@
       "name": "❤️AI剧┃弹幕",
       "type": 3,
       "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "video",
-        "name": "短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
+      "quickSearch": 0,
       "searchable": 1,
       "changeable": 0,
       "enabled": true,
@@ -9095,13 +9089,34 @@
         "key": "鸭鸭"
       },
       "_syncId": "50a82f4488f8c0def48f1ec19d36bd45"
+    },
+    {
+      "key": "九五",
+      "name": "⚽九五┃看球",
+      "type": 3,
+      "api": "csp_K9580Guard",
+      "timeout": 10,
+      "searchable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      },
+      "enabled": true,
+      "context": "fantaiying",
+      "origin": {
+        "source": "fantaiying",
+        "name": "饭太硬 · 点播与直播",
+        "url": "http://www.饭太硬.net/tv",
+        "key": "九五"
+      },
+      "_syncId": "c6a1e7ab8e9d327b2db60cc46f25611b"
     }
   ],
   "contexts": {
     "fantaiying": {
       "name": "饭太硬 · 点播与直播",
       "url": "http://www.xn--sss604efuw.net/tv",
-      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005",
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/fd42f17c8d38ac452e0ae01adf5ffaa6.jpg;md5;f9eec120d4f378ea98005b85d7fd9f9c",
       "hosts": [
         "fiizvfck.top=cmcc.vvvv.ee",
         "sub.ottiptv.cc=cmcc.vvvv.ee"
