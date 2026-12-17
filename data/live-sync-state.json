@@ -39725,6 +39725,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/9588891",
       "enabled": "true"
+    },
+    "c_b8fc52c537b7f3eb46f4b807": {
+      "name": "小子西 🎸（束河古镇嘻嘻咖啡）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/11950400",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60207,8 +60214,8 @@
       }
     },
     "yang-network": {
-      "sha256": "5c2cff63a9d1fc522b2a471ae0c5f376e312ee24b3570e86dc16359db285da50",
-      "routes": 347,
+      "sha256": "49d7a402bb7cd88bc04bc8c1cf79a8d7cb7287fcbb32440d393d160c5bcca74a",
+      "routes": 505,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77945,6 +77952,24 @@
           "name": "许仙",
           "tvgId": "",
           "group": "•虎牙「游戏」"
+        },
+        "56d12e4d9f8babd1b89a1f0b7e0d939c05a23ff4fee481db792f9e7b007fe3b6": {
+          "channel": "c_dbaa4ef302546a6eeb0a4932",
+          "name": "笨蛋BQ",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "36a083538457bd009d7ff4d1de04520e038fce159d042218b0b94f45ed8e79bd": {
+          "channel": "c_b8fc52c537b7f3eb46f4b807",
+          "name": "小子西 🎸（束河古镇嘻嘻咖啡）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "32d23c45d35dae5dd4757b8400fa2034307eb637574da34753bb8c86cb4d0e15": {
+          "channel": "c_938b4997d724fa72d1e131ac",
+          "name": "清风亚索",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
