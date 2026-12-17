@@ -39739,6 +39739,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/93360751805",
       "enabled": "true"
+    },
+    "c_e103f593c78c240a8b7ab2f9": {
+      "name": "佳木斯金师傅大豆腐",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1662538024",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60221,8 +60228,8 @@
       }
     },
     "yang-network": {
-      "sha256": "52ed3832a9233b6846dc0a7a9d3b159c9e3ee1fe3c31f2bda949d46c034195aa",
-      "routes": 519,
+      "sha256": "d5a2452e83d5374ba5dee56109ec0609929f34a36c772b0b760cc6133e1f3377",
+      "routes": 341,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77989,6 +77996,18 @@
           "name": "创艺乔乔呀",
           "tvgId": "",
           "group": "•歪歪「游戏」"
+        },
+        "d4fe6682e15b279dacfa851de7d5f228a8adc536e6bf0b97705e2a0f4ca154ec": {
+          "channel": "c_e103f593c78c240a8b7ab2f9",
+          "name": "佳木斯金师傅大豆腐",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "db898de4b154e2bdfb4d357c0c4e9d5f015dc514b4715c653b08b0242f9ca405": {
+          "channel": "c_44e4a92318e965d3167d473a",
+          "name": "琳教练科目一技巧信咨询",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
