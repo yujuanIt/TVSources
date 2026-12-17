@@ -39732,6 +39732,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/11950400",
       "enabled": "true"
+    },
+    "c_a5201e9e191ac85e093eeb6b": {
+      "name": "困困鱼🎤",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/93360751805",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54862,7 +54869,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "b5ab1437fc8bfa944320a9d2f37a0e21de75fde3120403c0560c6a3ae29036b0",
+      "sha256": "e42b029e4d16dd8788973fd3af955996ad53530538f7fdb4d438a92ec357178b",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60214,8 +60221,8 @@
       }
     },
     "yang-network": {
-      "sha256": "49d7a402bb7cd88bc04bc8c1cf79a8d7cb7287fcbb32440d393d160c5bcca74a",
-      "routes": 505,
+      "sha256": "52ed3832a9233b6846dc0a7a9d3b159c9e3ee1fe3c31f2bda949d46c034195aa",
+      "routes": 519,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -77970,6 +77977,18 @@
           "name": "清风亚索",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "dec40cb9dfb9be570d384e50ce278e795db43601a92e18c6a4227b46053b18e4": {
+          "channel": "c_a5201e9e191ac85e093eeb6b",
+          "name": "困困魚🎤",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "f2310703ea76b16ae4133d746683ddd1e01d1e63babdb30fe50959a3dd97a5ab": {
+          "channel": "c_58c7ec584308c7d70747a0c0",
+          "name": "创艺乔乔呀",
+          "tvgId": "",
+          "group": "•歪歪「游戏」"
         }
       }
     },
