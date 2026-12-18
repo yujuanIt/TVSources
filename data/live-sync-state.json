@@ -39753,6 +39753,20 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/soop/rlantnghks",
       "enabled": "true"
+    },
+    "c_11c1d3dda2b33309508e647b": {
+      "name": "ToMatO_PasTa",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/8800940",
+      "enabled": "true"
+    },
+    "c_3afe56ea2f13f91af1363dd2": {
+      "name": "克里斯黄18",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/55221891734",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54883,7 +54897,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "e42b029e4d16dd8788973fd3af955996ad53530538f7fdb4d438a92ec357178b",
+      "sha256": "95d0f2339baaa24036d4eb0819b0d5bfaf61ff3572a8e762601e9f80548b3028",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60235,8 +60249,8 @@
       }
     },
     "yang-network": {
-      "sha256": "016be375531657956920e19a8265e4afec0344cb20621787a91c1a707ca27095",
-      "routes": 484,
+      "sha256": "c29aab04f283e651d5e602826883252ebd3d9a3414c88ed5bd5ded12e1f35fc4",
+      "routes": 538,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78039,6 +78053,36 @@
           "name": "페이즈으",
           "tvgId": "",
           "group": "•SOOP「游戏」"
+        },
+        "8dd81d2bd0c91141d5aabc8cc77fea50a4486b9ec29541edb20fe190ae6262d8": {
+          "channel": "c_c8e52d1a8d205aea4193d90c",
+          "name": "宇晨-天花板牛可",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "4a649baf33244d99d6d300305997763c8c23624715b591e60f5e9291d10a3f67": {
+          "channel": "c_d3e5c2c8f81023b4085dcf49",
+          "name": "月子无畏契约解说（螃蟹账号)",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "b62f1e9bf693ed362d9e29487e4764d138e95ca27c595c55c02ee425a0ce833b": {
+          "channel": "c_11c1d3dda2b33309508e647b",
+          "name": "ToMatO_PasTa",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "bdc434df9cb3edcffce188dac2df57a43ffe1e9f3ae29352710d15c697afc435": {
+          "channel": "c_34b5065b2b0c184f62f9494d",
+          "name": "柴犬不高冷",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "7c6c6eef883839f05a5d6006e19a42dd5c7b61c9b327f7106dbec1ca1efbf618": {
+          "channel": "c_3afe56ea2f13f91af1363dd2",
+          "name": "克里斯黄18",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
