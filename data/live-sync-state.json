@@ -39746,6 +39746,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/1662538024",
       "enabled": "true"
+    },
+    "c_b8299acffb8066bf3ef98507": {
+      "name": "페이즈으",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/rlantnghks",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60228,8 +60235,8 @@
       }
     },
     "yang-network": {
-      "sha256": "d5a2452e83d5374ba5dee56109ec0609929f34a36c772b0b760cc6133e1f3377",
-      "routes": 341,
+      "sha256": "016be375531657956920e19a8265e4afec0344cb20621787a91c1a707ca27095",
+      "routes": 484,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78008,6 +78015,30 @@
           "name": "琳教练科目一技巧信咨询",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "3fdaa1bbabb6ba16eb5977021194340d60fdf6acbc63896b817aa24889c56e59": {
+          "channel": "c_5f20608856b4963a31efa6d3",
+          "name": "琳琳追剧",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "b1834a0a3a2edd5b51274f942655e17c44459ea990de707388e2fd31d3b01123": {
+          "channel": "c_644d4f261aad0aa1ec661cfc",
+          "name": "王者荣耀童话（抖王投我谢谢）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "baa8b4cbb6e6de07adee1f15f0b8d6f850dad211647b2c1c40bbde31d2720f11": {
+          "channel": "c_eed5c837230d600f8a9fba8f",
+          "name": "卡兔琳娜（佐伊妖姬神)",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "1e494ef0789aacf76e506f394b29966fb58a961fc5e52489d3a4abf7c2c89dac": {
+          "channel": "c_b8299acffb8066bf3ef98507",
+          "name": "페이즈으",
+          "tvgId": "",
+          "group": "•SOOP「游戏」"
         }
       }
     },
