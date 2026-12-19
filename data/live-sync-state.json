@@ -39858,6 +39858,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/50949301048",
       "enabled": "true"
+    },
+    "c_d799f74fee44c2b7e6540580": {
+      "name": "地上足球888",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/24565286",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -54988,7 +54995,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "95d0f2339baaa24036d4eb0819b0d5bfaf61ff3572a8e762601e9f80548b3028",
+      "sha256": "8ce0a3095f32a0c81629f7d412c1bd9c4d6c49678a3619a7074d68419b4392c1",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60340,8 +60347,8 @@
       }
     },
     "yang-network": {
-      "sha256": "44eb1f60a37c71bb4370b641411d7f0381581c418be63ae77ecf6b2269ccfe67",
-      "routes": 798,
+      "sha256": "63b4e671b3294d914f247ce437490a2fb2c272f7f5f4d21ff305248afcae0fed",
+      "routes": 598,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78294,6 +78301,18 @@
           "name": "点点",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "b30e428a2edd67a04091ea2fc900e033ebb7ca63071e6556ee8b952f3ecaad6c": {
+          "channel": "c_48f0540a77fdc46a266788ce",
+          "name": "我要吃一饭一一",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "7f94424ccc8064e2b751ef1e4b115f8b212eaea5bf1a2c8bc539baf0ad655a5f": {
+          "channel": "c_d799f74fee44c2b7e6540580",
+          "name": "地上足球888",
+          "tvgId": "",
+          "group": "•哔哩「其他」"
         }
       }
     },
