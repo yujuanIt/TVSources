@@ -39767,6 +39767,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/55221891734",
       "enabled": "true"
+    },
+    "c_3d89d72977dd866eead1401f": {
+      "name": "无畏契约",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/30016267",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60249,8 +60256,8 @@
       }
     },
     "yang-network": {
-      "sha256": "3a9900bc677adfe5dc369db9c94299e99b59f8dc8ed38357248292b3f779ced8",
-      "routes": 386,
+      "sha256": "4d441237cf4f55fcb09a7e95d553895e78c23ea765fd330eac35359f84147906",
+      "routes": 527,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78081,6 +78088,18 @@
         "7c6c6eef883839f05a5d6006e19a42dd5c7b61c9b327f7106dbec1ca1efbf618": {
           "channel": "c_3afe56ea2f13f91af1363dd2",
           "name": "克里斯黄18",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "87c28ba5a06150bd00d9e299996b2441194c8d6e277be8e7dfa1c91a8fc99cb3": {
+          "channel": "c_3d89d72977dd866eead1401f",
+          "name": "无畏契约",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "bbe87c323c600a161768e7086e66a4d06de32c8c8e77e0b4051f3b7a7b499480": {
+          "channel": "c_f4f660dd6b8e183090425d68",
+          "name": "奚守鑫台球培训（皮尔力）",
           "tvgId": "",
           "group": "•抖音「游戏」"
         }
