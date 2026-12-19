@@ -39774,6 +39774,90 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/bilibili/30016267",
       "enabled": "true"
+    },
+    "c_6c1e5f1c20d76cfc88f6291d": {
+      "name": "乐事薯片装玫瑰",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/31713140",
+      "enabled": "true"
+    },
+    "c_79ef05347a237c4cc0ed5e38": {
+      "name": "无敌大喵子",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/22689732",
+      "enabled": "true"
+    },
+    "c_688764f35782670ac5a81e46": {
+      "name": "中国福彩",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1749448901",
+      "enabled": "true"
+    },
+    "c_67f946b07601513a6bd21895": {
+      "name": "冰冰🧊",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/95041389821",
+      "enabled": "true"
+    },
+    "c_14c5ec2759ac0bbc8b9bd0f2": {
+      "name": "快乐的大聪明",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/827826356797",
+      "enabled": "true"
+    },
+    "c_dbb01c04d5663c99f6ebc922": {
+      "name": "海盐丸子",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/44483729",
+      "enabled": "true"
+    },
+    "c_6add8dc782031bc0d8a73fd3": {
+      "name": "美晨✈️已落地",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/53407383334",
+      "enabled": "true"
+    },
+    "c_31f3afdc8eed7014e2126937": {
+      "name": "羊羊ou",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/12512098",
+      "enabled": "true"
+    },
+    "c_2b097f108a0988da41b36d88": {
+      "name": "呼叫塔台",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/21241940892",
+      "enabled": "true"
+    },
+    "c_da878624c4cbacee35040deb": {
+      "name": "左左右（三角洲单三盾）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/90583138885",
+      "enabled": "true"
+    },
+    "c_219359fefff7fb88ea03ed12": {
+      "name": "도란도라아안",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/choi15778",
+      "enabled": "true"
+    },
+    "c_b4886c3d2ee20092d4e84d51": {
+      "name": "点点",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/50949301048",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60256,8 +60340,8 @@
       }
     },
     "yang-network": {
-      "sha256": "4d441237cf4f55fcb09a7e95d553895e78c23ea765fd330eac35359f84147906",
-      "routes": 527,
+      "sha256": "44eb1f60a37c71bb4370b641411d7f0381581c418be63ae77ecf6b2269ccfe67",
+      "routes": 798,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78102,6 +78186,114 @@
           "name": "奚守鑫台球培训（皮尔力）",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "7255fe12bd5c92a08682aa93b185f45b9f23d0dd4ed52c3ff34ed56ce6db10d0": {
+          "channel": "c_6c1e5f1c20d76cfc88f6291d",
+          "name": "乐事薯片装玫瑰",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "f38fe2435141101c514962df9bdb5625dd2ae0a3f349fbe93b84bc7befb7e148": {
+          "channel": "c_79ef05347a237c4cc0ed5e38",
+          "name": "无敌大喵子",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "ac4409a6d20523eaa8b1963ed9c082caf712d5b699065f323b4084aa6f75fee0": {
+          "channel": "c_fd2a6d790024cb885862cebb",
+          "name": "Zkaaai",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "95cd935e940908668118b205b5b2da4a2dfebf045a883d02c486355142ec6c34": {
+          "channel": "c_688764f35782670ac5a81e46",
+          "name": "中国福彩",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "ac5ab8353be73998fe92930be3e171f26ac575d5f392a9a3684491af9501be72": {
+          "channel": "c_67f946b07601513a6bd21895",
+          "name": "冰冰🧊",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "cea804eca75d6428aa37833a7103e080239450677774f4896605d1ec2a6c922e": {
+          "channel": "c_f6564ab792b61044b40d62e6",
+          "name": "小浣熊（23号年终比赛版）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "5c84d3ff7e2bdcfe6f8d1b41e44503818592b4a0d64e6d570f04c8c27855af9f": {
+          "channel": "c_14c5ec2759ac0bbc8b9bd0f2",
+          "name": "快乐的大聪明",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "9ff0ae75542c027efe1ed5683bf5741a4e3da787e0e8399f6858381a45809974": {
+          "channel": "c_dbb01c04d5663c99f6ebc922",
+          "name": "海盐丸子",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "5b047fea9b3c064cfa5147e60f4856c090dca2e498560a20ce9085f9009a97f9": {
+          "channel": "c_6add8dc782031bc0d8a73fd3",
+          "name": "美晨✈️已落地",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "60eb845fac74dbfce289e4d8138b91f779ad5ced58025ec34108b70979c2d6f6": {
+          "channel": "c_a3e684b7c1fe25cac0387a85",
+          "name": "饭書書(12.17🎂）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "70cb96d2d25c009ceab0daa825c1aceda2de5e6888811e2a0c8aaea9a654bc31": {
+          "channel": "c_31f3afdc8eed7014e2126937",
+          "name": "羊羊ou",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "44ead3ca63d1cc4fc0e80884ce66cc21afd1d529f5ac1ffa66450b16764dccc9": {
+          "channel": "c_da794c4faa90a36c6379cfa0",
+          "name": "천혜향♥",
+          "tvgId": "",
+          "group": "•SOOP「娱乐」"
+        },
+        "903741e09bf631b45c24ba1c55fc475ecbad4bd868bd89cb1d636d2873b08b95": {
+          "channel": "c_2b097f108a0988da41b36d88",
+          "name": "呼叫塔台",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "ef93cecf61081028d260c952d77476d2810dfab14e78d91743af024e11ca5a6e": {
+          "channel": "c_0f2ca3881c8027b73f0bbad9",
+          "name": "女流66",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "e753a5766f88358154bc1b7b3fd0b97e81935c1a3f921c650382730af3735968": {
+          "channel": "c_da878624c4cbacee35040deb",
+          "name": "左左右（三角洲单三盾）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "bce72868839bd1f9ba4895eb235899c36749ae49f97a7e5fc8715b5141fa8d4b": {
+          "channel": "c_de87b84e9a893e6a6b7c5e32",
+          "name": "王者荣耀南瓜（麻瓜天团）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "0c52d71572f80f98de12f769cebaa11dfa6a6f494385d64ea0c8f51e2dc553fe": {
+          "channel": "c_219359fefff7fb88ea03ed12",
+          "name": "도란도라아안",
+          "tvgId": "",
+          "group": "•SOOP「游戏」"
+        },
+        "087d8a451611bf7659c941e2778864d34ffa2f62a33e980f8a288d045695ced5": {
+          "channel": "c_b4886c3d2ee20092d4e84d51",
+          "name": "点点",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
