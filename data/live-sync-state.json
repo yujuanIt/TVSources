@@ -39865,6 +39865,27 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/bilibili/24565286",
       "enabled": "true"
+    },
+    "c_14444bbebd6139d41c915fbf": {
+      "name": "你美式吧",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/56363585039",
+      "enabled": "true"
+    },
+    "c_fd57880224a69e0aa56e97ce": {
+      "name": "🇲🇾Menico星言YMR",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/65764187926",
+      "enabled": "true"
+    },
+    "c_5be4743259bfe6e4b08268f7": {
+      "name": "청순이",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/leeagi",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60347,8 +60368,8 @@
       }
     },
     "yang-network": {
-      "sha256": "485da37760d752835204e739dd566b3874a86e18a729e929921d92470fd4f94e",
-      "routes": 381,
+      "sha256": "31fa5924ce523f810cb5728302aa80c7f6c75ee719fb72f937d6afc18a480e33",
+      "routes": 529,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78313,6 +78334,24 @@
           "name": "地上足球888",
           "tvgId": "",
           "group": "•哔哩「其他」"
+        },
+        "e4727166c6facdc1cec876b74c1c4f63d24b4c76a92b5996cf448acf996a6ea1": {
+          "channel": "c_14444bbebd6139d41c915fbf",
+          "name": "你美式吧",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "e0c1d407f81e7841e376f43e59f5effa2d8aeb41dd29bff2280f54aecde2445a": {
+          "channel": "c_fd57880224a69e0aa56e97ce",
+          "name": "🇲🇾Menico星言YMR",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "07e4e9cc4c52f9b9b086a803f92ba0dde82f7db93d4beadd2126125e3d63de35": {
+          "channel": "c_5be4743259bfe6e4b08268f7",
+          "name": "청순이",
+          "tvgId": "",
+          "group": "•SOOP「娱乐」"
         }
       }
     },
