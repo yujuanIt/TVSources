@@ -39886,6 +39886,27 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/soop/leeagi",
       "enabled": "true"
+    },
+    "c_87d2966dd50acd195e2b5549": {
+      "name": "PiG-ib",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/26442170",
+      "enabled": "true"
+    },
+    "c_19934a112bbb3fb8025ace08": {
+      "name": "文轩",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/58341244148",
+      "enabled": "true"
+    },
+    "c_bc84ab00e7180b4488a6d012": {
+      "name": "zettaranc",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/1616",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -55016,7 +55037,7 @@
       }
     },
     "yang-mytv": {
-      "sha256": "8ce0a3095f32a0c81629f7d412c1bd9c4d6c49678a3619a7074d68419b4392c1",
+      "sha256": "5397105b18acee3d0a074e39a3db0ad8d4aed00fd0781a8cf9f58d2622f7b0c7",
       "routes": 92,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
@@ -60368,8 +60389,8 @@
       }
     },
     "yang-network": {
-      "sha256": "31fa5924ce523f810cb5728302aa80c7f6c75ee719fb72f937d6afc18a480e33",
-      "routes": 529,
+      "sha256": "d11f0bf9c9939a664262ff3b14ccd2d0a4b45d6347e7d26485fc4d6efdd95229",
+      "routes": 595,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78352,6 +78373,36 @@
           "name": "청순이",
           "tvgId": "",
           "group": "•SOOP「娱乐」"
+        },
+        "67b68a99a990aed8b9d61949e721deb285290a77bb52db4fe2bc8aef51c5f883": {
+          "channel": "c_87d2966dd50acd195e2b5549",
+          "name": "PiG-ib",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "058811901fb3db9061882695d342441e8f86b513a67a16e823ec0db34296d2cc": {
+          "channel": "c_34b3ccefd609668d3703316f",
+          "name": "就叫小鹿y",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "22d61fb32b2f90812fef92b66501be7a0f37a3ba1865f0636715aaca79a73086": {
+          "channel": "c_1ffe3f66996514f7cfebd6af",
+          "name": "灌注大白菜20号生日会",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "4f9a376adb079fe372a7d5fc3a63f33e25d2544b55668d3131b571b548e4d3e1": {
+          "channel": "c_19934a112bbb3fb8025ace08",
+          "name": "文轩",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "55cdc070047d771255fb21eb466788ea0473b587227a19c10880db6692a1a44f": {
+          "channel": "c_bc84ab00e7180b4488a6d012",
+          "name": "zettaranc",
+          "tvgId": "",
+          "group": "•哔哩「其他」"
         }
       }
     },
