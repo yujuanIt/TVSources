@@ -59,6 +59,19 @@ def config():
 
 
 class Sports88Tests(unittest.TestCase):
+    def test_public_88player_validates_video_and_preserves_signature(self):
+        from urllib.parse import quote
+        base = 'https://play.88player.top/m3u8.html?url='
+        good = base + quote(MEDIA, safe='')
+        lines = sports.decode_lines(response([
+            {'url': good, 'shareLock': 1}, {'url': good.replace('.top/', '.top.invalid/')},
+            {'url': base + 'http://127.0.0.1/a.m3u8'}, {'url': good + '&url=other'},
+            {'url': base + 'https://['}, {'url': good}, {'url': good}
+        ]), sports.KANQIU)
+        self.assertEqual([(MEDIA, {'Referer': 'https://play.88player.top/', 'Origin': 'https://play.88player.top',
+                                    'User-Agent': sports.UA})], lines)
+
+
     def test_public_payload_keeps_signed_url_and_wrapper_headers_and_skips_gated_ads(self):
         parsed = sports.decode_lines(response([
             {'url': wrapper(MEDIA), 'name': '高清', 'shareLock': 0},

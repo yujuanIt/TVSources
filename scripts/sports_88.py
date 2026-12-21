@@ -79,8 +79,19 @@ def decode_lines(payload, origin=BASE):
             continue
         value = line['url'].strip()
         headers = {'User-Agent': UA, 'Referer': origin + '/'}
-        u = urlsplit(value)
-        if u.scheme == 'https' and u.netloc == 'cloud.yumixiu768.com' and u.path == '/player/pap.html':
+        try:
+            u = urlsplit(value)
+        except ValueError:
+            continue
+        if u.scheme == 'https' and u.netloc == 'play.88player.top' and u.path == '/m3u8.html' and not u.fragment:
+            # Only accept the public HLS parameter. Never fetch or run the player page.
+            if not u.query.startswith('url=') or '&' in u.query:
+                continue
+            value = parse_qs(u.query).get('url', [''])[0]
+            if len(value) > 16384 or not media(value) or not urlsplit(value).path.lower().endswith('.m3u8'):
+                continue
+            headers = {'User-Agent': UA, 'Referer': 'https://play.88player.top/', 'Origin': 'https://play.88player.top'}
+        elif u.scheme == 'https' and u.netloc == 'cloud.yumixiu768.com' and u.path == '/player/pap.html':
             try:
                 encoded = parse_qs(u.query, strict_parsing=True).get('id', [''])[0]
                 if not encoded or len(encoded) > 16384:
