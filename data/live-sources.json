@@ -75,6 +75,19 @@
       "note": "每半小时读取 NBA 赛程，只加入已返回可验证公开视频线路的比赛；完整成功快照中不再可播的过期赛事自动清理，接口失败保留旧列表。"
     },
     {
+      "id": "88kanqiu-cba",
+      "name": "88看球 · CBA赛事",
+      "url": "https://www.88kanqiu.tw/match/2/live",
+      "format": "88zhibo",
+      "kind": "CBA",
+      "enabled": true,
+      "retireMissing": true,
+      "headers": {
+        "User-Agent": "Mozilla/5.0"
+      },
+      "note": "每半小时独立检查 88看球 CBA 赛程，只收录公开直播清单与视频分片验证通过的比赛。未提供线路的场次不展示，接口失败保留上次结果。"
+    },
+    {
       "id": "88-cba",
       "name": "88直播 · CBA赛事",
       "url": "https://www.88zhibo.tv/match/2/live",
@@ -266,6 +279,7 @@
       "anbola-public",
       "88-sports",
       "88-nba",
+      "88kanqiu-cba",
       "88-cba",
       "yang-favorites",
       "guovin-ipv4",
