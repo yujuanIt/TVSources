@@ -24,6 +24,22 @@
       "searchable": 1
     },
     {
+      "key": "app_dazhong_drama",
+      "name": "大众资源 · 国产剧",
+      "type": 1,
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/from/dzm3u8/t/13/",
+      "enabled": true,
+      "searchable": 1
+    },
+    {
+      "key": "app_diyi",
+      "name": "第一资源 · 仅浏览",
+      "type": 1,
+      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "enabled": true,
+      "searchable": 0
+    },
+    {
       "key": "点我切源",
       "name": "片单┃ <Fix夸父AI瓜子看球>",
       "type": 3,
