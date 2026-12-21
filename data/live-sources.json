@@ -62,6 +62,18 @@
       "note": "只收录 HLS 清单与视频分片验证通过的体育频道；占位、广告与需解锁线路跳过。M3U 保留稳定页面入口，简影TV 播放时实时取得地址，普通 M3U 播放器通常不能直接解析。"
     },
     {
+      "id": "88kanqiu-sports",
+      "name": "88看球 · 体育频道",
+      "url": "https://www.88kanqiu.tw/match/21/live",
+      "format": "88zhibo",
+      "kind": "channels",
+      "enabled": true,
+      "headers": {
+        "User-Agent": "Mozilla/5.0"
+      },
+      "note": "独立检查同站公开线路。仅在清单和视频分片通过验证后加入。"
+    },
+    {
       "id": "88-nba",
       "name": "88直播 · NBA赛事",
       "url": "https://www.88zhibo.tv/match/1/live",
@@ -278,6 +290,7 @@
       "official-ysp",
       "anbola-public",
       "88-sports",
+      "88kanqiu-sports",
       "88-nba",
       "88kanqiu-cba",
       "88-cba",

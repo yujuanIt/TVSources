@@ -147,9 +147,11 @@ CGTN 英语、纪录和阿语频道各保留一条官方公开直播作为同台
 
 ### 体育频道与 NBA / CBA 赛事
 
-`88-sports`、`88-nba`、`88-cba` 在 `data/live-sources.json` 分别登记 [88直播体育频道](https://www.88zhibo.tv/match/21/live)、[NBA](https://www.88zhibo.tv/match/1/live)、[CBA](https://www.88zhibo.tv/match/2/live)。`88kanqiu-cba` 另行同步 [88看球 CBA](https://www.88kanqiu.tw/match/2/live)，两个 CBA 来源分别校验同站线路、保留各自的上次有效结果，均归入「电视直播 → CBA赛事」。`format: "88zhibo"` 配合 `kind: "channels" / "NBA" / "CBA"` 使用，单项 `enabled: false` 暂停该项同步。
+`88-sports`、`88-nba`、`88-cba` 在 `data/live-sources.json` 分别登记 [88直播体育频道](https://www.88zhibo.tv/match/21/live)、[NBA](https://www.88zhibo.tv/match/1/live)、[CBA](https://www.88zhibo.tv/match/2/live)。`88kanqiu-sports` 单独检查 [88看球体育频道](https://www.88kanqiu.tw/match/21/live)，只有清单和视频分片都通过验证的公开线路才会加入。`88kanqiu-cba` 另行同步 [88看球 CBA](https://www.88kanqiu.tw/match/2/live)，两个 CBA 来源分别校验同站线路、保留各自的上次有效结果，均归入「电视直播 → CBA赛事」。`format: "88zhibo"` 配合 `kind: "channels" / "NBA" / "CBA"` 使用，单项 `enabled: false` 暂停该项同步。
 
 [scripts/sports_88.py](scripts/sports_88.py) 读取公开赛程与线路接口，不执行网页 JavaScript。新增条目必须取得有效直播 HLS 清单及 TS / fMP4 视频分片；占位链接、广告、需解锁链接、回放及尚无播放线路的场次跳过。只检查公开线路，不登录或调用付费授权。2026-10-16 体育频道检查中只有纬来体育通过清单与分片验证并新增；CCTV5 / 5+ 已有官方入口，其他占位频道未收录。没有可用赛事时不生成空频道或占位比赛。
+
+两个站点通过验证的同台体育频道按分组和名称归在一起，各自保留来源和请求头。同步时只对明确的频道别名做归一化，如「纬来体育台」归入「纬来体育」。不将其他分组中的同名中转条目加入体育备用线，也不按队名猜测比赛或房间。线路的实际可用性仍受网络和上游限制。
 
 M3U 的「体育」「NBA赛事」「CBA赛事」分组保存稳定的 `/live/<ID>/play` 页面入口、简体显示名、台标及来源备注；不保存会过期的 CDN 签名地址。简视TV 客户端在播放时通过 `SportsLive` 取得实际地址，88看球线路需要支持 `www.88kanqiu.tw` 的客户端，普通播放器不能直接把这些页面当视频播放。客户端短期复用解析结果，失败时换公开线路或重新请求；视频直接连接上游，不需要自行部署转发服务器。源站验证不代表海信电视持续播放已通过。
 

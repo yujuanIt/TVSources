@@ -138,6 +138,38 @@ class Sports88Tests(unittest.TestCase):
         self.assertEqual('CBA赛事', rows[0]['attrs']['group-title'])
         self.assertEqual('https://www.88kanqiu.tw/logo.png', rows[0]['attrs']['tvg-logo'])
 
+    def test_verified_simulcasts_keep_headers_and_do_not_import_unrelated_relays(self):
+        import live_channels
+        def row(group, name, key):
+            return dict(group=group, name=name, urls=[key], headers={'Referer': key},
+                        directives=['#KODIPROP:test=1'], origins={key: [key]})
+
+        name = sports.schedule(listing(date('2026-10-16'), game('3', label='緯來體育台')),
+                               'channels', NOW, sports.KANQIU)[0]['name']
+        rows = [row('体育', name, '88kanqiu-sports'), row('体育', '纬来体育', '88-sports'),
+                row('港澳台', '纬来体育台', 'subscription-notice'), row('港澳台', '纬来体育', 'no-signal'),
+                row('抖音', '纬来体育', 'room'), row('CBA赛事', '纬来体育', 'event')]
+        order = ['88-sports', '88kanqiu-sports']
+        result = live_channels.public_channels(rows, {'mergePolicy': {'sourceOrder': order}})
+        choices = [r for r in result if r['group'] == '体育' and r['name'] == '纬来体育']
+        self.assertEqual(order, [r['headers']['Referer'] for r in choices])
+        self.assertEqual(['#KODIPROP:test=1'], choices[1]['directives'])
+        self.assertEqual(2, sum(r['group'] == '港澳台' for r in result))
+
+    def test_kanqiu_channel_requires_actual_video_and_uses_its_own_origin(self):
+        registry = json.loads((ROOT / 'data/live-sources.json').read_text())
+        entry = next(s for s in registry['sources'] if s['id']=='88kanqiu-sports')
+        def fetch(url, headers, limit, prefix=False):
+            if url == entry['url']: return listing(date('2026-10-16'), game('3', label='纬来体育'))
+            if url == sports.KANQIU + '/live/3/source': return response([{'url': MEDIA}])
+            self.assertEqual(sports.KANQIU + '/', headers['Referer'])
+            if url == MEDIA: return b'#EXTM3U\n#EXTINF:4,\npart.ts'
+            self.assertTrue(prefix)
+            return b'G' + bytes(187) + b'G'
+        self.assertIn(b'https://www.88kanqiu.tw/live/3/play', sports.fetch_playlist(entry, fetch, NOW))
+        with self.assertRaises(ValueError): sports.fetch_playlist(entry, fetch, NOW, lambda *a: False)
+        with self.assertRaises(ValueError): sports.schedule_origin('channels', sports.KANQIU_CBA)
+
     def test_kanqiu_cba_registration_rejects_unlisted_hosts_paths_and_leagues(self):
         for kind, address in [('NBA', sports.KANQIU_CBA), ('CBA', sports.KANQIU + '/match/1/live'),
                               ('CBA', sports.KANQIU_CBA.replace('.tw/', '.tw.example.com/')),

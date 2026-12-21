@@ -30,7 +30,8 @@ PROBE_ERRORS = (OSError, ValueError, HTTPException)
 
 
 def schedule_origin(kind, url):
-    if kind == 'CBA' and url == KANQIU_CBA:
+    if (kind == 'CBA' and url == KANQIU_CBA
+            or kind == 'channels' and url == KANQIU + '/match/21/live'):
         return KANQIU
     if kind in PAGES and url == PAGES[kind]:
         return BASE
@@ -166,7 +167,9 @@ def schedule(payload, kind, now, origin=BASE):
         if kind == 'channels':
             if not label:
                 continue
-            name, group = label, '体育'
+            # Only explicit channel aliases share routes. Never infer a game from team names.
+            name = '纬来体育' if label in ('纬来体育台', '緯來體育台') else label
+            group = '体育'
         else:
             if not label.upper().startswith(kind) or len(teams) < 2:
                 continue
