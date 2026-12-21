@@ -39907,6 +39907,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/bilibili/1616",
       "enabled": "true"
+    },
+    "c_b80ef091413e20dc57a54c4f": {
+      "name": "荣誉（盼之app）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/130206898427",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60389,8 +60396,8 @@
       }
     },
     "yang-network": {
-      "sha256": "2307af437d07c41593c002e4f15255c935f86a0b9c1f7f9645bc340385e087dd",
-      "routes": 352,
+      "sha256": "9729c969bd2bc4046abd562273862d279b0ddca67685187a37b683ab886fc1e4",
+      "routes": 500,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78403,6 +78410,36 @@
           "name": "zettaranc",
           "tvgId": "",
           "group": "•哔哩「其他」"
+        },
+        "8f969c686700bf09e2f294116343d12db02ba664efffc7fa09c5562bfd86f91d": {
+          "channel": "c_38f0703ef511ff82dc5fc280",
+          "name": "圄囹耋耄说",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "b4bf36027436500dcea99b7f047c8c04896a1156e3d38c09908b4b8dff2bbe49": {
+          "channel": "c_b57db4a5eb5de25e992c6d20",
+          "name": "蹰踟躞蹀",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "3c2ebd934e108720792c49da40591db21ff2db341a89331d9fad7fd0c841d3ab": {
+          "channel": "c_b80ef091413e20dc57a54c4f",
+          "name": "荣誉（盼之app）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "c689d2add0417889ab91f44193cfee4a25d31c2f8d560de3ea70dc40f934b8ab": {
+          "channel": "c_6e0460bc31170d6b150405c0",
+          "name": "小索(螃蟹账号)",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "0a0f81169d3e0eb5779fd93cda42ea8a371b0c6bc5d02234436625701b9f9fb0": {
+          "channel": "c_95916a287a032e4b4232065a",
+          "name": "YY用户",
+          "tvgId": "",
+          "group": "•歪歪「其他」"
         }
       }
     },
@@ -78771,6 +78808,12 @@
           "group": "卫视"
         }
       }
+    },
+    "88kanqiu-cba": {
+      "sha256": "144659b48f342d02b9298907ab32fcf0479ac9c99a0d293c7c2ebf8df313dd12",
+      "routes": 0,
+      "bindings": {},
+      "retired": []
     }
   }
 }
