@@ -186,6 +186,68 @@ class Sports88Tests(unittest.TestCase):
         with self.assertRaises(ValueError): sports.fetch_playlist(source(), broken, NOW)
         with self.assertRaises(ValueError): sports.fetch_playlist(source('channels'), empty, NOW)
 
+    def test_failed_manifest_and_segment_are_not_empty_event_snapshots(self):
+        for stage in ('playlist', 'segment', 'html', 'menu'):
+            def broken(url, headers, limit, prefix=False):
+                if '/match/' in url:
+                    if stage == 'menu': return listing('<li>maintenance</li>')
+                    return listing(date('2026-10-16'), game())
+                if url.endswith('/source'): return response([{'url': MEDIA}])
+                if stage == 'html': return b'<html>temporarily unavailable</html>'
+                if stage == 'playlist' or prefix: raise TimeoutError()
+                return b'#EXTM3U\n#EXTINF:6,\npart.ts'
+            with self.subTest(stage=stage), self.assertRaises(ValueError):
+                sports.fetch_playlist(source(), broken, NOW)
+
+    def test_slow_media_stops_new_requests_and_preserves_the_existing_snapshot(self):
+        from unittest.mock import patch
+        clock = [0]
+        calls = []
+        def slow(url, headers, limit, prefix=False):
+            if '/match/' in url: return listing(date('2026-10-16'), game())
+            if url.endswith('/source'): return response([{'url': MEDIA}, {'url': MEDIA + '&backup=1'}])
+            calls.append(url)
+            clock[0] += 25
+            return b'#EXTM3U\n#EXTINF:5,\npart.ts'
+        with patch.object(sports.time, 'monotonic', side_effect=lambda: clock[0]):
+            with self.assertRaises(ValueError): sports.fetch_playlist(source(), slow, NOW)
+        self.assertEqual([MEDIA], calls)
+
+    def test_partial_snapshot_adds_healthy_games_without_retiring_old_ones(self):
+        def fetch(url, headers, limit, prefix=False):
+            if '/match/' in url: return listing(date('2026-10-16'), game(), game('456', team1='丙队'))
+            return response([{'url': MEDIA if '/123/' in url else MEDIA.replace('live.', 'other.')}])
+        def first(url, headers, limit, prefix=False):
+            if '/match/' in url: return listing(date('2026-10-16'), game())
+            return fetch(url, headers, limit, prefix)
+        initial = sports.fetch_playlist(source(), first, NOW, lambda *args: True)
+        partial = sports.fetch_playlist(source(), fetch, NOW, lambda url, *args: url != MEDIA)
+        before, state, _ = sync.merge('#EXTM3U\n', config(), None, {'sports-nba': initial}, lambda s: s)
+        after, state, report = sync.merge(before, config(), state, {'sports-nba': partial}, lambda s: s)
+        self.assertEqual('partial', report['sources'][0]['status'])
+        self.assertEqual(0, report['retiredEventChannels'])
+        self.assertNotIn('INCOMPLETE-SPORTS', after)
+        self.assertIn('/live/123/play', after)
+        self.assertIn('/live/456/play', after)
+        _, _, report = sync.merge(after, config(), state, {'sports-nba': b'#EXTM3U\n'}, lambda s: s)
+        self.assertEqual(2, report['retiredEventChannels'])
+
+    def test_hls_tries_later_rendition_and_recent_segments_with_original_headers(self):
+        seen = []
+        def fetch(url, headers, limit, prefix=False):
+            seen.append(url)
+            self.assertEqual({'Referer': 'https://example.com/'}, headers)
+            if url == MEDIA:
+                return b'#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=10\nbad.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=20\ngood.m3u8'
+            if url.endswith('bad.m3u8') or url.endswith('gone.ts'): raise TimeoutError()
+            if url.endswith('good.m3u8'):
+                return b'#EXTM3U\n#EXTINF:3,\nold.ts\n#EXTINF:3,\ngone.ts\n#EXTINF:3,\nnew.ts?sign=a%2Bb'
+            self.assertTrue(prefix)
+            return b'G' + bytes(187) + b'G'
+        self.assertTrue(sports.playable(MEDIA, {'Referer': 'https://example.com/'}, fetch))
+        self.assertEqual('https://cdn.example.com/new.ts?sign=a%2Bb', seen[-1])
+        self.assertFalse(any(x.endswith('old.ts') for x in seen))
+
     def test_expired_events_retire_only_their_routes_and_can_return_without_losing_edits(self):
         def fake(url, headers, limit, prefix=False):
             return listing(date('2026-10-16'), game()) if '/match/' in url else response([{'url': MEDIA}])

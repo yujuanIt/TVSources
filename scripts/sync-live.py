@@ -243,7 +243,10 @@ def merge(content, registry, previous, payloads, hans):
         for key in blocked:
             updates.pop(key, None); matched.discard(key)
         missing = {row['attrs']['x-sync-id'] for row in source_rows} - matched
-        retiring = missing - blocked if source.get('retireMissing') else set()
+        incomplete = events and payload.startswith(sports_88.PARTIAL.encode() + b'\n')
+        if incomplete:
+            details['status'] = 'partial'
+        retiring = missing - blocked if source.get('retireMissing') and not incomplete else set()
         report['retainedMissingChannels'] += len(missing - retiring)
         report['retiredEventChannels'] += len(retiring)
         report['updatedChannels'] += len(matched)

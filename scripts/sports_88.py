@@ -7,6 +7,7 @@ import base64
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
+from http.client import HTTPException
 import ipaddress
 import json
 import re
@@ -23,6 +24,9 @@ UA = 'Mozilla/5.0'
 ZONE = ZoneInfo('Asia/Shanghai')
 PAGES = {'channels': BASE + '/match/21/live', 'NBA': BASE + '/match/1/live', 'CBA': BASE + '/match/2/live'}
 WRAPPER = 'https://cloud.yumixiu768.com/player/pap.html'
+# Internal snapshot marker, consumed by sync-live before ordinary M3U publication.
+PARTIAL = '#EXTM3U\n#INCOMPLETE-SPORTS-SNAPSHOT'
+PROBE_ERRORS = (OSError, ValueError, HTTPException)
 
 
 def schedule_origin(kind, url):
@@ -140,13 +144,17 @@ def schedule(payload, kind, now, origin=BASE):
     if not list(tree.root.all('ul', 'list-group')):
         raise ValueError('88直播赛程页面结构变化')
     result, day, seen = [], None, set()
+    dated = False
+    cards = recognized = 0
     for item in tree.root.all('li'):
         classes = item.attrs.get('class', '').split()
         if 'live-list-group-time' in classes:
             match = re.search(r'\b(20\d\d-\d\d-\d\d)\b', item.text())
             day = match[1] if match else None
+            dated |= day is not None
         if 'group-game-item' not in classes:
             continue
+        cards += 1
         links = [a.attrs.get('href', '') for a in item.all('a')]
         entry = next((urljoin(origin, value) for value in links if re.fullmatch(r'/live/[1-9]\d{0,8}/play', value)), None)
         if not entry or entry in seen:
@@ -167,6 +175,7 @@ def schedule(payload, kind, now, origin=BASE):
             if not day or not stamp:
                 raise ValueError('88直播赛事缺少开赛时间')
             start = datetime.fromisoformat(day + 'T' + stamp[1]).replace(tzinfo=ZONE)
+            recognized += 1
             if not now - timedelta(hours=6) < start <= now + timedelta(hours=36):
                 continue
             # Do not show a replay/result entry as a current live event.
@@ -179,6 +188,8 @@ def schedule(payload, kind, now, origin=BASE):
         seen.add(entry)
         if len(result) > 64:
             raise ValueError('88直播候选频道过多')
+    if kind != 'channels' and (not dated or (cards and not recognized)):
+        raise ValueError('赛事页面缺少可识别的赛程，保留上次结果')
     return result
 
 
@@ -217,16 +228,27 @@ def playable(url, headers, fetcher=get, depth=0):
     lines = [line.strip() for line in body.splitlines() if line.strip()]
     if any(line.startswith('#EXT-X-KEY:') and 'METHOD=NONE' not in line for line in lines):
         return False
-    address = next((urljoin(url, line) for line in lines if not line.startswith('#')), None)
-    if not address or not public_http(address):
+    addresses = [urljoin(url, line) for line in lines if not line.startswith('#')]
+    master = any(line.startswith('#EXT-X-STREAM-INF:') for line in lines)
+    if not master and not any(line.startswith('#EXTINF:') for line in lines):
         return False
-    if any(line.startswith('#EXT-X-STREAM-INF:') for line in lines):
-        return playable(address, headers, fetcher, depth + 1)
-    if not any(line.startswith('#EXTINF:') for line in lines):
-        return False
-    prefix = fetcher(address, headers, 8192, prefix=True)
-    return (len(prefix) > 188 and prefix[0] == 0x47 and prefix[188] == 0x47
-            or len(prefix) >= 12 and prefix[4:8] in (b'ftyp', b'moof', b'styp'))
+    # Try alternate renditions and recent segments. The oldest segment may
+    # already have fallen off a short live window by the time we request it.
+    for address in (addresses[:3] if master else addresses[-2:]):
+        if not public_http(address):
+            continue
+        try:
+            if master:
+                if playable(address, headers, fetcher, depth + 1):
+                    return True
+            else:
+                prefix = fetcher(address, headers, 8192, prefix=True)
+                if (len(prefix) > 188 and prefix[0] == 0x47 and prefix[188] == 0x47
+                        or len(prefix) >= 12 and prefix[4:8] in (b'ftyp', b'moof', b'styp')):
+                    return True
+        except PROBE_ERRORS:
+            continue
+    return False
 
 
 def escape(value):
@@ -238,23 +260,40 @@ def fetch_playlist(source, fetcher=get, now=None, verifier=playable):
     origin = schedule_origin(kind, source['url'])
     candidates = schedule(fetcher(source['url'], {}, 2 * 1024 * 1024), kind, now or datetime.now(ZONE), origin)
 
+    # Keep a slow CDN from monopolizing the workflow. Already running requests
+    # retain their own socket timeout; stop starting new ones after the budget.
+    source_deadline = time.monotonic() + 60
+
     def check(item):
+        deadline = min(source_deadline, time.monotonic() + 24)
+
+        def bounded_fetch(*args, **kwargs):
+            if time.monotonic() >= deadline:
+                raise TimeoutError('体育线路验证时间已用完')
+            return fetcher(*args, **kwargs)
+
         page = item['url']
-        # An API/JSON failure fails the whole snapshot, protecting existing events.
-        lines = decode_lines(fetcher(page[:-4] + 'source', {'Referer': page}, 256 * 1024), origin)
+        try:
+            lines = decode_lines(bounded_fetch(page[:-4] + 'source', {'Referer': page}, 256 * 1024), origin)
+        except PROBE_ERRORS:
+            return None, False
+        if not lines:
+            return None, True  # A valid API response explicitly has no public routes.
         for address, headers in lines:
             try:
-                if verifier(address, headers, fetcher):
-                    return item
-            except (OSError, ValueError, UnicodeError):
+                if verifier(address, headers, bounded_fetch):
+                    return item, True
+            except PROBE_ERRORS:
                 continue
-        return None
+        return None, False  # A failed CDN probe is not evidence of retirement.
 
     with ThreadPoolExecutor(max_workers=3) as pool:
-        verified = [row for row in pool.map(check, candidates) if row is not None]
-    if kind == 'channels' and not verified:
-        raise ValueError('88直播未取得可验证的体育频道')
-    result = ['#EXTM3U']
+        results = list(pool.map(check, candidates))
+    verified = [item for item, _ in results if item is not None]
+    complete = all(known for _, known in results)
+    if not verified and (kind == 'channels' or not complete):
+        raise ValueError('未取得完整的体育线路验证结果，保留原列表')
+    result = ['#EXTM3U' if complete else PARTIAL]
     prefix = '88kanqiu-' if origin == KANQIU else '88zhibo-'
     for item in verified:
         game_id = urlsplit(item['url']).path.split('/')[2]
