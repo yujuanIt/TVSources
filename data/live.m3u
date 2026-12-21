@@ -4,6 +4,7 @@
 #SOURCE:{"id":"anbola-public","name":"anbola · 公网备用","url":"https://raw.githubusercontent.com/anbola/tvbox/main/lives/public.m3u"}
 #SOURCE:{"id":"88-sports","name":"88直播 · 体育频道","url":"https://www.88zhibo.tv/match/21/live"}
 #SOURCE:{"id":"88-nba","name":"88直播 · NBA赛事","url":"https://www.88zhibo.tv/match/1/live"}
+#SOURCE:{"id":"88kanqiu-cba","name":"88看球 · CBA赛事","url":"https://www.88kanqiu.tw/match/2/live"}
 #SOURCE:{"id":"88-cba","name":"88直播 · CBA赛事","url":"https://www.88zhibo.tv/match/2/live"}
 #SOURCE:{"id":"yang-favorites","name":"居安直播 · 常看","url":"https://live.yang-1989.eu.org/sub/yujuan.m3u"}
 #SOURCE:{"id":"guovin-ipv4","name":"IPTV IPv4 · 综合","url":"https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"}

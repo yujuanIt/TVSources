@@ -106,6 +106,69 @@ class Sports88Tests(unittest.TestCase):
         again, _, _ = sync.merge(first, config(), state, {'sports-nba': payload}, lambda s: s)
         self.assertEqual(first, again)
 
+    def test_kanqiu_cba_uses_only_its_own_schedule_api_and_verified_live_media(self):
+        registry = json.loads((ROOT / 'data/live-sources.json').read_text())
+        sync.builder.validate_live_sources(registry)
+        entry = next(s for s in registry['sources'] if s['id'] == '88kanqiu-cba')
+        self.assertTrue(entry['enabled'] and entry['retireMissing'])
+        self.assertIn(entry['id'], registry['mergePolicy']['sourceOrder'])
+        self.assertEqual('https://www.88kanqiu.tw/match/2/live', entry['url'])
+        game_page = 'https://www.88kanqiu.tw/live/123/play'
+        opened = False
+        def fetch(url, headers, limit, prefix=False):
+            if url == entry['url']:
+                return listing(date('2026-10-16'), game(label='CBA常规赛').replace('https://images.example.com', ''),
+                               game('456', label='CBA季后赛', status='已结束'), game('789', label='NBA常规赛'))
+            if url == 'https://www.88kanqiu.tw/live/123/source':
+                self.assertEqual(game_page, headers['Referer'])
+                return response([{'url': MEDIA, 'shareLock': 0 if opened else 1}])
+            self.assertEqual('https://www.88kanqiu.tw/', headers['Referer'])
+            if url == MEDIA:
+                return b'#EXTM3U\n#EXTINF:3,\npart.ts\n'
+            self.assertEqual('https://cdn.example.com/part.ts', url)
+            self.assertTrue(prefix)
+            return b'G' + bytes(187) + b'G'
+        self.assertEqual(b'#EXTM3U\n', sports.fetch_playlist(entry, fetch, NOW))
+        opened = True
+        payload = sports.fetch_playlist(entry, fetch, NOW)
+        self.assertNotIn(b'sign=', payload)
+        _, rows = sync.parse(payload.decode())
+        self.assertEqual([game_page], [r['url'] for r in rows])
+        self.assertEqual('88kanqiu-123', rows[0]['attrs']['tvg-id'])
+        self.assertEqual('CBA赛事', rows[0]['attrs']['group-title'])
+        self.assertEqual('https://www.88kanqiu.tw/logo.png', rows[0]['attrs']['tvg-logo'])
+
+    def test_kanqiu_cba_registration_rejects_unlisted_hosts_paths_and_leagues(self):
+        for kind, address in [('NBA', sports.KANQIU_CBA), ('CBA', sports.KANQIU + '/match/1/live'),
+                              ('CBA', sports.KANQIU_CBA.replace('.tw/', '.tw.example.com/')),
+                              ('CBA', sports.KANQIU_CBA + '?route=1'), ('CBA', sports.KANQIU_CBA.replace('https:', 'http:'))]:
+            data = config()
+            entry = data['sources'][0]
+            entry.update(kind=kind, url=address)
+            with self.assertRaises(ValueError):
+                sync.builder.validate_live_sources(data)
+            with self.assertRaises(ValueError):
+                sports.fetch_playlist(entry, lambda *args: self.fail('unregistered host requested'), NOW)
+
+    def test_same_cba_number_keeps_independent_origins_during_failure_and_retirement(self):
+        data = config()
+        legacy = source('CBA')
+        extra = dict(legacy, id='88kanqiu-cba', name='88看球', url=sports.KANQIU_CBA)
+        data['sources'] = [extra, legacy]
+        data['mergePolicy']['sourceOrder'] = [extra['id'], legacy['id']]
+        def fetch(url, headers, limit, prefix=False):
+            return listing(date('2026-10-16'), game(label='CBA常规赛')) if '/match/' in url else response([{'url': MEDIA}])
+        snapshots = {s['id']: sports.fetch_playlist(s, fetch, NOW, lambda *args: True) for s in data['sources']}
+        first, state, _ = sync.merge('#EXTM3U\n', data, None, snapshots, lambda s: s)
+        new_url = 'https://www.88kanqiu.tw/live/123/play'
+        old_url = 'https://www.88zhibo.tv/live/123/play'
+        self.assertEqual({new_url, old_url}, {row['url'] for row in sync.parse(first)[1]})
+        # No payload for 88看球 means its connection failed. Only the other source retired.
+        kept, state, _ = sync.merge(first, data, state, {legacy['id']: b'#EXTM3U\n'}, lambda s: s)
+        self.assertEqual([new_url], [row['url'] for row in sync.parse(kept)[1]])
+        swapped, _, _ = sync.merge(kept, data, state, {legacy['id']: snapshots[legacy['id']], extra['id']: b'#EXTM3U\n'}, lambda s: s)
+        self.assertEqual([old_url], [row['url'] for row in sync.parse(swapped)[1]])
+
     def test_hls_rejects_html_replay_encrypted_private_and_invalid_segment(self):
         for manifest in [b'<html>denied</html>', b'#EXTM3U\n#EXT-X-ENDLIST\n',
                          b'#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI="key"\n#EXTINF:6,\nsegment.ts',

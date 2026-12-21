@@ -1,4 +1,4 @@
-"""Read 88zhibo's public schedules/line API without executing remote JavaScript.
+"""Read 88直播 and 88看球 public schedules/line APIs without executing remote JavaScript.
 
 Publish stable /live/<id>/play entries for the Android resolver, never expiring CDN
 tickets. A new entry must pass both an HLS playlist and a media-prefix check.
@@ -17,10 +17,20 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 BASE = 'https://www.88zhibo.tv'
+KANQIU = 'https://www.88kanqiu.tw'
+KANQIU_CBA = KANQIU + '/match/2/live'
 UA = 'Mozilla/5.0'
 ZONE = ZoneInfo('Asia/Shanghai')
 PAGES = {'channels': BASE + '/match/21/live', 'NBA': BASE + '/match/1/live', 'CBA': BASE + '/match/2/live'}
 WRAPPER = 'https://cloud.yumixiu768.com/player/pap.html'
+
+
+def schedule_origin(kind, url):
+    if kind == 'CBA' and url == KANQIU_CBA:
+        return KANQIU
+    if kind in PAGES and url == PAGES[kind]:
+        return BASE
+    raise ValueError('88直播和88看球仅支持已登记的赛程地址')
 
 
 def public_http(value):
@@ -43,7 +53,7 @@ def media(value):
     return public_http(value) and bool(re.search(r'\.(?:m3u8|mpd|flv|ts)$', urlsplit(value).path, re.I))
 
 
-def decode_lines(payload):
+def decode_lines(payload, origin=BASE):
     body = json.loads(payload)
     encoded = body.get('data') if isinstance(body, dict) else None
     if not isinstance(encoded, str) or len(encoded) < 12 or len(encoded) > 256 * 1024:
@@ -63,7 +73,7 @@ def decode_lines(payload):
         if not isinstance(line.get('url'), str):
             continue
         value = line['url'].strip()
-        headers = {'User-Agent': UA, 'Referer': BASE + '/'}
+        headers = {'User-Agent': UA, 'Referer': origin + '/'}
         u = urlsplit(value)
         if u.scheme == 'https' and u.netloc == 'cloud.yumixiu768.com' and u.path == '/player/pap.html':
             try:
@@ -123,7 +133,7 @@ class ScheduleParser(HTMLParser):
         self.stack[-1].children.append(value)
 
 
-def schedule(payload, kind, now):
+def schedule(payload, kind, now, origin=BASE):
     if kind not in PAGES:
         raise ValueError('仅支持体育频道、NBA、CBA')
     tree = ScheduleParser(); tree.feed(payload.decode('utf-8-sig'))
@@ -138,7 +148,7 @@ def schedule(payload, kind, now):
         if 'group-game-item' not in classes:
             continue
         links = [a.attrs.get('href', '') for a in item.all('a')]
-        entry = next((urljoin(BASE, value) for value in links if re.fullmatch(r'/live/[1-9]\d{0,8}/play', value)), None)
+        entry = next((urljoin(origin, value) for value in links if re.fullmatch(r'/live/[1-9]\d{0,8}/play', value)), None)
         if not entry or entry in seen:
             continue
         labels = list(item.all(cls='game-type'))
@@ -163,7 +173,7 @@ def schedule(payload, kind, now):
             if any(word in item.text() for word in ('已结束', '已完赛', '比赛结束')):
                 continue
             name, group = start.strftime('%m-%d %H:%M') + ' ' + teams[0] + ' vs ' + teams[1], kind + '赛事'
-        images = [urljoin(BASE, img.attrs.get('data-src', img.attrs.get('src', '')).strip()) for img in item.all('img')]
+        images = [urljoin(origin, img.attrs.get('data-src', img.attrs.get('src', '')).strip()) for img in item.all('img')]
         logo = next((url for url in images if public_http(url) and '/static/img/default' not in urlsplit(url).path), '')
         result.append({'url': entry, 'name': name, 'group': group, 'logo': logo, 'start': start})
         seen.add(entry)
@@ -225,14 +235,13 @@ def escape(value):
 
 def fetch_playlist(source, fetcher=get, now=None, verifier=playable):
     kind = source['kind']
-    if source['url'] != PAGES.get(kind):
-        raise ValueError('88直播赛程地址无效')
-    candidates = schedule(fetcher(source['url'], {}, 2 * 1024 * 1024), kind, now or datetime.now(ZONE))
+    origin = schedule_origin(kind, source['url'])
+    candidates = schedule(fetcher(source['url'], {}, 2 * 1024 * 1024), kind, now or datetime.now(ZONE), origin)
 
     def check(item):
         page = item['url']
         # An API/JSON failure fails the whole snapshot, protecting existing events.
-        lines = decode_lines(fetcher(page[:-4] + 'source', {'Referer': page}, 256 * 1024))
+        lines = decode_lines(fetcher(page[:-4] + 'source', {'Referer': page}, 256 * 1024), origin)
         for address, headers in lines:
             try:
                 if verifier(address, headers, fetcher):
@@ -246,9 +255,10 @@ def fetch_playlist(source, fetcher=get, now=None, verifier=playable):
     if kind == 'channels' and not verified:
         raise ValueError('88直播未取得可验证的体育频道')
     result = ['#EXTM3U']
+    prefix = '88kanqiu-' if origin == KANQIU else '88zhibo-'
     for item in verified:
         game_id = urlsplit(item['url']).path.split('/')[2]
-        attrs = {'tvg-id': '88zhibo-' + game_id, 'tvg-logo': item['logo'], 'group-title': item['group']}
+        attrs = {'tvg-id': prefix + game_id, 'tvg-logo': item['logo'], 'group-title': item['group']}
         if item['start']:
             attrs['x-event-start'] = item['start'].isoformat()
         name = item['name'].replace('\r', ' ').replace('\n', ' ')

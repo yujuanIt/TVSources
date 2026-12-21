@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vod_config
 import live_channels
+import sports_88
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT
@@ -149,9 +150,7 @@ def validate_live_sources(data):
         text(source.get('name'), '上游名称'); url(source.get('url'), '上游地址'); headers(source.get('headers', {}), '上游请求头')
         require(source.get('format') in {'m3u', 'local-m3u', 'tvbox-lives', '88zhibo'}, '上游格式需要 m3u、local-m3u、tvbox-lives 或 88zhibo')
         if source.get('format') == '88zhibo':
-            kind = source.get('kind')
-            pages = {'channels': '21', 'NBA': '1', 'CBA': '2'}
-            require(kind in pages and source['url'] == 'https://www.88zhibo.tv/match/' + pages[kind] + '/live', '88直播仅支持已登记的体育频道、NBA、CBA 页面')
+            sports_88.schedule_origin(source.get('kind'), source['url'])
         if 'retireMissing' in source:
             require(isinstance(source['retireMissing'], bool), 'retireMissing 需要是布尔值')
         if source.get('retireMissing', False):
