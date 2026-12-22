@@ -41,7 +41,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix夸父AI瓜子看球>",
+      "name": "片单┃ <Fix所有>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -9132,7 +9132,7 @@
     "fantaiying": {
       "name": "饭太硬 · 点播与直播",
       "url": "http://www.xn--sss604efuw.net/tv",
-      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/29274aabc93ee5a8d371441eeecc9245.jpg;md5;f78e7f35f6e342f27de9e855799248bd",
       "hosts": [
         "fiizvfck.top=cmcc.vvvv.ee",
         "sub.ottiptv.cc=cmcc.vvvv.ee"

@@ -60396,8 +60396,8 @@
       }
     },
     "yang-network": {
-      "sha256": "227712f81eb89bd4bbba53e8a16c4b0c5a7ea4827dcb1f72357e03241cd85419",
-      "routes": 503,
+      "sha256": "98310ac585a2a3449621ea9d0a6add7162c077dbce5fe644386b2aa7eeffa042",
+      "routes": 421,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
