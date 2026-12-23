@@ -39914,6 +39914,34 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/130206898427",
       "enabled": "true"
+    },
+    "c_bdbd84bbfbdbbf2b6de1b791": {
+      "name": "周星驰--喜剧之王",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/30631741",
+      "enabled": "true"
+    },
+    "c_8e9b5946f973b9094f4e1126": {
+      "name": "TenZ",
+      "group": "Twitch",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/twitch/tenz",
+      "enabled": "true"
+    },
+    "c_1c10b3acfc9eeca27283dcce": {
+      "name": "戏痴小张",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1077760508",
+      "enabled": "true"
+    },
+    "c_4b72729c58382f1b1868a955": {
+      "name": "沈阳莎梦大舞台(铁西店)",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/43601897323",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60396,8 +60424,8 @@
       }
     },
     "yang-network": {
-      "sha256": "98310ac585a2a3449621ea9d0a6add7162c077dbce5fe644386b2aa7eeffa042",
-      "routes": 421,
+      "sha256": "a88d7a1a6fd3efc6d7746d515f3ab4bada6c25ea6b6811d5ab702dc2445830d5",
+      "routes": 506,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78440,6 +78468,36 @@
           "name": "YY用户",
           "tvgId": "",
           "group": "•歪歪「其他」"
+        },
+        "71eba25ca3fd8d2a2735015dee2f275fe820175cab8ec3befd2029831010ddf7": {
+          "channel": "c_dd902cb4f3a4501a6c2c5424",
+          "name": "栩晴（全能王）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "0addba42ee16f2e5157cdd7f19d6df51e6a09e3f240099258899080f4baa407d": {
+          "channel": "c_bdbd84bbfbdbbf2b6de1b791",
+          "name": "周星驰--喜剧之王",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "2ba8d4743cc67cf0bbd7e1be67962bba9e730e646dd13e73a677fe1091a2d499": {
+          "channel": "c_8e9b5946f973b9094f4e1126",
+          "name": "TenZ",
+          "tvgId": "",
+          "group": "•Twitch「游戏」"
+        },
+        "818300737cf73a7c84b89ab49c738a2a8760cef465ed0668b2f2c575e392fe36": {
+          "channel": "c_1c10b3acfc9eeca27283dcce",
+          "name": "戏痴小张",
+          "tvgId": "",
+          "group": "•抖音「其他」"
+        },
+        "548d7208d378a82c9c181e9b0710b114d66ca2fe667deab2204c5586ef800715": {
+          "channel": "c_4b72729c58382f1b1868a955",
+          "name": "沈阳莎梦大舞台(铁西店)",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
