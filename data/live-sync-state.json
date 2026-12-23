@@ -39942,6 +39942,20 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/43601897323",
       "enabled": "true"
+    },
+    "c_f09c67928178fe4c5ebd939a": {
+      "name": "ぽぽちゃんさん",
+      "group": "Twitch",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/twitch/1mariannnn",
+      "enabled": "true"
+    },
+    "c_e20e866ca260d4a2f43c02b5": {
+      "name": "凡尘困",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/9462120",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60424,8 +60438,8 @@
       }
     },
     "yang-network": {
-      "sha256": "a88d7a1a6fd3efc6d7746d515f3ab4bada6c25ea6b6811d5ab702dc2445830d5",
-      "routes": 506,
+      "sha256": "be50936bbb664acdd7fdf665fe56345801612cfb18182605cdd0630b50c40849",
+      "routes": 459,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78498,6 +78512,18 @@
           "name": "沈阳莎梦大舞台(铁西店)",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "c0a8ebf4f35d99eac680d717b6ad7a9bcc4a6879da43c858db3e0a56f72524e6": {
+          "channel": "c_f09c67928178fe4c5ebd939a",
+          "name": "ぽぽちゃんさん",
+          "tvgId": "",
+          "group": "•Twitch「娱乐」"
+        },
+        "ebf89b65d079caae6c0eeb8202fe01cfde35434eadfa38e07c2a5c79efd766e9": {
+          "channel": "c_e20e866ca260d4a2f43c02b5",
+          "name": "凡尘困",
+          "tvgId": "",
+          "group": "•斗鱼「游戏」"
         }
       }
     },
