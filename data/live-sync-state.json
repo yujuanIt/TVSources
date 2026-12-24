@@ -39963,6 +39963,27 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/9847",
       "enabled": "true"
+    },
+    "c_bb7e479a5e02b6e404e22286": {
+      "name": "名字不错技差",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/14676805",
+      "enabled": "true"
+    },
+    "c_09a56ad953ec64ad852c936e": {
+      "name": "小铭悦✨",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/93945420960",
+      "enabled": "true"
+    },
+    "c_184536dacab4fcbd9d027750": {
+      "name": "陈哥1",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/404",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60445,8 +60466,8 @@
       }
     },
     "yang-network": {
-      "sha256": "4c33716c1c13deab2c2842d8d5ba8d79da26d0070a65e7be67902678e85fcfd5",
-      "routes": 319,
+      "sha256": "2da4584c1fc2e5e40750cdb72e6958d1077342ddf1ded3632f69568271e6c98c",
+      "routes": 437,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78549,6 +78570,36 @@
           "name": "过期凉小呆",
           "tvgId": "",
           "group": "•歪歪「娱乐」"
+        },
+        "a0c28abb5dcd37ae1a32d0707573987c018fef8d10beeec2310484c5c1840caf": {
+          "channel": "c_bb7e479a5e02b6e404e22286",
+          "name": "名字不错技差",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "b7ef19210526b45de844ea46378cc4b2f4afc53302d6ceef477637092e0d56a6": {
+          "channel": "c_09a56ad953ec64ad852c936e",
+          "name": "小铭悦✨",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "4f71d9ed1834813ff2fa4163f7aa282740fab3b8da16e9bc94d8033de0ff8ccd": {
+          "channel": "c_f3188a96ceb632e85088fbba",
+          "name": "虎娱小艺",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
+        },
+        "f4acb0319a8554f14d9f55a677766d695fec84db08f728cf84571b45efda94fc": {
+          "channel": "c_184536dacab4fcbd9d027750",
+          "name": "陈哥1",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
+        },
+        "cd97fbf36907118d2602401f95e88d24ac37c93c357081498e8dc9a396d05705": {
+          "channel": "c_10dd7f2e9b6e03815bce4616",
+          "name": "梦幻麻包包（旭旭宝宝传媒）",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
