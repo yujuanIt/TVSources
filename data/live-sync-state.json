@@ -39956,6 +39956,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/9462120",
       "enabled": "true"
+    },
+    "c_61f854ce7b00d780ca4bb679": {
+      "name": "丶干物喵",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/9847",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60438,8 +60445,8 @@
       }
     },
     "yang-network": {
-      "sha256": "be50936bbb664acdd7fdf665fe56345801612cfb18182605cdd0630b50c40849",
-      "routes": 459,
+      "sha256": "4c33716c1c13deab2c2842d8d5ba8d79da26d0070a65e7be67902678e85fcfd5",
+      "routes": 319,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78524,6 +78531,24 @@
           "name": "凡尘困",
           "tvgId": "",
           "group": "•斗鱼「游戏」"
+        },
+        "bff5a92a80c9d6ae8efde36bc349277b75aad02136496218eff2c920f100b5b8": {
+          "channel": "c_61f854ce7b00d780ca4bb679",
+          "name": "丶干物喵",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "e96c16a83ab34f0e6a99fb392a66a47fcfd3c6b07a83a84d8e76b761fbd89433": {
+          "channel": "c_59115837d036b87e7a7f90a2",
+          "name": "금사랑♥",
+          "tvgId": "",
+          "group": "•SOOP「娱乐」"
+        },
+        "504c984b6e3ff6dcecb715e3d8d113d0d998567b4713694320e77b578c25011b": {
+          "channel": "c_1f0de78c88af72d2af1d42bb",
+          "name": "过期凉小呆",
+          "tvgId": "",
+          "group": "•歪歪「娱乐」"
         }
       }
     },
