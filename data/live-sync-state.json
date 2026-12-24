@@ -39984,6 +39984,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/bilibili/404",
       "enabled": "true"
+    },
+    "c_ab74ed71bee1d370d2efb0db": {
+      "name": "蓝音BuBuLine",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/32426326",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60466,8 +60473,8 @@
       }
     },
     "yang-network": {
-      "sha256": "2da4584c1fc2e5e40750cdb72e6958d1077342ddf1ded3632f69568271e6c98c",
-      "routes": 437,
+      "sha256": "f76e82adc16ad3a85ba65c102dcf400d65cd0d773d75b1d461f438cebd66bf06",
+      "routes": 401,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78600,6 +78607,12 @@
           "name": "梦幻麻包包（旭旭宝宝传媒）",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "9bcb8cb16e0efc0a8ebb4cec27ba7fd6dc6f214b43b4375779c2b95a730df3c7": {
+          "channel": "c_ab74ed71bee1d370d2efb0db",
+          "name": "蓝音BuBuLine",
+          "tvgId": "",
+          "group": "•哔哩「游戏」"
         }
       }
     },
