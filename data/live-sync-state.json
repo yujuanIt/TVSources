@@ -39991,6 +39991,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/bilibili/32426326",
       "enabled": "true"
+    },
+    "c_6125d89b758ca184fcb594be": {
+      "name": "강우정♡",
+      "group": "SOOP",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/soop/zxzopo",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60473,8 +60480,8 @@
       }
     },
     "yang-network": {
-      "sha256": "f76e82adc16ad3a85ba65c102dcf400d65cd0d773d75b1d461f438cebd66bf06",
-      "routes": 401,
+      "sha256": "38b3dc762032e16aa06a8c5c5e7669d1e9b1bac7380f07e6edfd9b22022ff268",
+      "routes": 310,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78613,6 +78620,18 @@
           "name": "蓝音BuBuLine",
           "tvgId": "",
           "group": "•哔哩「游戏」"
+        },
+        "ad324dae57982fce25edd45c2aff692436f7ca0d4a30fa40e28bb1007a4cd487": {
+          "channel": "c_5afcb2cba0863bd9e3b9c732",
+          "name": "咩咩京剧🐏（养嗓子版",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "9d5da88286aef4ee8f0ae5842e5d31321d16c4632c74c45c3e8fd683a18f3acf": {
+          "channel": "c_6125d89b758ca184fcb594be",
+          "name": "강우정♡",
+          "tvgId": "",
+          "group": "•SOOP「娱乐」"
         }
       }
     },
