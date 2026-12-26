@@ -12627,15 +12627,6 @@ https://migu.188766.xyz/?migutoken=c6b17aba558cf29b13242b5ae063e5ed&id=%E5%BF%AB
 https://migu.188766.xyz/?migutoken=f4d62cd1f8775b1b837f4232f1051f36&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
 #EXTINF:-1 tvg-id="湖南快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://www.xn--rgv465a.top/tvlogo/快乐垂钓.png" group-title="体育" x-sync-id="c_23f1575bccda0b8f28fb7713" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",快乐垂钓
 https://migu.188766.xyz/?migutoken=396182b2a9b61dca2daded3fc6f62311&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
-#EXTINF:-1 tvg-id="88kanqiu-134707" tvg-logo="https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png" group-title="CBA赛事" x-event-start="2026-12-26T19:35:00+08:00" tvg-name="12-26 19:35 山西汾酒 vs 青岛国信" x-sync-id="c_eb1bed416898359353dd3639" x-source-id="88kanqiu-cba" x-source-name="88看球 · CBA赛事",12-26 19:35 山西汾酒 vs 青岛国信
-#EXTHTTP:{"User-Agent":"Mozilla/5.0"}
-https://www.88kanqiu.tw/live/134707/play
-#EXTINF:-1 tvg-id="88kanqiu-134706" tvg-logo="https://mat1.gtimg.com/sports/CBAlogo/beijing.png" group-title="CBA赛事" x-event-start="2026-12-26T19:35:00+08:00" tvg-name="12-26 19:35 北京北汽 vs 广东东阳光" x-sync-id="c_327d5a3467b5d3567300b47a" x-source-id="88kanqiu-cba" x-source-name="88看球 · CBA赛事",12-26 19:35 北京北汽 vs 广东东阳光
-#EXTHTTP:{"User-Agent":"Mozilla/5.0"}
-https://www.88kanqiu.tw/live/134706/play
-#EXTINF:-1 tvg-id="88kanqiu-134708" tvg-logo="https://mat1.gtimg.com/sports/CBAlogo/jilin.png" group-title="CBA赛事" x-event-start="2026-12-26T19:35:00+08:00" tvg-name="12-26 19:35 吉林九台 vs 北京控股" x-sync-id="c_3e2b465f1f4e87860d4b3df5" x-source-id="88kanqiu-cba" x-source-name="88看球 · CBA赛事",12-26 19:35 吉林九台 vs 北京控股
-#EXTHTTP:{"User-Agent":"Mozilla/5.0"}
-https://www.88kanqiu.tw/live/134708/play
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://iptv.yang-1989.xyz/logo/HBO%20HD.webp" group-title="影视" x-sync-id="c_19070086bb2f37c2f5164bfc" x-source-id="yang-tv,yang-sports" x-source-name="电视 · IPTV / 体育 · 赛事",HBO
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
 https://migu.yang-1989.xyz/comp/5jweng.m3u8

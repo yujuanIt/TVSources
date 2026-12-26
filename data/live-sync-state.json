@@ -79157,8 +79157,8 @@
       }
     },
     "88kanqiu-cba": {
-      "sha256": "cd02c7903b4f3abf08a5e612dd3eabfcdbad6899b6f487903a320cb16359bc68",
-      "routes": 3,
+      "sha256": "144659b48f342d02b9298907ab32fcf0479ac9c99a0d293c7c2ebf8df313dd12",
+      "routes": 0,
       "bindings": {
         "c7c6a26691d4a0d1256ee3f5807d41cdec898d09147901051ec7aa6ad6a34a70": {
           "channel": "c_eb1bed416898359353dd3639",
@@ -79179,7 +79179,11 @@
           "group": "CBA赛事"
         }
       },
-      "retired": []
+      "retired": [
+        "c_327d5a3467b5d3567300b47a",
+        "c_3e2b465f1f4e87860d4b3df5",
+        "c_eb1bed416898359353dd3639"
+      ]
     }
   }
 }
