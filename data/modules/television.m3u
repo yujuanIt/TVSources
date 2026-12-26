@@ -6307,6 +6307,18 @@ https://migu.188766.xyz/?migutoken=c6b17aba558cf29b13242b5ae063e5ed&id=%E5%BF%AB
 https://migu.188766.xyz/?migutoken=f4d62cd1f8775b1b837f4232f1051f36&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
 #EXTINF:-1 tvg-id="湖南快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://www.xn--rgv465a.top/tvlogo/快乐垂钓.png" group-title="体育" x-source-id="guovin-ipv6" x-source-name="IPTV IPv6 · 需要 IPv6 网络",快乐垂钓
 https://migu.188766.xyz/?migutoken=396182b2a9b61dca2daded3fc6f62311&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
+#EXTINF:-1 tvg-id="88kanqiu-134707" tvg-name="12-26 19:35 山西汾酒 vs 青岛国信" tvg-logo="https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png" group-title="CBA赛事" x-source-id="88kanqiu-cba" x-source-name="88看球 · CBA赛事",12-26 19:35 山西汾酒 vs 青岛国信
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTHTTP:{"User-Agent":"Mozilla/5.0"}
+https://www.88kanqiu.tw/live/134707/play
+#EXTINF:-1 tvg-id="88kanqiu-134706" tvg-name="12-26 19:35 北京北汽 vs 广东东阳光" tvg-logo="https://mat1.gtimg.com/sports/CBAlogo/beijing.png" group-title="CBA赛事" x-source-id="88kanqiu-cba" x-source-name="88看球 · CBA赛事",12-26 19:35 北京北汽 vs 广东东阳光
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTHTTP:{"User-Agent":"Mozilla/5.0"}
+https://www.88kanqiu.tw/live/134706/play
+#EXTINF:-1 tvg-id="88kanqiu-134708" tvg-name="12-26 19:35 吉林九台 vs 北京控股" tvg-logo="https://mat1.gtimg.com/sports/CBAlogo/jilin.png" group-title="CBA赛事" x-source-id="88kanqiu-cba" x-source-name="88看球 · CBA赛事",12-26 19:35 吉林九台 vs 北京控股
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTHTTP:{"User-Agent":"Mozilla/5.0"}
+https://www.88kanqiu.tw/live/134708/play
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://iptv.yang-1989.xyz/logo/HBO%20HD.webp" group-title="影视" x-source-id="yang-tv,yang-sports" x-source-name="电视 · IPTV / 体育 · 赛事",HBO
 #EXTVLCOPT:http-user-agent=okhttp/3.8.1
 #EXTHTTP:{"User-Agent":"okhttp/3.8.1"}
