@@ -40054,6 +40054,27 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/1360103855",
       "enabled": "true"
+    },
+    "c_eb1bed416898359353dd3639": {
+      "name": "12-26 19:35 山西汾酒 vs 青岛国信",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-134707",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png",
+      "enabled": "true"
+    },
+    "c_327d5a3467b5d3567300b47a": {
+      "name": "12-26 19:35 北京北汽 vs 广东东阳光",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-134706",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/beijing.png",
+      "enabled": "true"
+    },
+    "c_3e2b465f1f4e87860d4b3df5": {
+      "name": "12-26 19:35 吉林九台 vs 北京控股",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-134708",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/jilin.png",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -79136,9 +79157,28 @@
       }
     },
     "88kanqiu-cba": {
-      "sha256": "144659b48f342d02b9298907ab32fcf0479ac9c99a0d293c7c2ebf8df313dd12",
-      "routes": 0,
-      "bindings": {},
+      "sha256": "cd02c7903b4f3abf08a5e612dd3eabfcdbad6899b6f487903a320cb16359bc68",
+      "routes": 3,
+      "bindings": {
+        "c7c6a26691d4a0d1256ee3f5807d41cdec898d09147901051ec7aa6ad6a34a70": {
+          "channel": "c_eb1bed416898359353dd3639",
+          "name": "12-26 19:35 山西汾酒 vs 青岛国信",
+          "tvgId": "88kanqiu-134707",
+          "group": "CBA赛事"
+        },
+        "8cef09f0f1051154e6b1b113521cbdd0df51c7794c4827c997ce7ed393181c07": {
+          "channel": "c_327d5a3467b5d3567300b47a",
+          "name": "12-26 19:35 北京北汽 vs 广东东阳光",
+          "tvgId": "88kanqiu-134706",
+          "group": "CBA赛事"
+        },
+        "6124b3001968b0e90802dfdc4a60e9750124407f3e4fbe30b2c25a175d8a15fa": {
+          "channel": "c_3e2b465f1f4e87860d4b3df5",
+          "name": "12-26 19:35 吉林九台 vs 北京控股",
+          "tvgId": "88kanqiu-134708",
+          "group": "CBA赛事"
+        }
+      },
       "retired": []
     }
   }
