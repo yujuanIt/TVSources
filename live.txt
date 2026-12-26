@@ -4669,10 +4669,6 @@ TSN 5,https://migu.yang-1989.xyz/sprt/kmvzyc.m3u8
 快乐垂钓,https://migu.188766.xyz/?migutoken=c6b17aba558cf29b13242b5ae063e5ed&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
 快乐垂钓,https://migu.188766.xyz/?migutoken=f4d62cd1f8775b1b837f4232f1051f36&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
 快乐垂钓,https://migu.188766.xyz/?migutoken=396182b2a9b61dca2daded3fc6f62311&id=%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93&type=yy
-CBA赛事,#genre#
-12-26 19:35 山西汾酒 vs 青岛国信,https://www.88kanqiu.tw/live/134707/play
-12-26 19:35 北京北汽 vs 广东东阳光,https://www.88kanqiu.tw/live/134706/play
-12-26 19:35 吉林九台 vs 北京控股,https://www.88kanqiu.tw/live/134708/play
 影视,#genre#
 HBO,https://migu.yang-1989.xyz/comp/5jweng.m3u8
 HBO Hits,https://migu.yang-1989.xyz/comp/rt22a3.m3u8

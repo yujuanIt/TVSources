@@ -57177,56 +57177,6 @@
       ]
     },
     {
-      "name": "CBA赛事",
-      "channels": [
-        {
-          "name": "12-26 19:35 山西汾酒 vs 青岛国信",
-          "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png",
-          "urls": [
-            "https://www.88kanqiu.tw/live/134707/play"
-          ],
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          },
-          "origins": {
-            "https://www.88kanqiu.tw/live/134707/play": [
-              "88kanqiu-cba"
-            ]
-          }
-        },
-        {
-          "name": "12-26 19:35 北京北汽 vs 广东东阳光",
-          "logo": "https://mat1.gtimg.com/sports/CBAlogo/beijing.png",
-          "urls": [
-            "https://www.88kanqiu.tw/live/134706/play"
-          ],
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          },
-          "origins": {
-            "https://www.88kanqiu.tw/live/134706/play": [
-              "88kanqiu-cba"
-            ]
-          }
-        },
-        {
-          "name": "12-26 19:35 吉林九台 vs 北京控股",
-          "logo": "https://mat1.gtimg.com/sports/CBAlogo/jilin.png",
-          "urls": [
-            "https://www.88kanqiu.tw/live/134708/play"
-          ],
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          },
-          "origins": {
-            "https://www.88kanqiu.tw/live/134708/play": [
-              "88kanqiu-cba"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "name": "影视",
       "channels": [
         {
