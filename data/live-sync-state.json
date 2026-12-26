@@ -60557,8 +60557,8 @@
       }
     },
     "yang-network": {
-      "sha256": "46075c15563c4855ab5e2ea918c0e6d83baa577ec076daaec65a68232866f78e",
-      "routes": 473,
+      "sha256": "181faaaf4308cb5548131e8ed107d909e410549571470b52fb08dea9584166e1",
+      "routes": 325,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78787,6 +78787,12 @@
           "name": "爱上·浙高速（浙江沪杭甬）",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "20328410934c9849d24045bb69fd14908ba220a8d2d1d34de6d7079877d3d4cd": {
+          "channel": "c_d5c89a080b27da1b3ca1d35f",
+          "name": "憨憨玩手枪(12.28生日)",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
