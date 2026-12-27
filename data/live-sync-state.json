@@ -40089,6 +40089,34 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/1745351095",
       "enabled": "true"
+    },
+    "c_14c1dcead2dcc89393ab85cb": {
+      "name": "12-27 19:35 江苏肯帝亚 vs 广州",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135178",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/jiangsu.png",
+      "enabled": "true"
+    },
+    "c_56b6df67b39953ca9fb4936a": {
+      "name": "12-27 19:35 深圳 vs 南京头排苏酒",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135177",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/tongxi.png",
+      "enabled": "true"
+    },
+    "c_d98bf3b1bda4c301479473af": {
+      "name": "12-27 19:35 上海久事 vs 新疆伊力特",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135176",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanghai.png",
+      "enabled": "true"
+    },
+    "c_d2e3a9a3226ce1bc48823ec9": {
+      "name": "12-27 19:35 浙江稠州金租 vs 宁波町渥",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135001",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/zhejiang.png",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -79201,8 +79229,8 @@
       }
     },
     "88kanqiu-cba": {
-      "sha256": "144659b48f342d02b9298907ab32fcf0479ac9c99a0d293c7c2ebf8df313dd12",
-      "routes": 0,
+      "sha256": "bab462fed7e7032da4099dfeacfc3d6b53666df249240677f8703ced15397971",
+      "routes": 4,
       "bindings": {
         "c7c6a26691d4a0d1256ee3f5807d41cdec898d09147901051ec7aa6ad6a34a70": {
           "channel": "c_eb1bed416898359353dd3639",
@@ -79220,6 +79248,30 @@
           "channel": "c_3e2b465f1f4e87860d4b3df5",
           "name": "12-26 19:35 吉林九台 vs 北京控股",
           "tvgId": "88kanqiu-134708",
+          "group": "CBA赛事"
+        },
+        "e59e02deb792711578b63c561addda9373956105ff549562bbcce7634611fcc2": {
+          "channel": "c_14c1dcead2dcc89393ab85cb",
+          "name": "12-27 19:35 江苏肯帝亚 vs 广州",
+          "tvgId": "88kanqiu-135178",
+          "group": "CBA赛事"
+        },
+        "43646b94625572bb8592e69a0c71df81b06b49190a3f03113e6e16ccc19f91e3": {
+          "channel": "c_56b6df67b39953ca9fb4936a",
+          "name": "12-27 19:35 深圳 vs 南京头排苏酒",
+          "tvgId": "88kanqiu-135177",
+          "group": "CBA赛事"
+        },
+        "421ab69308255735ad1a073b29c9d4fb4c11a35d68af56ba72c1027ded317088": {
+          "channel": "c_d98bf3b1bda4c301479473af",
+          "name": "12-27 19:35 上海久事 vs 新疆伊力特",
+          "tvgId": "88kanqiu-135176",
+          "group": "CBA赛事"
+        },
+        "046f83cdbf841b2ee204347a4efe74f2112625967f5d423787ac2580c1bfa130": {
+          "channel": "c_d2e3a9a3226ce1bc48823ec9",
+          "name": "12-27 19:35 浙江稠州金租 vs 宁波町渥",
+          "tvgId": "88kanqiu-135001",
           "group": "CBA赛事"
         }
       },
