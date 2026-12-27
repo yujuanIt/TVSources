@@ -57203,6 +57203,71 @@
       ]
     },
     {
+      "name": "CBA赛事",
+      "channels": [
+        {
+          "name": "12-27 19:35 江苏肯帝亚 vs 广州",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/jiangsu.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135178/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135178/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        },
+        {
+          "name": "12-27 19:35 深圳 vs 南京头排苏酒",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/tongxi.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135177/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135177/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        },
+        {
+          "name": "12-27 19:35 上海久事 vs 新疆伊力特",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanghai.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135176/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135176/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        },
+        {
+          "name": "12-27 19:35 浙江稠州金租 vs 宁波町渥",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/zhejiang.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135001/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135001/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "影视",
       "channels": [
         {
