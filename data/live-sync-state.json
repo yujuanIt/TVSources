@@ -40075,6 +40075,20 @@
       "tvgId": "88kanqiu-134708",
       "logo": "https://mat1.gtimg.com/sports/CBAlogo/jilin.png",
       "enabled": "true"
+    },
+    "c_6874791a0d0a14142b674cb7": {
+      "name": "一汽红旗·南通卓大4S店【如皋】",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/85147066583",
+      "enabled": "true"
+    },
+    "c_fdfb343d0b9be3274ad742a6": {
+      "name": "豫戏之声",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/1745351095",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60557,8 +60571,8 @@
       }
     },
     "yang-network": {
-      "sha256": "181faaaf4308cb5548131e8ed107d909e410549571470b52fb08dea9584166e1",
-      "routes": 325,
+      "sha256": "e974510cea570b9f297118e6d24b7aedbd8408564b90ab678414bd52258f5059",
+      "routes": 438,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78793,6 +78807,30 @@
           "name": "憨憨玩手枪(12.28生日)",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "b5fc95b72feb7b5c701796e60d7fa9ec1b08aae95fb3db141d1b2da26a357af7": {
+          "channel": "c_6874791a0d0a14142b674cb7",
+          "name": "一汽红旗·南通卓大4S店【如皋】",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "e8c206109ba0c71ba32f7cf9b5df0b863c145fd7fe653711106ea4a90149ad26": {
+          "channel": "c_3623c145fedbd631cdb7ef97",
+          "name": "叁公子💦",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "e4674dbe7e6d44d242bc009fea15d9ede6b31bc80b0a6b00dc9143c033ad0c4f": {
+          "channel": "c_fdfb343d0b9be3274ad742a6",
+          "name": "豫戏之声",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "aa709a4ed721c1f47e2fef4eb1674c7393d0e6ebbcfc2bdc9204f965506cd5ba": {
+          "channel": "c_532e0b773c24f8ae7d2b0d3e",
+          "name": "seoi1016",
+          "tvgId": "",
+          "group": "•Twitch「娱乐」"
         }
       }
     },
