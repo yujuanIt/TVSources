@@ -40117,6 +40117,209 @@
       "tvgId": "88kanqiu-135001",
       "logo": "https://mat1.gtimg.com/sports/CBAlogo/zhejiang.png",
       "enabled": "true"
+    },
+    "c_92b7f3678603aeeff8c8c3c7": {
+      "name": "7师傅",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/17732",
+      "enabled": "true"
+    },
+    "c_f16788af49147e0d2e48f683": {
+      "name": "彼岸心属MADEIN伊藤美优",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/40471",
+      "enabled": "true"
+    },
+    "c_699372d924a22016dd535d8c": {
+      "name": "我们可爱的程程",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/329667",
+      "enabled": "true"
+    },
+    "c_5efa9f6b266a310b68c48f72": {
+      "name": "一川星悬-",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/29465870",
+      "enabled": "true"
+    },
+    "c_37f3272e8616be8b042dd0ff": {
+      "name": "傻妞",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11342426",
+      "enabled": "true"
+    },
+    "c_cc540637e30bdba23e6e3a2b": {
+      "name": "吐槽运动",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11342436",
+      "enabled": "true"
+    },
+    "c_2a0d50c636da7d2a2ef4456d": {
+      "name": "咔咔一顿玩",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/30824456",
+      "enabled": "true"
+    },
+    "c_d10fb3de544a9c01488e1db4": {
+      "name": "埋堆搞搞震",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/23734169",
+      "enabled": "true"
+    },
+    "c_f50ed02c41714525f3f30deb": {
+      "name": "外国人看世界",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/29982626",
+      "enabled": "true"
+    },
+    "c_3db63b6e97cdf1e8c6f0bb83": {
+      "name": "奇幻电影放映厅",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/26355847",
+      "enabled": "true"
+    },
+    "c_1fbcc692ebdccd1ab0d0469f": {
+      "name": "感此芳树下",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/651536",
+      "enabled": "true"
+    },
+    "c_4748bf0f429da060a570d596": {
+      "name": "我是一颗小虎牙",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/24314158",
+      "enabled": "true"
+    },
+    "c_69fcfd5ce37a866237eca197": {
+      "name": "无花果不结果",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/30080228",
+      "enabled": "true"
+    },
+    "c_99bbe0cb08a2859ee5fd0ac3": {
+      "name": "柔式解压",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/30764819",
+      "enabled": "true"
+    },
+    "c_ab2619e1bccd68bd103c5a93": {
+      "name": "河水汝相对",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/29982610",
+      "enabled": "true"
+    },
+    "c_382db9171b4521ab451c04fd": {
+      "name": "泉上老见示",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/29982664",
+      "enabled": "true"
+    },
+    "c_912429f76e5889705e0ec50b": {
+      "name": "活泼有趣的熊猫",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/29982632",
+      "enabled": "true"
+    },
+    "c_58889a9ca2fcf586ef451f32": {
+      "name": "港剧日记",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/23903130",
+      "enabled": "true"
+    },
+    "c_bff5a0814a93635f476cb9c9": {
+      "name": "王纪超人",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/21059551",
+      "enabled": "true"
+    },
+    "c_6554540f789e1faff2fe3768": {
+      "name": "玩大变成光",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/21059608",
+      "enabled": "true"
+    },
+    "c_b5d2209afbc7709440267d59": {
+      "name": "白菘无人省",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/26355864",
+      "enabled": "true"
+    },
+    "c_2db3dc03c1b52d3d21958b27": {
+      "name": "羞涩的茄子",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11336590",
+      "enabled": "true"
+    },
+    "c_b3787423b6dc7a7802c5e2e9": {
+      "name": "萌新司机",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11352881",
+      "enabled": "true"
+    },
+    "c_1fd7da795ab1526a0a659d29": {
+      "name": "西塘美景",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/29465893",
+      "enabled": "true"
+    },
+    "c_c57cb8ba375d9a7a14fe3cd7": {
+      "name": "越式酥麻",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/30764822",
+      "enabled": "true"
+    },
+    "c_6f89fcb2e4f4621ba51e04a6": {
+      "name": "车老板呢",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/30765311",
+      "enabled": "true"
+    },
+    "c_0812b33f58a6775164218fb8": {
+      "name": "乡8佬",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11352920",
+      "enabled": "true"
+    },
+    "c_43c0cfcaf6b164deecbd8dbb": {
+      "name": "鱼塘塘主张年年",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/11342384",
+      "enabled": "true"
+    },
+    "c_b718963c3e85a5dfaf62e5e0": {
+      "name": "你的瑜伽女孩",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/10205199",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60599,8 +60802,8 @@
       }
     },
     "yang-network": {
-      "sha256": "e974510cea570b9f297118e6d24b7aedbd8408564b90ab678414bd52258f5059",
-      "routes": 438,
+      "sha256": "711815b295f3c20907a69710b27cbc4e6aeb2f34f263d682f633bc35305b67fd",
+      "routes": 493,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -78859,6 +79062,180 @@
           "name": "seoi1016",
           "tvgId": "",
           "group": "•Twitch「娱乐」"
+        },
+        "7ebe3e8a9530daf303f1742116e1981f911366627130d205cf7c934ed5c3b70b": {
+          "channel": "c_92b7f3678603aeeff8c8c3c7",
+          "name": "7师傅",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "e1e272f518f4731568508fbb443cdf8cc34d8f233a7907e95cc12e53d93fbee3": {
+          "channel": "c_f16788af49147e0d2e48f683",
+          "name": "彼岸心属MADEIN伊藤美优",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "a1defd53e760d43293cda08fc7034df929861bba31f66ff22bf425b15506796c": {
+          "channel": "c_699372d924a22016dd535d8c",
+          "name": "我们可爱的程程",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "2f0ecb69748db6bc63908be98d4af5ba6ef0bcf7c0116e0b16729361dcb3808d": {
+          "channel": "c_5efa9f6b266a310b68c48f72",
+          "name": "一川星悬-",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "ac3df06a4f44772f63c219f899289c7e99435b71d2a9d555ac4e835aa7c62a6d": {
+          "channel": "c_37f3272e8616be8b042dd0ff",
+          "name": "傻妞",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "d264c8f54dcd8e8da4111c98421f14e1a1b0ff8999bbe2346c589d84b369b391": {
+          "channel": "c_cc540637e30bdba23e6e3a2b",
+          "name": "吐槽运动",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "552710b64eaa3bbfc23fe3143ac5d77e0678bfebbbd3414252e3cdd3c87db321": {
+          "channel": "c_2a0d50c636da7d2a2ef4456d",
+          "name": "咔咔一顿玩",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "ef9c510833e4a2c3139b5a3e87440831dbf450da48598c119f97b6720e7949e6": {
+          "channel": "c_d10fb3de544a9c01488e1db4",
+          "name": "埋堆搞搞震",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "9763e2346fe046c84f47306903737e564465e7137d32994dc97af1fe2afc06bb": {
+          "channel": "c_f50ed02c41714525f3f30deb",
+          "name": "外国人看世界",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "2156890c7120e8459be57e984c3e3ddfbdba1a58fc0ed53b623044ed00ec5541": {
+          "channel": "c_3db63b6e97cdf1e8c6f0bb83",
+          "name": "奇幻电影放映厅",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "5bcaa0fd9c746e47fce4c229bb6a0ec10f59b36a9cb764cadcf41d1c4faea471": {
+          "channel": "c_1fbcc692ebdccd1ab0d0469f",
+          "name": "感此芳树下",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "a3d46ca50bc6f0f70d2c78255d790c51178e03744fa6d877921a709faac5da86": {
+          "channel": "c_4748bf0f429da060a570d596",
+          "name": "我是一颗小虎牙",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "06dccef2ad8291bdcce75139c369e04bdb9a27e020456f62f3c00842bf1740be": {
+          "channel": "c_69fcfd5ce37a866237eca197",
+          "name": "无花果不结果",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "69db8fff6da8ad5936ced3695472f1344122860c46786abe51e388bdb2f0c73f": {
+          "channel": "c_99bbe0cb08a2859ee5fd0ac3",
+          "name": "柔式解压",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "21b15ad81c2c5dfaa34d4858b6f0b8c5ce4a01d470138214b739eae3db5f8722": {
+          "channel": "c_ab2619e1bccd68bd103c5a93",
+          "name": "河水汝相对",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "91ab6bdc3d0192619b91d2e3b07bb3290474e18b08499115fee41c0ab9d7153c": {
+          "channel": "c_382db9171b4521ab451c04fd",
+          "name": "泉上老见示",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "48222ac1c4e3d6189a96466965d797c2ee42d56a4eed621e0beedf07002080f2": {
+          "channel": "c_912429f76e5889705e0ec50b",
+          "name": "活泼有趣的熊猫",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "aab0ae8014737f2938b4f12cbf88f1cc6ae858706d6d1c23493938a9c1527b0e": {
+          "channel": "c_58889a9ca2fcf586ef451f32",
+          "name": "港剧日记",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "f93122cbe5242a17e12cfe2a75ea04f6402380d280cef47ceabbeeef1ea1e032": {
+          "channel": "c_bff5a0814a93635f476cb9c9",
+          "name": "王纪超人",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "7c62ffcdcf19eee66b056870183a6557a0711ace22ff4df7313f34672efc4b8d": {
+          "channel": "c_6554540f789e1faff2fe3768",
+          "name": "玩大变成光",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "364c4a9a8091dab38d0ff6e02e989be86325ef8563c18e096314386e104c1dfa": {
+          "channel": "c_b5d2209afbc7709440267d59",
+          "name": "白菘无人省",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "8ba6024f99e7cb7a844c4b3b512daf7e392e8972621319def776cb3689c4a6cd": {
+          "channel": "c_2db3dc03c1b52d3d21958b27",
+          "name": "羞涩的茄子",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "c277be04bc94b5522b1459744cfec1c76aa4f3a377dbd45b83d7cd44c2e3ab75": {
+          "channel": "c_b3787423b6dc7a7802c5e2e9",
+          "name": "萌新司机",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "b3afa325ba4066452c8059fcdd80e234904c7bab572723c2d58abfe620ad3ebf": {
+          "channel": "c_1fd7da795ab1526a0a659d29",
+          "name": "西塘美景",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "858f9d6c0dcc501bc8fa377c1506806861edbf06da7ac3ca2859c548463bb332": {
+          "channel": "c_c57cb8ba375d9a7a14fe3cd7",
+          "name": "越式酥麻",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "3ce7639434bcea7d394693a9ad148b9f289f54bfd1426fcaf437d408340ec69f": {
+          "channel": "c_6f89fcb2e4f4621ba51e04a6",
+          "name": "车老板呢",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "0205f23512d8bcbdb3198d13b55b93f337723c70cf705f9226aa65025c32e743": {
+          "channel": "c_0812b33f58a6775164218fb8",
+          "name": "鄉8佬",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "d339307f72a9f87ddd184e17226913e65f30551d6854f0a4627c286cb7f12d7a": {
+          "channel": "c_43c0cfcaf6b164deecbd8dbb",
+          "name": "鱼塘塘主张年年",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "1dbe46c42a866d4d2a6e924cba4f3afb1ae02ead78cb9803bf7ebf0db41c2c53": {
+          "channel": "c_b718963c3e85a5dfaf62e5e0",
+          "name": "你的瑜伽女孩",
+          "tvgId": "",
+          "group": "•斗鱼「其他」"
         }
       }
     },
