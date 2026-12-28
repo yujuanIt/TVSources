@@ -40341,6 +40341,20 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/2073",
       "enabled": "true"
+    },
+    "c_4c23e0bd7f6ecae692e49318": {
+      "name": "夏乔恩Q-Q",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/253896",
+      "enabled": "true"
+    },
+    "c_9d8ce4d7150cae578626cc1b": {
+      "name": "小猪佩奇世界大冒险",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/25243980",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60823,8 +60837,8 @@
       }
     },
     "yang-network": {
-      "sha256": "96407420a5f1ba0425f0042d9c9c92f0fb9c1169791d8f2c9f2cac82272b8b18",
-      "routes": 468,
+      "sha256": "aa044b23f5566a1ca9cfea12a04b60f38042b686ff850fbd23ea19976b43adc3",
+      "routes": 343,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79287,6 +79301,24 @@
           "name": "创艺 乔乔呀",
           "tvgId": "",
           "group": "•歪歪「游戏」"
+        },
+        "f33dd0f3b1cdd955806ba30853328bcb1939279abc479a1558d463b94a749d6f": {
+          "channel": "c_9ef4fb4798276c4f5ebf1fe3",
+          "name": "胖胖✈️☁️(12.30生日庆🎂)",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "6ae6cf20018cf45086a0d4fc78b3ad631dc94da4116e31fc76a2916c527696f8": {
+          "channel": "c_4c23e0bd7f6ecae692e49318",
+          "name": "夏乔恩Q-Q",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "27c8d8181255e0b59b5a8bebc11db16954d3d1a859afad2fb10c661e27035f07": {
+          "channel": "c_9d8ce4d7150cae578626cc1b",
+          "name": "小猪佩奇世界大冒险",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
         }
       }
     },
