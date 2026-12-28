@@ -40334,6 +40334,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/9388931",
       "enabled": "true"
+    },
+    "c_04063acd9fed660b74f45a28": {
+      "name": "傲天皇妃sama",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/2073",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60816,8 +60823,8 @@
       }
     },
     "yang-network": {
-      "sha256": "e6c3c76b086847c3efa034f9c017cd4bc504494ba45ad69396373fc727d96ae3",
-      "routes": 347,
+      "sha256": "96407420a5f1ba0425f0042d9c9c92f0fb9c1169791d8f2c9f2cac82272b8b18",
+      "routes": 468,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79268,6 +79275,18 @@
           "name": "小宇有氧减脂塑形（29号百年堂阿胶专场）",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "c5298c34456666e9accf08f42b3e7c2af77d7ab0c7174acc76916c79da7776d4": {
+          "channel": "c_04063acd9fed660b74f45a28",
+          "name": "傲天皇妃sama",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "f3816d7b0b8cc2ee869d11438731bc593e77dc9e48bc4c98548e6a3f235ac1bc": {
+          "channel": "c_58c7ec584308c7d70747a0c0",
+          "name": "创艺 乔乔呀",
+          "tvgId": "",
+          "group": "•歪歪「游戏」"
         }
       }
     },
