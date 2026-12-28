@@ -40320,6 +40320,20 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyu/10205199",
       "enabled": "true"
+    },
+    "c_391aed8c6c18e5732488fed9": {
+      "name": "一样二职",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/11827530",
+      "enabled": "true"
+    },
+    "c_2a68cd813fb1c14c13329bab": {
+      "name": "热影连连看",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/9388931",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60802,8 +60816,8 @@
       }
     },
     "yang-network": {
-      "sha256": "711815b295f3c20907a69710b27cbc4e6aeb2f34f263d682f633bc35305b67fd",
-      "routes": 493,
+      "sha256": "e6c3c76b086847c3efa034f9c017cd4bc504494ba45ad69396373fc727d96ae3",
+      "routes": 347,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79236,6 +79250,24 @@
           "name": "你的瑜伽女孩",
           "tvgId": "",
           "group": "•斗鱼「其他」"
+        },
+        "87a4d7f78074e94a717ca9eefe8d107e102cb574048d4091b23c29b043e0f976": {
+          "channel": "c_391aed8c6c18e5732488fed9",
+          "name": "一样二职",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "80e8df88d39a8d40a4645581fd500354128891140e8f64435f5e825a5e6bff7a": {
+          "channel": "c_2a68cd813fb1c14c13329bab",
+          "name": "热影连连看",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "967f3153c6d3fabbd81961477704aeeb565712e6882ba248612124903245aedf": {
+          "channel": "c_489337bc2d456b8f80629cc6",
+          "name": "小宇有氧减脂塑形（29号百年堂阿胶专场）",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
