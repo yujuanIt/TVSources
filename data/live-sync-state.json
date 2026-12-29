@@ -60837,8 +60837,8 @@
       }
     },
     "yang-network": {
-      "sha256": "aa044b23f5566a1ca9cfea12a04b60f38042b686ff850fbd23ea19976b43adc3",
-      "routes": 343,
+      "sha256": "9d7ab3a4b95af2d66da7d50fc9f0bf5b38a1f75c4e5331eb893e2f5e47bfe6a4",
+      "routes": 478,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
