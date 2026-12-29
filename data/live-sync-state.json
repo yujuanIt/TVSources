@@ -40355,6 +40355,20 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/huya/25243980",
       "enabled": "true"
+    },
+    "c_4b84e8a394bd79927a3c260d": {
+      "name": "柴胡爱助眠",
+      "group": "B站",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/bilibili/3204403",
+      "enabled": "true"
+    },
+    "c_6afbbcaad1cd336d735e5322": {
+      "name": "达不拉西o",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/657309",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60837,8 +60851,8 @@
       }
     },
     "yang-network": {
-      "sha256": "9d7ab3a4b95af2d66da7d50fc9f0bf5b38a1f75c4e5331eb893e2f5e47bfe6a4",
-      "routes": 478,
+      "sha256": "bbd2b56f1d9abde8386ec87740061f04d5f9727b14af89cd6273602971bfc3c1",
+      "routes": 378,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79317,6 +79331,18 @@
         "27c8d8181255e0b59b5a8bebc11db16954d3d1a859afad2fb10c661e27035f07": {
           "channel": "c_9d8ce4d7150cae578626cc1b",
           "name": "小猪佩奇世界大冒险",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "7689a13cdad72861899680bf5a9961cf1cb15ee8c50f58aac84ee1c5f03157f5": {
+          "channel": "c_4b84e8a394bd79927a3c260d",
+          "name": "柴胡爱助眠",
+          "tvgId": "",
+          "group": "•哔哩「娱乐」"
+        },
+        "19d938865db4d8ff6307c2e0fedcd466c5f49b9a36d5c14395469fcedd8a73dd": {
+          "channel": "c_6afbbcaad1cd336d735e5322",
+          "name": "达不拉西o",
           "tvgId": "",
           "group": "•虎牙「娱乐」"
         }
