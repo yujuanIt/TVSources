@@ -57743,6 +57743,26 @@
       ]
     },
     {
+      "name": "CBA赛事",
+      "channels": [
+        {
+          "name": "12-30 19:35 山西汾酒 vs 北京控股",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135013/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135013/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "影视",
       "channels": [
         {
