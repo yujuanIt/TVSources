@@ -40376,6 +40376,27 @@
       "tvgId": "88kanqiu-135013",
       "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png",
       "enabled": "true"
+    },
+    "c_06b703f28aeb71bc27819a0a": {
+      "name": "苏恩惠本人",
+      "group": "虎牙",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/huya/31425565",
+      "enabled": "true"
+    },
+    "c_e9022e8aa7c338cb9f9de6dd": {
+      "name": "RUST 筒子哥",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/143820790336",
+      "enabled": "true"
+    },
+    "c_6714fa2de039750dde604714": {
+      "name": "凯琪",
+      "group": "Twitch",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/twitch/aphrolin1107",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60858,8 +60879,8 @@
       }
     },
     "yang-network": {
-      "sha256": "93d15a5b8d7d39b94bafa26e1758b4ce518dde4c6935fbb893e50cc51dd4ab46",
-      "routes": 470,
+      "sha256": "0280d3bd8f23a96c142c8a5855b702501c5b0022358050c855c910a297486a05",
+      "routes": 395,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79364,6 +79385,24 @@
           "name": "王者荣耀恨意【盼之app】",
           "tvgId": "",
           "group": "•抖音「游戏」"
+        },
+        "964ad6e2473555efd46f33abba7093bda05a1275ac29456045a155d97c5c15c0": {
+          "channel": "c_06b703f28aeb71bc27819a0a",
+          "name": "苏恩惠本人",
+          "tvgId": "",
+          "group": "•虎牙「娱乐」"
+        },
+        "ea05ace382caff87ebd5d85f15de23d805a90dbb7da6f8a4ed8cdaafb42efc7f": {
+          "channel": "c_e9022e8aa7c338cb9f9de6dd",
+          "name": "RUST 筒子哥",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
+        },
+        "7d60c64da12487a3902d073eba9c2884ac3854de41f3635f04066c5551f5c66c": {
+          "channel": "c_6714fa2de039750dde604714",
+          "name": "凱琪",
+          "tvgId": "",
+          "group": "•Twitch「其他」"
         }
       }
     },
