@@ -40369,6 +40369,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/huya/657309",
       "enabled": "true"
+    },
+    "c_1a874cb0ba04a7665fd4d852": {
+      "name": "12-30 19:35 山西汾酒 vs 北京控股",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135013",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/shanxi18.png",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -79727,8 +79734,8 @@
       }
     },
     "88kanqiu-cba": {
-      "sha256": "144659b48f342d02b9298907ab32fcf0479ac9c99a0d293c7c2ebf8df313dd12",
-      "routes": 0,
+      "sha256": "5b17ecbe55522100425eac03cc70d47db297e2894649de3a34dd2f004b76e27c",
+      "routes": 1,
       "bindings": {
         "c7c6a26691d4a0d1256ee3f5807d41cdec898d09147901051ec7aa6ad6a34a70": {
           "channel": "c_eb1bed416898359353dd3639",
@@ -79770,6 +79777,12 @@
           "channel": "c_d2e3a9a3226ce1bc48823ec9",
           "name": "12-27 19:35 浙江稠州金租 vs 宁波町渥",
           "tvgId": "88kanqiu-135001",
+          "group": "CBA赛事"
+        },
+        "63d6036f785154edee6603585abf2e01958da716980a5da90aaa3dda0a5e49a8": {
+          "channel": "c_1a874cb0ba04a7665fd4d852",
+          "name": "12-30 19:35 山西汾酒 vs 北京控股",
+          "tvgId": "88kanqiu-135013",
           "group": "CBA赛事"
         }
       },
