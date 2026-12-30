@@ -60851,8 +60851,8 @@
       }
     },
     "yang-network": {
-      "sha256": "bbd2b56f1d9abde8386ec87740061f04d5f9727b14af89cd6273602971bfc3c1",
-      "routes": 378,
+      "sha256": "93d15a5b8d7d39b94bafa26e1758b4ce518dde4c6935fbb893e50cc51dd4ab46",
+      "routes": 470,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79345,6 +79345,18 @@
           "name": "达不拉西o",
           "tvgId": "",
           "group": "•虎牙「娱乐」"
+        },
+        "276b20089e7ac39c2705955abcffee2135de12e07b39cd8436519c5739a015ce": {
+          "channel": "c_0a7b0dc06917533213f10a12",
+          "name": "悲伤兔大王👑(12.21生日版)",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "5032123fcc0ebc943cede3020f193cc212688c718ae56426f6fe41b82533bade": {
+          "channel": "c_bf3c865bf300418fe616cfe8",
+          "name": "王者荣耀恨意【盼之app】",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
