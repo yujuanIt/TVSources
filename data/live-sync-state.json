@@ -40397,6 +40397,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/twitch/aphrolin1107",
       "enabled": "true"
+    },
+    "c_6b06fc9a7d979adc9324e964": {
+      "name": "江苏交通",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/28601656535",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60879,8 +60886,8 @@
       }
     },
     "yang-network": {
-      "sha256": "71d906bbf90ef6885a4f08b74290e969fe45a09184a8d64ec4801be9e5e149f9",
-      "routes": 482,
+      "sha256": "21b1805272e14a4001914a2b072d51b340dce6251357eea6d21b5b6089af2c4d",
+      "routes": 436,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79403,6 +79410,12 @@
           "name": "凱琪",
           "tvgId": "",
           "group": "•Twitch「其他」"
+        },
+        "1e1d8d87b4dd8b9839a9bfc0f0791ec439fd6d482531b8fa57716d4ee7f550fb": {
+          "channel": "c_6b06fc9a7d979adc9324e964",
+          "name": "江苏交通",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
