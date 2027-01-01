@@ -40404,6 +40404,13 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/28601656535",
       "enabled": "true"
+    },
+    "c_bee3a9375d66afa3327aa014": {
+      "name": "兜里有糖",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/44473792365",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60886,8 +60893,8 @@
       }
     },
     "yang-network": {
-      "sha256": "21b1805272e14a4001914a2b072d51b340dce6251357eea6d21b5b6089af2c4d",
-      "routes": 436,
+      "sha256": "dc75af369a260d2eaf215e78c05a9f2cb93465e6097f2fffd04cc6dad4d2bbf1",
+      "routes": 528,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79416,6 +79423,30 @@
           "name": "江苏交通",
           "tvgId": "",
           "group": "•抖音「其他」"
+        },
+        "88706026f01d1a2122df39e753e2746ff5355aec3b38709f5d6bb2df4b50a8a5": {
+          "channel": "c_a6ad1b34a024ba960b8c83f2",
+          "name": "⋆｡‧˚ʚ楚然cɞ˚‧｡⋆",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "1b7d430282909b459dbe96aceb55ce036057c72114d4e285b633967aabb6a494": {
+          "channel": "c_3e7212f3d1aaca3e0b132d86",
+          "name": "董阳（7881账号）（偷家兰陵王）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "8ed23b60582a1d799cd14f6f0cbf2756cc51746b68b25dca19590c9cf4e206d7": {
+          "channel": "c_5be4743259bfe6e4b08268f7",
+          "name": "토깽이*",
+          "tvgId": "",
+          "group": "•SOOP「娱乐」"
+        },
+        "7dbd72cd2315c9d37b888ce3a73a6340cd635b3780bdc9ac7196b8a197a67e91": {
+          "channel": "c_bee3a9375d66afa3327aa014",
+          "name": "兜里有糖",
+          "tvgId": "",
+          "group": "•抖音「游戏」"
         }
       }
     },
