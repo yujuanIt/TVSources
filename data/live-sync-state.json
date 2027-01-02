@@ -40446,6 +40446,34 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/53518871948",
       "enabled": "true"
+    },
+    "c_6d907303016f3c4b607a77d9": {
+      "name": "01-02 19:35 广东东阳光 vs 北京控股",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135139",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/guangdong.png",
+      "enabled": "true"
+    },
+    "c_d5082dbd84816079747dd05f": {
+      "name": "01-02 19:35 福建晋江 vs 辽宁本钢",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135141",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/fujian.png",
+      "enabled": "true"
+    },
+    "c_13e820fc9a5468cad6b61bc1": {
+      "name": "01-02 19:35 吉林九台 vs 南京头排苏酒",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135520",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/jilin.png",
+      "enabled": "true"
+    },
+    "c_fe1bb443c5510e4d1f201d9c": {
+      "name": "01-02 19:35 浙江稠州金租 vs 深圳",
+      "group": "CBA赛事",
+      "tvgId": "88kanqiu-135519",
+      "logo": "https://mat1.gtimg.com/sports/CBAlogo/zhejiang.png",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -79888,8 +79916,8 @@
       }
     },
     "88kanqiu-cba": {
-      "sha256": "144659b48f342d02b9298907ab32fcf0479ac9c99a0d293c7c2ebf8df313dd12",
-      "routes": 0,
+      "sha256": "3cae122cdebf824b581accdd90ddc8a07b2671b5e01da4db67d0153f24f51c7b",
+      "routes": 4,
       "bindings": {
         "c7c6a26691d4a0d1256ee3f5807d41cdec898d09147901051ec7aa6ad6a34a70": {
           "channel": "c_eb1bed416898359353dd3639",
@@ -79937,6 +79965,30 @@
           "channel": "c_1a874cb0ba04a7665fd4d852",
           "name": "12-30 19:35 山西汾酒 vs 北京控股",
           "tvgId": "88kanqiu-135013",
+          "group": "CBA赛事"
+        },
+        "52600ecb1a8a5c160d7d512581cd106f7b01e858f44d8f44ca60e213bc7aa1a6": {
+          "channel": "c_6d907303016f3c4b607a77d9",
+          "name": "01-02 19:35 广东东阳光 vs 北京控股",
+          "tvgId": "88kanqiu-135139",
+          "group": "CBA赛事"
+        },
+        "98194273af12609604c9217f3770675d55019b4a51bcac231a2e94b4e53a6523": {
+          "channel": "c_d5082dbd84816079747dd05f",
+          "name": "01-02 19:35 福建晋江 vs 辽宁本钢",
+          "tvgId": "88kanqiu-135141",
+          "group": "CBA赛事"
+        },
+        "1c4d0e69352b7ed29bb75f3eac6dfd1a464f01c48986a2ce17770504ccca418e": {
+          "channel": "c_13e820fc9a5468cad6b61bc1",
+          "name": "01-02 19:35 吉林九台 vs 南京头排苏酒",
+          "tvgId": "88kanqiu-135520",
+          "group": "CBA赛事"
+        },
+        "3db0f77d440180a29598ea6e634166c8fe99f699c287a96b5ba7762438bfd600": {
+          "channel": "c_fe1bb443c5510e4d1f201d9c",
+          "name": "01-02 19:35 浙江稠州金租 vs 深圳",
+          "tvgId": "88kanqiu-135519",
           "group": "CBA赛事"
         }
       },
