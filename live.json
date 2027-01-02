@@ -57882,6 +57882,71 @@
       ]
     },
     {
+      "name": "CBA赛事",
+      "channels": [
+        {
+          "name": "01-02 19:35 广东东阳光 vs 北京控股",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/guangdong.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135139/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135139/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        },
+        {
+          "name": "01-02 19:35 福建晋江 vs 辽宁本钢",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/fujian.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135141/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135141/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        },
+        {
+          "name": "01-02 19:35 吉林九台 vs 南京头排苏酒",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/jilin.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135520/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135520/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        },
+        {
+          "name": "01-02 19:35 浙江稠州金租 vs 深圳",
+          "logo": "https://mat1.gtimg.com/sports/CBAlogo/zhejiang.png",
+          "urls": [
+            "https://www.88kanqiu.tw/live/135519/play"
+          ],
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "origins": {
+            "https://www.88kanqiu.tw/live/135519/play": [
+              "88kanqiu-cba"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "影视",
       "channels": [
         {
