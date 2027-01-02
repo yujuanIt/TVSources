@@ -40418,6 +40418,34 @@
       "tvgId": "",
       "logo": "https://live.yang-1989.eu.org/logo/douyin/97677289492",
       "enabled": "true"
+    },
+    "c_389d7ec9ecdaa16a5882c11e": {
+      "name": "小芙大王（三角洲行动）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/482343360131",
+      "enabled": "true"
+    },
+    "c_82f44afb3d1356a4d496c2ba": {
+      "name": "豪烈（三角洲行动）",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/462783742041",
+      "enabled": "true"
+    },
+    "c_234a1ddb7414beb89f7ef2e5": {
+      "name": "王羽杉abc",
+      "group": "斗鱼",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyu/1010383",
+      "enabled": "true"
+    },
+    "c_1322a2b7772ebb355c81e564": {
+      "name": "途牛机票",
+      "group": "抖音",
+      "tvgId": "",
+      "logo": "https://live.yang-1989.eu.org/logo/douyin/53518871948",
+      "enabled": "true"
     }
   },
   "sources": {
@@ -60900,8 +60928,8 @@
       }
     },
     "yang-network": {
-      "sha256": "8a40c6fd4dedeaa5fb7b269cdd7b0892f867a71056f3e1ad384fb667a109cb22",
-      "routes": 427,
+      "sha256": "a3a9b0d3b4890b0f1059fde61e0851e625936ab1f078b694ed2175afb2d1aa93",
+      "routes": 552,
       "bindings": {
         "3afd8f534d54c312c1ccbc3d4a2bbff2b21c5eb000ad0ed5436165c8a03a7f89": {
           "channel": "c_946ea5084913f07b61dd85f0",
@@ -79466,6 +79494,30 @@
           "name": "燃舞蹈-珊瑚- 你好2027",
           "tvgId": "",
           "group": "•歪歪「娱乐」"
+        },
+        "dc1b0c3ac654d97bf21794c5f6d02be2e9a2cd84c432b157236f678c0733c435": {
+          "channel": "c_389d7ec9ecdaa16a5882c11e",
+          "name": "小芙大王（三角洲行动）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "1b2bc56ca282a3b3b38aea4e8788710049f2ad9ec04a7ecc198a4e0b65a641e7": {
+          "channel": "c_82f44afb3d1356a4d496c2ba",
+          "name": "豪烈（三角洲行动）",
+          "tvgId": "",
+          "group": "•抖音「娱乐」"
+        },
+        "febc287fdbaac2a1b6134c57e87b4913704b079db1fb0b3fca6e3d560ff8c332": {
+          "channel": "c_234a1ddb7414beb89f7ef2e5",
+          "name": "王羽杉abc",
+          "tvgId": "",
+          "group": "•斗鱼「娱乐」"
+        },
+        "abe299484510e67c3029e4ee2388a27011119a4b1c1441921472ce953d0cff01": {
+          "channel": "c_1322a2b7772ebb355c81e564",
+          "name": "途牛机票",
+          "tvgId": "",
+          "group": "•抖音「其他」"
         }
       }
     },
